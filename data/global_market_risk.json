@@ -8,14 +8,14 @@
   "ticker": [
     "⚠ 全球市場風險｜費半 +4.0%｜NASDAQ +1.7%｜日經225 +2.1%｜KOSPI +4.6%｜台股加權 +0.4%｜恆生 +3.3%",
     "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 23.8｜WTI原油 83.08美元 -0.7%（高於常態，觀察）｜布蘭特原油 90.84美元 -4.0%（高於常態，觀察）",
-    "⚠ 全球市場風險｜JD.com Stocks Climb 4.34% as Beijing Presses Listed Firms to Reward Shareholders",
-    "⚠ 全球市場風險｜Goldman Sachs warns that the sell-off is not over: Global equities could face another $100 bill",
-    "⚠ 全球市場風險｜川普關稅引共和黨內反彈！擬對台灣等14經濟體加徵關稅 國會醞釀反制",
+    "⚠ 全球市場風險｜Chip Stock Investors Beware - These Charts Could Warn of Further Weakness Ahead",
+    "⚠ 全球市場風險｜JPMorgan refutes the \"peak of the semiconductor cycle\" theory: none of the four major indicator",
+    "⚠ 全球市場風險｜川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
     "⚠ 全球市場風險｜台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道",
     "⚠ 全球市場風險｜瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-    "⚠ 全球市場風險｜The global semiconductor equipment industry faces a critical test! Bernstein: The U.S. new expo",
-    "⚠ 全球市場風險｜晶圓代工都中刀！外資減碼「這2檔」8萬張 連殺台積電9週捲走7182億元",
-    "⚠ 全球市場風險｜台灣水泥斥資1.62億美元造新船 大舉擴增散裝航運船隊"
+    "⚠ 全球市場風險｜CIFI HOLD GP(00884) Stock Price Today | Quotes & News",
+    "⚠ 全球市場風險｜2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1",
+    "⚠ 全球市場風險｜Brazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap"
   ],
   "markets": {
     "US_SOX": {
@@ -81,26 +81,26 @@
   },
   "active_news": [
     {
-      "title": "JD.com Stocks Climb 4.34% as Beijing Presses Listed Firms to Reward Shareholders - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQzI0aHZUTWk1bFlNNTNqUjVMd1ZBeGJ6aURnckxQYnY0ZTU1SWt1ckd0NDRmTTh0bWdhVDJUV3IxWEJwVVRRXzgzWUtoWGFzT1VyZC1RSG5DTGRVRXhTQzZRNjRsTENLRi1pdkJxVEFVZDFyOW1iZzJFdDQtbW1NN01kRXVaZmpsY1hXOXpaampEYmFhVHZDZmlLb3VvdG9wcWJERl9mNXlqUDR3eEpfSG84NEZIZ3VxLVBaX3c0aEE1TlgtVjJZdE9NcjlybjBHODlqcg?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-28T02:07+08:00",
+      "title": "Chip Stock Investors Beware - These Charts Could Warn of Further Weakness Ahead - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcThoaXEwTDRzZGlvb3c5QWVCZUJQTmxyRXJMa1h6dGNkRjRCVUVfTjhNNkVmd25hYk9JUWZLOGZzblpvY25BdmVjTG0tTXkzOFg0Rk1WUy1yMTJWRVRLMGJIb3lDeTFrUjdWRlNiOGhjdFdwZE11aG5KbEVsdkZaYUlsVmVpSWNjblpsRWpMZUN5UnR2RTdXNW54aUhaRlotM1dmcmNaWDRUTWx4Q2c?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-11-28T15:41+08:00",
       "importance": 5,
       "risk_score": 4
     },
     {
-      "title": "Goldman Sachs warns that the sell-off is not over: Global equities could face another $100 billion in selling pressure in the coming week. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZDZlam02bERGcWZJVDRGQzFuc1psYjVyeGtUaGJPSjVTZzlwN1F6Y3N4eElmcDQ4eHhORk9SNEdBQUZHbzVFMzI3dDc3YmJacHhlZlY1ckNUZ2xKYjlneUc2cXFMZndaeXFvZHVNVkhZeEJiS2ZmMjNTaUcwQ21tMEh4MFVmTHRsWmRwQ0xka1kxNkJ6Wm5R?oc=5",
+      "title": "JPMorgan refutes the \"peak of the semiconductor cycle\" theory: none of the four major indicators have issued a warning, and market pessimism is excessive! - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWxkSmVxZnNuSWptR0JUQTFna0RkSkpKMEg0TXRYZW9JVWZJeEN3RmpIVjRJVFFjVWVvMUhrLXZXWG1iTlY2MllDU08zcFI3a0YzcHJIYTRacXhJN1ZhSUNjRHFzcG42czQyOE92cTktSG5NWElNcGxEOGNxQllLS2lTeWprM0oycEs1MFpVNHVpRTZULWNUVnZXc2NFMi02VkYxRjFzNlROaWc?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-11-27T23:00+08:00",
-      "importance": 3,
+      "published_at": "2026-11-28T15:00+08:00",
+      "importance": 5,
       "risk_score": 4
     },
     {
-      "title": "川普關稅引共和黨內反彈！擬對台灣等14經濟體加徵關稅 國會醞釀反制 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivANBVV95cUxPR0t2b0huMWpUMW0zMzM3ZDloSURDZGdZbjBVS0U3VnhVMkdydnZEaW4wMUxQU1R6UWpNdGRFczRONXFLNGJNemUwVEpxX3FlTnlpVkZqWWlHM3ZfUXFQcFZFU0FRWEZEZWVTcnN0ZnM1anhVbnBpREtaT284UHZaUUM3a3hLZF9yTWdZRkJuckl1NDhWTURPU1E3bU1mV2FoMzVsNEJTeklhUFRWRzQ4a01hcFBYRFlmRU1yYlhxek5yRklHaTBoT1RjdGVRSWNIZ1BXM05aMVJYWlQtY1BhcE41Y1UzNXN1MWRuYjB4Y2dXMFVqTmNxWU1NRFdweFhBRjUxNFpZb3MxSjYyTHJ3eVptR2doX1dZa0pWN2ZBckx0cXhEa3RlamkwZ0ZMRmlESUxfTFpfbTNiRFpzc3kyaVRMM1JvNHBWUFBRenQ1UXM1T3BfNUU0VFk0aDNyTW9uMlY5OG5xTV9qQ2pkdVdsa0I2d3Q0UHNQNnoxNmFoaW02UlM1ZVJ4ME1YdWtMTnB1akJZTU8xZGxfYlhzdk10R3RZTGZlUXd2T19waGUwNWxxdnlKMGNYTlp2REI?oc=5",
+      "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-11-27T22:20+08:00",
+      "published_at": "2026-11-29T00:56+08:00",
       "importance": 5,
       "risk_score": 2
     },
@@ -121,12 +121,52 @@
       "risk_score": 2
     },
     {
-      "title": "The global semiconductor equipment industry faces a critical test! Bernstein: The U.S. new export control bill could trigger sector-wide volatility, and next week is a key observation window. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQYUhuOHFrdFlSUGdIQTF1eXo5M1lFbloxTEc1RVdWVlNwTkFQTHhiOTdzaXlDdW5rSk5KMTkxWHVRSU1zUTlKaUpZOWlfTzFGMDRNdGZUVml6Rzl6dFg0THhnM2FNNWZLNW9tQkNnRW13Y2NVbEROOGR1am1CNjhXcXo5V3d1VkgwZTduOFdEVnhOTnQ3d2tsZGRsRUZJak9xVnlLZmM5dE5kQjNGXzdISVdxcjV6WmU4YWc?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-27T23:00+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "title": "CIFI HOLD GP(00884) Stock Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc1dqQlRWQk9CLUFscFllUTN3d2dHUXpOUTcwcnNaTmV2LXl3N1FWNGd4MU5DdGxRejVhbmJTVjU4SXdGNmM5MEVQY19jM2JjRE5zWG1Ba1dGazJ4UFZaZHp4VW8zNEY1YTFnZDVuRFIwUEt2cS1OQjB2ZHBpdjlKTmlUd2dxLUw0X0taTG5ycWNrNFBWcFFRaVdjNllNS3I0OFAweXhCbGVPU1VpZ0J0YUpSbXNwMEc2T1hIdlJxQXprQlJLSVA2YUliYzFvVE1na0w3WWUwRDVtMEpfcDREOHhxYkF2dEVzbktldWdzNWdobnJsdXdhM1lyMlBFV0JBUzkzUEs1RkFiSkh0YjdlVFVycS1GWjdhSzV1aUp5X1M?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-11-29T00:47+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNncwcko5cV81akQ1SUwtV1RsVEhfRWJVR3hiZnlaVzFXTUlsOWg4TnFxVTAwSG9Gd0ZrZHJPNTNPZU9YSWVuWEJZblNwaGVVT1RKcmstWExpZGtyN1FuMGtFMFh2R21WT01GNnFoeTM0OWxteTVoWF9JS2J2OHliUU51ckNRMHVSaDc1anZQVWNnclF5Yi1ZekJMZjBVR29qa1JFR1Q0dkpya1BQbllOVGtYUzZoR2ItN0tyeVhLcUU1T2RWbmpkQllQZ0s4YS05S1NlYmtCaGpBQWt2eHBfTXcwTzF2a3dYVmUtWVkwOXc4RlZEZUFtdUpqRVU4V3Q5cjBMSWdSWVdmUlFoZWFMSnpxNzJndlZUejBiVmlURQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-29T00:01+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Brazilian stocks, Visa, Mastercard, Chaince Digital among gainers: week's financials wrap - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOblYwWEYwTHZOVlhFUkhDSWFKblNEZWtWSHZzSEtVZEJIVVBSUTA2WjZXQ1ZneUF4UHh4aDcxdklrOTRrdFI0aHVza19NTGxaamVOSjlhX1EyS1Z5dVFkc0thTDBaeldqRV9ObUx4SW4xZHAxU1ctVHUtYUFvN1NIeGxwT1dIQVk0dFFKRl9YT3hjbkdFZm5KbDNleGhYaFhQRER3WHNfb1lqSHpOdXhfUWlwZ2R3cDg0ZVRrdWNCbFJiYkJQMnI0N2EwdnFBZWR4ZGhKT0V4clcyVk5VMHBGQQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-28T23:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "持續平穩物價顧民生 國內汽柴油11/30-12/6不調整 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPTnhDTEdYb0tKVjRUQW9POGhfU3NvR0hQTTlKZFFDMklJcGRjRmlqMjlha2hLR3RlS3BlbElLRTd6cmxpSnhST3BSTlBDajN3QUxKQkROOGdEdHZ2WkwzcEFaR0x4WUd2YXJzQ3hPWG4wR2hKQ1RxQ3UycG1IMXhUdHVXaERoTy1VS2RPNzdTeXAtN2g4UDlqcm92Z0tidXRESjUzVlZtZEtUeXBNTWlmMk5OM2NqZ3ZZTzNZSjZRZFkwSTJENTNIMzRyNEgzNVZtdkp4czhFbmUwVjFRSGlwaTByTjZCNVJfVjNpQm83bXNXOUxfX05rQTd4N2NDQkxySHRualUybU9hbm5ISzRyZ1owZ3FvT1l2Z25tekJvNzhrV1BqQ0dKTXJDUDFqajg?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-28T21:55+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2027年殖利率上看8.6%！外資撤2818億元血洗台股股災「卻118億掃這檔」 國泰金、中租-KY也上榜 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNZl9WRmh6cmdjdlg0X01ibG5NN1Rwbl8wbm42WG96ZXYxLVAzTFNWbnQ5WTZVclBBYW1GOVoxY2VFUXhJNzNNZ19aSkNFYlJvSmw5M1I2VE5qVTgwODQ1dFlReThMYl9vWDBCQmozWk9WcGNPazdJdTRrb014eFp6WDNRT0dqTkVzTDNmZ1VfRDc5b1pyeFh1SUliMDlYM0JrRDhKTmxuOUJuTmFVMXhmTzRqSHJ1Z3RKdDRwNnQ1Q0g5OTdLbEo1a18wWGU3bjhOOG5Ybm1Va0IxSWxuZU9JSkFvR056dnE0Nl9TeXVVMVkzSjVIb195TTU2aExObDVobXkwWDM2dXM4U1pPeTF0RVJ0ZXFDbUJ5dmRRS3VBOWhsQkJ3ZGxzR2ZpUWVpNlVyamJ3akM0UTZ2RHBOUGx2dC1ia1VvVUV1YkxhV1kzTUpGcWE0cl9xaDNObmRuR0dhdmFXQTJMS2hWMWNUQWxreVAyQ1FuVkVkV0pMSEJUMThJQ3BjUmNXbFdZMVRPeUFWUkNGSXhiTFVwSUJJR1E?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-28T21:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Beyond the Market Volatility: Why Longbridge Group CEO and Co-Founder Nowa Zhu Believes the Next Wave of AI Demand Is So Difficult to Predict - Quamnet",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1EYnpSVFZ4RmFSdzRjdFJGN3AwMk9OMm9kanQxcUpnV1pPYWFHVVRDWk1MNXFsSkN2MGI4YWtsZmV5QnRkTlZjUm41eFN4Smt3MXBVODU3cDNhOUVjakhj?oc=5",
+      "source": "Quamnet",
+      "published_at": "2026-11-28T21:00+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "晶圓代工都中刀！外資減碼「這2檔」8萬張 連殺台積電9週捲走7182億元 - Yahoo股市",
@@ -135,50 +175,10 @@
       "published_at": "2026-11-28T20:00+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "台灣水泥斥資1.62億美元造新船 大舉擴增散裝航運船隊 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6gJBVV95cUxQeDRiU29LSG4tUUk1VmhqbjlzUEt6M19uaGViZElHR1dET01hVGl5UWY2eWt5eHl6YVI5SWJOb2Ntc0JZOUpoX2dLclFrc1Ayc0tMVXh1cXBPSUI0MEJGY0tmcmpPc2JDRmRaay1XSDVzZHFHUTVlbXExblc1eV9IekJaa08yVWhWc05IMUczYTMtX1o5OFlTWWZPQm1tcXVqRGNqS1FQMTZaWks1UWZJd2dNZ29KMW4zZHI4Z3IxekFsd1JBZzZjS2swVWg5dkw1aVNNQWMyempZSDNzYnJUUmh1RUgxQ3pXbGRwZlhIcHM3RUY2ZGl1SGxGQ1VnbHlFLUdXNnM2ZG55OWVLMTlDWlNCSVA5dlFLbzFYRl9Gam1HUG1ZdjVyNTFjMUh4UVIzU3FWMFRaMTJQZzlNNGswN3NuUzFCQXBzMkJ0MjNCdUFvcGtUdTZ1bFE0NGNWWUU1QzQxbXNxSk8wUQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-28T18:52+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "40%! U.S. household equity exposure hits record high as investors continue aggressive buying amid AI stock plunge - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcm94LXhLUG9FSnpzVTlkSmNIS1FVdkRKNExqeWc4RVNibFZPcmp4MFpwbHBpbXJ2UWx6M3pJUXdkMldxNGVJY1M3aHU0V1pqeGRKVFFsRWREcVBvZncxN3ZlOURqNHhla1dudDJMTV9QcGNub1cyUVJXZU5yczVNQzd5R1VKRGV5X3hmQ2lYcklHNkxvaVdMOGYxNUR4TzFnemMxaWc2aw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-28T17:55+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股收紅也擋不住！台指期夜盤突殺逾800點 分析師點名「這些AI股」準備接棒 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxOOVJhVjlTYTRhQi10TzFIM2NkZnl3S1otTzlVMGpGNkZmamZTZmJ0cXU3MHhlWHF3NmE4bE9nMFZnOGwxQUR6bGZWcnNYTDZDQlpPYXRFWjdIcW5JVlJTOWJOWmFjbHNHUXN4WmdEeS1nZng1WmxLXzFLdk1PUkV2Y05Ja05Fdmt1cTl0YXlSQ1JnaDlNRlZfdkYxZEdxNDBMZVFYZU5GSjJJMVN1WHZONnBpODBUTG85dkowWVYyN2U4TjljNWhNa1JGRUxGSlhGRDVscUpqM1JmQjVsNEVnWmZ4dXhBTUZpVDF4YkpJUTJES3c2Y0wxWHpaTmhMTTFTenM2UmlFZnFLN3hEV1RqbDlUUC14bTNBQ2FFdG1YRHByYUJ0d3R0MUw4bC1iNWdZMDh6dVAzOHQtdEh0OHlZY2s5aXFuMzVuaWlmRFFmZm9RbmdFYUh4RThUQXhtT1pMRWw5UzhBOGljazFoUlFXSnlVdGNyZGRmVk9ucGxFeEdDMHJmSEJJWnlTaDRRVFByUzdFYjNveDFzWHlVaF9ZaVFjdURYYUpINEJQZFRkUnI2WFNfUjN3VklmdG1jWXBOWGMw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-28T17:40+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美股黑色星期五收紅 半導體與AI設備股走勢分歧 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPWWtDYl85dmZSN1FDMlNSSFhvLTEtdGFMYWtXNVlGbXRDZVQ5RG1MbUY4bW1aRmlnOXJPRlZhMzVQTzlnaWQtQ2ZieHRZREdwNmpRWUc5SlNkT0tiNjRCQndiNUIxNWFsNUZxdW9hbDdxRlpFYVI1M19HUVRSbENhV1kwalpHTmRod29zdXV6QWQxMVRIZ21MbVpiYWtncFhIQUhHWGg4V1Z1dmI5Z0xzXzN2c05WNG84ckxNS0MtX1ZscnF4aGU3cjFnblByd2NRd19RVlNIcGhMb004MUk2aUxVaWw4Q0dfcXFuT3dMR0o0WWM3RjZKSW5jZ3RGWEF0djY0Xy1aY3dRTHRZVE5rMVpJQ1J6Y3BfMWVCMExhTEtkNXlTeGxBZ0JpejdZNjRKcXQtQmtPSzlqTV9zNkR4Y3A5cXNJcHFlcGtzVW4zaw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-28T17:33+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "野村重申「這幾檔」台股「買入」評級！看好2027年AI伺服器市場、上調營收預估 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQRDdfZjFhTXdDX1lOaGFLSVlDemlfdUJYSGcyUDBRSFRuUGdSZ251TG5xZThwaDBhN0g4cFZlV19FM3JVVTgwZGxVMS10QnFNMzgyVHp1elVpMWZNUE1CMHlZMHV0TWVoX01YZk11UlYyQ0dmbFl3aWloRXFnd1RwR3ZpZ3M5cHpZUTVtT0pIdlp6a0l2end3aERFNzREMGIyMExfVjl5c2kxWnVfVHRUdU1xMVlRUHZqRmR0OGhhRVZxNXEtM2JjT2xFY2xTZnNEc3pRc3hWeXJCblVSV1B2cENXTXluY0NnaTJlRkFBVWRpWmJpT3Q0cXppajE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-28T17:10+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-11-28T21:42:32+08:00",
-  "checked_at": "2026-11-28T21:42:32+08:00"
+  "updated_at": "2026-11-29T05:20:31+08:00",
+  "checked_at": "2026-11-29T05:20:31+08:00"
 }
