@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "risk_level": "red",
-  "risk_score": 3,
+  "risk_level": "green",
+  "risk_score": 2,
   "risk_reasons": [
-    "出現重大風險新聞"
+    "多則市場負面消息同時發酵"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +4.0%｜NASDAQ +1.7%｜日經225 +2.1%｜KOSPI +4.6%｜台股加權 +0.4%｜恆生 +3.3%",
-    "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 23.8｜WTI原油 83.08美元 -0.7%（高於常態，觀察）｜布蘭特原油 90.84美元 -4.0%（高於常態，觀察）",
-    "⚠ 全球市場風險｜Chip Stock Investors Beware - These Charts Could Warn of Further Weakness Ahead",
-    "⚠ 全球市場風險｜JPMorgan refutes the \"peak of the semiconductor cycle\" theory: none of the four major indicator",
-    "⚠ 全球市場風險｜川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
-    "⚠ 全球市場風險｜台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道",
-    "⚠ 全球市場風險｜瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級",
-    "⚠ 全球市場風險｜台股上週飆3274點光復39K大關！國家隊砸35億狂掃0050與009816 反手補貨「瑤池金母」+00406A逾26萬張",
-    "⚠ 全球市場風險｜以前有千萬很風光，現在買房剛好用光！台灣房市30年大變天 網酸：千萬變好窄",
-    "⚠ 全球市場風險｜台股科技ETF績效榜出爐！7檔狂賺逾5成：第一名含息報酬率逼近60%"
+    "全球市場正常｜費半 +4.0%｜NASDAQ +1.7%｜日經225 +2.1%｜KOSPI +4.6%｜台股加權 +0.4%｜恆生 +3.3%",
+    "全球市場正常｜美債10Y 4.94%｜VIX 23.8｜WTI原油 83.08美元 -0.7%（高於常態，觀察）｜布蘭特原油 90.84美元 -4.0%（高於常態，觀察）",
+    "全球市場正常｜川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊",
+    "全球市場正常｜台股震盪牽動購屋資金！11月股票投資信心跌3點 房市回溫仍受房貸限制",
+    "全球市場正常｜台積電除息倒數聯準會12月9日決議升息市場押99%機率再升一碼AI供應鏈雙法說！台達電和廣達12月9日同日出招中油油價連11周凍漲｜投資早知道",
+    "全球市場正常｜743萬票支持廢除非核家園！達人示警：台灣能源政策恐重洗牌",
+    "全球市場正常｜工商協進會籲穩定金融匯市秩序 強化台股支撐力",
+    "全球市場正常｜2330 台積電 - 台股選後穩了？財經專家曝還有「3考題」：只考完第1科而已- 股市爆料同學會",
+    "全球市場正常｜全球半導體市值25強出爐！台灣1巨頭攻下第2名",
+    "全球市場正常｜2330 台積電 - 洋流的精神就是台灣的精神☀️ - 股市爆料同學會"
   ],
   "markets": {
     "US_SOX": {
@@ -81,27 +81,19 @@
   },
   "active_news": [
     {
-      "title": "Chip Stock Investors Beware - These Charts Could Warn of Further Weakness Ahead - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOcThoaXEwTDRzZGlvb3c5QWVCZUJQTmxyRXJMa1h6dGNkRjRCVUVfTjhNNkVmd25hYk9JUWZLOGZzblpvY25BdmVjTG0tTXkzOFg0Rk1WUy1yMTJWRVRLMGJIb3lDeTFrUjdWRlNiOGhjdFdwZE11aG5KbEVsdkZaYUlsVmVpSWNjblpsRWpMZUN5UnR2RTdXNW54aUhaRlotM1dmcmNaWDRUTWx4Q2c?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-11-28T15:41+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "JPMorgan refutes the \"peak of the semiconductor cycle\" theory: none of the four major indicators have issued a warning, and market pessimism is excessive! - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQbWxkSmVxZnNuSWptR0JUQTFna0RkSkpKMEg0TXRYZW9JVWZJeEN3RmpIVjRJVFFjVWVvMUhrLXZXWG1iTlY2MllDU08zcFI3a0YzcHJIYTRacXhJN1ZhSUNjRHFzcG42czQyOE92cTktSG5NWElNcGxEOGNxQllLS2lTeWprM0oycEs1MFpVNHVpRTZULWNUVnZXc2NFMi02VkYxRjFzNlROaWc?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-28T15:00+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
       "title": "川普擬向14貿易夥伴開徵新關稅 台灣面臨15%稅率衝擊 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNY0I2MkE1SVhYNlZ1N2trZmc5UUFVQjFIQXZISzVjWXZpeHF6c3dObDl1N0dRdGZ4ZVFMeFNpNktKYUlKaS1QZlFUMjlGanlVNlcyNDE4X2Fpd0xlSE5nWWQ3b3RNWWR5NnVTWjcyTjBDbWxpaTdIbUpic3JwZWdVNVd5VVJEdFBTbHJEUzJzNXJKenB0LUMxalRlMnFUSnN6bHp0OFBzM2tHdTQyYWN3Vjd1Z21PWXNqVHhkZ3JyRENucWZiRk5fbjJqdGMxdWROUUVWenlaV3JPT0lVclZKS2UxWFZuUl9qLXV6OFZNamExVy04U0NPVWV0TUNsMHhiRkx0R09Ec1hxazhKNGpnRjhjaWVPVWtHSjBJNEwwMGZCMWE5VEdlZ1VxMURueDNXRlNqZ2lIWC1CMjE1dW1pUE5hR2dSMkZZcnRORTFRNURrZzVDTkt2NVBVTEV3dFk?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-11-29T00:56+08:00",
       "importance": 5,
+      "risk_score": 2
+    },
+    {
+      "title": "台股震盪牽動購屋資金！11月股票投資信心跌3點 房市回溫仍受房貸限制 - 住展雜誌",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TUS1hbEVzNTYtM09wcWRzSDRrNWRxRXR0dzBuWVVWT2NTTkpGQVVLQUVaR29OTzZpamJkT3dleU1fT3JGT3FDT0NSbDNZeXFuVU5yZA?oc=5",
+      "source": "住展雜誌",
+      "published_at": "2026-11-29T14:27+08:00",
+      "importance": 4,
       "risk_score": 2
     },
     {
@@ -113,12 +105,60 @@
       "risk_score": 2
     },
     {
-      "title": "瑞銀稱美國出口管制衝擊有限！看好AI晶片供應鏈：台積電、鴻海等6檔獲買進評級 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4wNBVV95cUxOc0h2a3BURkFpOHZ1dXVSSnNYM3JuYkgtUktFNkcwa2JiNFRwejVJazhhUTI2M1k0blppZGFEWDZ1c0JnU0VmMkxhR2VjdkZMOEJyTkdEY29CVHh6MlpFY09sRWpxSTg1NkpjMmxtNGJnWWxzSHNXOGNFN0J4RkM5MEhVTFNQLWhTc0dLbXNQQlRRUzFKNUsxenNHLUpZajJ2T01OQVdGTEZIVXhKZ3B6SzNUSXcwbGR1STlMYXQ4RWZjcXFtWmtGNW5kNmNlYkJ3cDZKdlJaak5ORGtWTjl0NXNpSFh5THZDc1F1OWtoNVQtM3FvN1o0cGRuS3BJbDhsSThuQmcxOFRLVlFEMUhkcEJZQzl6YlBEN1BudTV1UER2dWVadXNlSE1UN1NBQ1o4V0lzaDFVOUUyUlZwaGd4VHROM2VzZktoVC1jRU5NQlUyU0JaU1U3N0dwWnp3U0tIX0p3bnJHdC1IVDNiWVYxLXhUMENMcXJsXzlONkRIOEl0SThlcGw3V3BpVVNWT05GQVdrS1UzaTBWRFJlU1NmZWQydnpEUENISXhyS2phdVVJNFlzc2JabWNzYzBBdld2aGpxYVpSSDBtWG9fLUIteHpFNkZPalNoVGFwb09TR2dXbnM?oc=5",
+      "title": "743萬票支持廢除非核家園！達人示警：台灣能源政策恐重洗牌 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPM1B4SG8wNlVpejZJb0dpY05COUE2emlHQkE3VDFGdEpvSFFwM0k1bDBhWnBYRi0wblVtak1tWnBzcWNjek5ZYmJBRFNHRjVTUVNoZnBmV1YxYThKVWlhWXdtMXpRbUVlSmppSVBPMVZFWm1Udi1RbUNwM09MLV8wdmR1eVdYczhEUDAyM3VDZDNsdjhOVEZ0N29wMzRRRGNXY3BTdHh5YldYSFpKNTlqQ19ydzczV1Zvck9aTmZONW9FbXMxelRLTjJzaU84NGs4Yy1CZVJQX2pLekpHYkUxWF9lOVZJcEtJd0htdHF3cFZuQ0FicjVJQTAwc1E3ajlGVUQxd1ZJdVlSbi03U3FPeXlUenc3bU1QRjhxdXB3VmpGR1FQdjNfRzJpMmk2Q3JPRWY5eTNydlpldFBUS0tRUWFvSm5MS2Fwcy1JaXBzd2wxWk5qUFhyeXhkRmlTQ2tDMVcxQkVuTWhSNVFGUUZTYno5NUdJU1lfMjJuYWE4ZWxGdw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-11-28T18:10+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "published_at": "2026-11-29T16:50+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "工商協進會籲穩定金融匯市秩序 強化台股支撐力 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9XdE0tM2xkOTVfUlNIVF95UTVIbU1zaGdmbnhkMnVwSTRCMjdPRVV6WnNTdTVFN1NtM3NCS1FNZnJwR0Q3cm5sU1lVRkcyWjB6STA3YzE2OGU?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-11-29T15:24+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2330 台積電 - 台股選後穩了？財經專家曝還有「3考題」：只考完第1科而已- 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBZU21QQVFUSl9lRDJWY2RCRTZKcXQ3X1ZjMFNtUUhzN2RxeE9XM3c3R3YzbjBJT2NxUHB4c0hZRDBram9sZmNFNndpNFVkWktWaUlkSzBEeFc?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-29T15:02+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "全球半導體市值25強出爐！台灣1巨頭攻下第2名 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNbTVoUVk5Y19oZEQ3Wm5CLWN1bVhSeHJjS2YyU1hNcWlXLXJFNW50SzQzbHVZc0hxZjlLN2QyWVp5TzhIbURqN1hQSkVTMjItczM1ZVJNY05hUjkwOHB0SUM4YW1YRzQyd3UzbjNfeVZXZU9EVnNNZHprUmVDZU9rT1FXalRyTzBDQV9rTjBTV1lxSUJvUDg2dDdoRUtIa0pRclp6ejgtWjhTNTRxNFdpMVBXM0NaSEdLbEw1RmNHeExXM2FOclZVeVFYdWU5V2tac3ZTX2dxeDZHb0VSWTV3WEhacHlMbzVHXzFYTGVFYXdSa25XMGZNV3ZJR2ZWbUJ5V0p2S2NETU10S3ZNb0RqaTNxS0QzR2dTU2Jtamt3Skp4RkdaM3ZGZFhTSXpZVHpqTE1yeFFKblNQdw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-29T14:47+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2330 台積電 - 洋流的精神就是台灣的精神☀️ - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rZDJVSEhkbnVqMTFTQURBUFRXMTBaYThPazFER2pWTE1WLVJYSnJoNVdUbTI2cVFFQkZCcEFYeDg4VkQ5cDdNek9mdl9oN1dlckVXUUdTNE4?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-11-29T14:07+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "一個月跌掉1萬點！台股選後將變盤？ 專家示警：仍需經歷「這3大考驗」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxOZWJWMDdDZU1oQzJ2dnBTVFdyTTVfTnJSU21NU3M3RS1FRldvX05ZdGI4eXdVUE4zcGo2NDloekVKbTRMUHJKdjYtaFY2anJybGNoMUFNeWg3SzBJSlVyMkVYLWdGRFA3b2tnYUt6N1VQWDIwNUQ1eGk3elVRVHBUekJCYkVpVWJRUnFqSi1Qb2JKT3Q2THhPblotNG00ekNkT0RseUxRTFpZY1ZjM0dlWlhBd3VwcjIwTlNCbkNoc0pUbFZ5N0I1RV9aQmNfMmJUR3ltRWRqZF8zUTUzQndqSkZDd0h5ZTN4Y29wVV9leVcxTGN2YS1YOHo3UElzQ0dfTkdsbGEwcjZQZWMxY1FzRnRmQ1EyZzNYd0RfNG1TRVhfVndMQjN1WTF1ejF6MVFIWEpoYUtCbTVQRmwwOU96a1duVnpjZUx0a1ktT0lPeDV2ejRCY3R3QlBGUzktSUdjVE1Fc09PelV3NlppYjRMOFdlMjNwa3R1NXBoRHg5UUJRdko0N0hhX2xjQ2FUYmM?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-11-29T12:16+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2027台股新戰場：ASIC出貨看增、電源散熱迎升級 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80aXJobVNzQWMwbThWRk9Vc2hlWXhiYTBRLUpGYUQ1c2x6dXcxLXpuX3N3aHlzNmNldHRZN19PV2hfaklNdGpiVUJiRk9rRjBXcm41SUp2cWc?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-11-29T11:20+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "台股上週飆3274點光復39K大關！國家隊砸35億狂掃0050與009816 反手補貨「瑤池金母」+00406A逾26萬張 - Yahoo股市",
@@ -135,50 +175,10 @@
       "published_at": "2026-11-29T07:51+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "台股科技ETF績效榜出爐！7檔狂賺逾5成：第一名含息報酬率逼近60% - 三立新聞",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE04V0JEcldRVVdHbjJvdEpEaGNhanpKT29XaEhZOG9fOVdlazhCeWFXOHpIVi1XRHl2MWU4WmNHMVZMVGs5Zm5QZFFfSQ?oc=5",
-      "source": "三立新聞",
-      "published_at": "2026-11-29T01:34+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Real estate stocks jump amid broader market optimism - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUVNIa3ZQSHRBQk55T3pvV2tENS1VNFRxcGJFd3NNaVF4a01qdDRjbTlIdzBhLU5GbTdPM3lubWd3OXhhbE9YcTNxYWE3cURCamkzMFY3QUY1MUt6TGV1YjE5cUpBUEpmci14eDNnUXZhUzNYam1SMm1jeUNiZHRNVzI5ajNTaUwtbWtYWnozaFpJeUYwMFluTmkxRHFQS2hCY0pUejVod19sOEhvcnJjTXdudVc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-29T01:00+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "CIFI HOLD GP(00884) Stock Price Today | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxQc1dqQlRWQk9CLUFscFllUTN3d2dHUXpOUTcwcnNaTmV2LXl3N1FWNGd4MU5DdGxRejVhbmJTVjU4SXdGNmM5MEVQY19jM2JjRE5zWG1Ba1dGazJ4UFZaZHp4VW8zNEY1YTFnZDVuRFIwUEt2cS1OQjB2ZHBpdjlKTmlUd2dxLUw0X0taTG5ycWNrNFBWcFFRaVdjNllNS3I0OFAweXhCbGVPU1VpZ0J0YUpSbXNwMEc2T1hIdlJxQXprQlJLSVA2YUliYzFvVE1na0w3WWUwRDVtMEpfcDREOHhxYkF2dEVzbktldWdzNWdobnJsdXdhM1lyMlBFV0JBUzkzUEs1RkFiSkh0YjdlVFVycS1GWjdhSzV1aUp5X1M?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-11-29T00:47+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "ABEVMXX股價和圖表 — NASDAQ:ABEVMXX - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE90Nl9EaTJMVHhCdjVsaTU5dEFLWEhPbUZBWnRNbWdEcHM0YUptcHJSTmE4My1LNHhoLUltNGFTSEdHeWVaQ1NhT3gxbWw1UFF2RGZvWWQwSm4wSnJxYkNB?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-29T00:27+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "2026縣市長選舉最新開票結果！ 藍11、綠10、無黨1 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQNncwcko5cV81akQ1SUwtV1RsVEhfRWJVR3hiZnlaVzFXTUlsOWg4TnFxVTAwSG9Gd0ZrZHJPNTNPZU9YSWVuWEJZblNwaGVVT1RKcmstWExpZGtyN1FuMGtFMFh2R21WT01GNnFoeTM0OWxteTVoWF9JS2J2OHliUU51ckNRMHVSaDc1anZQVWNnclF5Yi1ZekJMZjBVR29qa1JFR1Q0dkpya1BQbllOVGtYUzZoR2ItN0tyeVhLcUU1T2RWbmpkQllQZ0s4YS05S1NlYmtCaGpBQWt2eHBfTXcwTzF2a3dYVmUtWVkwOXc4RlZEZUFtdUpqRVU4V3Q5cjBMSWdSWVdmUlFoZWFMSnpxNzJndlZUejBiVmlURQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-29T00:01+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-11-29T10:15:41+08:00",
-  "checked_at": "2026-11-29T10:15:41+08:00"
+  "updated_at": "2026-11-29T18:25:16+08:00",
+  "checked_at": "2026-11-29T18:25:16+08:00"
 }
