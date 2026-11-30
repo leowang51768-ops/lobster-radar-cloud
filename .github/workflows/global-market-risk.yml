@@ -2,7 +2,7 @@ name: Global Market Risk Newsroom
 
 on:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -25,11 +25,11 @@ jobs:
           python-version: '3.12'
       - name: Collect and analyze global market risk
         run: python global_market_risk.py
-      - name: Publish only when the displayed result changed
+      - name: Publish the latest successful check
         shell: bash
         run: |
           if git diff --quiet -- data/global_market_risk.json; then
-            echo "No material change; nothing to publish."
+            echo "No file changes to publish."
             exit 0
           fi
           git config user.name "ghost-market-newsroom"

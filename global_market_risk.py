@@ -60,11 +60,14 @@ def market_snapshot():
         except Exception:
             out[key]={"label":label,"symbol":symbol,"price":None,"change":None,"change_pct":None}
     return out
-def google_news_rss(query):
+def google_news_rss(query, verified_queries):
     q=urllib.parse.quote(query)
     url=f"https://news.google.com/rss/search?q={q}+when:1d&hl=zh-TW&gl=TW&ceid=TW:zh-Hant"
     try:root=ET.fromstring(fetch_bytes(url))
     except Exception:return []
+    if root.tag != "rss" or root.find("channel") is None:
+        return []
+    verified_queries.add(query)
     rows=[]
     for item in root.findall(".//item")[:20]:
         title=(item.findtext("title") or "").strip(); link=(item.findtext("link") or "").strip()
@@ -87,10 +90,10 @@ def headline_score(title):
     if contains_any(title,SEVERE):risk+=4;score+=3
     if contains_any(title,POSITIVE):score+=1
     return score,risk
-def collect_news():
+def collect_news(verified_queries):
     seen=set(); rows=[]; cutoff=now_tw()-timedelta(hours=30)
     for query in NEWS_QUERIES:
-        for r in google_news_rss(query):
+        for r in google_news_rss(query, verified_queries):
             key=re.sub(r"\s+"," ",r["title"].lower()).strip()
             if not key or key in seen:continue
             seen.add(key)
@@ -102,10 +105,10 @@ def collect_news():
             r["importance"]=score;r["risk_score"]=risk;rows.append(r)
     rows.sort(key=lambda r:(r["risk_score"],r["importance"],r["published_at"]),reverse=True)
     return rows[:18]
-def collect_oil_watch():
+def collect_oil_watch(verified_queries):
     """Oil headlines are observation-only; they never change the risk score."""
     rows=[];seen=set();cutoff=now_tw()-timedelta(hours=30)
-    for r in google_news_rss("crude oil Brent WTI price inflation OR 原油 油價 通膨"):
+    for r in google_news_rss("crude oil Brent WTI price inflation OR 原油 油價 通膨", verified_queries):
         title=str(r.get("title") or "").strip()
         if not contains_any(title,["oil","crude","brent","WTI","原油","油價"]):continue
         if not str(r.get("url") or "").startswith("http") or title.lower() in seen:continue
@@ -177,25 +180,32 @@ def compact_market(markets):
 def load_old():
     try:return json.loads(OUT.read_text(encoding="utf-8"))
     except Exception:return {}
+def news_signature(news):
+    return {(item.get("title"), item.get("source")) for item in (news or [])}
+
 def main():
-    markets=market_snapshot();news=collect_news();oil_watch=collect_oil_watch();level,score,reasons=compute_risk(markets,news)
+    markets=market_snapshot()
+    verified_queries=set()
+    news=collect_news(verified_queries)
+    oil_watch=collect_oil_watch(verified_queries)
+    healthy_markets=sum(q(markets,k) is not None for k in MARKETS)>=3
+    if not healthy_markets or not all(query in verified_queries for query in NEWS_QUERIES) or len(verified_queries)<=len(NEWS_QUERIES):
+        print(f"Source check incomplete: markets={healthy_markets}, RSS feeds={len(verified_queries)}. Keeping last published result.")
+        return 1
+
+    level,score,reasons=compute_risk(markets,news)
     payload={"schema":1,"risk_level":level,"risk_score":score,"risk_reasons":reasons,
       "ticker":ticker_lines(markets,news,level,oil_watch),"markets":compact_market(markets),"active_news":news[:12],"oil_watch":oil_watch,
       "source_note":"全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。"}
-    old=load_old(); comparable_old={k:old.get(k) for k in payload.keys()}
-    changed=comparable_old!=payload
-    now=now_tw()
-    checked_at=old.get("checked_at") or old.get("updated_at")
-    try: last_check=datetime.fromisoformat(checked_at)
-    except (ValueError,TypeError): last_check=None
-    # Heartbeat once an hour even if headlines and the traffic light did not change.
-    # Never certify a successful check when market feeds are unavailable.
-    healthy=sum(q(markets,k) is not None for k in MARKETS)>=3
-    if not changed and (not healthy or last_check and now-last_check<timedelta(hours=1)):
-        print("no material change; heartbeat not due or feeds unavailable");return 0
-    payload["updated_at"]=now.isoformat(timespec="seconds") if changed else old.get("updated_at",now.isoformat(timespec="seconds"))
-    payload["checked_at"]=now.isoformat(timespec="seconds") if healthy else old.get("checked_at","")
+    old=load_old()
+    checked_at=now_tw().isoformat(timespec="seconds")
+    changed=any(old.get(key)!=value for key,value in payload.items())
+    news_changed=any(news_signature(old.get(key))!=news_signature(payload[key]) for key in ("active_news","oil_watch"))
+    payload["updated_at"]=checked_at if changed else old.get("updated_at") or checked_at
+    payload["checked_at"]=checked_at
+    # A legacy timestamp also includes market changes, so it cannot date news.
+    payload["news_updated_at"]=checked_at if news_changed else old.get("news_updated_at")
     OUT.write_text(json.dumps(payload,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(f"updated: risk={level} news={len(news)} reasons={reasons} heartbeat={healthy}")
+    print(f"checked: risk={level} news={len(news)} news_changed={news_changed}")
     return 0
 if __name__=="__main__":raise SystemExit(main())
