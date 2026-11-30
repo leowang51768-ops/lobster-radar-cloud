@@ -6,42 +6,42 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +4.0%｜NASDAQ +1.7%｜日經225 +2.3%｜KOSPI +10.8%｜台股加權 +4.6%｜恆生 +3.0%",
-    "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 23.6｜WTI原油 83.97美元 +1.1%（高於常態，觀察）｜布蘭特原油 88.79美元 +0.8%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 +8.3%｜NASDAQ +3.7%｜日經225 +2.3%｜KOSPI +10.8%｜台股加權 +4.6%｜恆生 +3.0%",
+    "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 22.2｜WTI原油 82.85美元 -0.3%（高於常態，觀察）｜布蘭特原油 88.35美元 +0.3%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜中東戰火未停油價卻崩20％！分析曝「難站上1百美元」關鍵",
     "⚠ 全球市場風險｜Hong Kong Market Snapshot | All three major indices rose, with the tech index up 0.93%; physics",
-    "⚠ 全球市場風險｜中信金法說》高麗雪看升息 台灣央行12月暫停穩信心 美先升後降",
     "⚠ 全球市場風險｜Equities: AI-led recovery gathers pace - Deutsche Bank",
-    "⚠ 全球市場風險｜Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's ga",
-    "⚠ 全球市場風險｜中國數字視頻(08280.HK)：中期實現純利2010萬元",
-    "⚠ 全球市場風險｜台股大漲近千點 主動式ETF超級熱",
-    "⚠ 全球市場風險｜Morgan Stanley: After the \"cold winter,\" South Korea's KOSPI aims for 7,000 points by the end o"
+    "⚠ 全球市場風險｜WH GROUP(00288) Stock Price Today | Quotes & News",
+    "⚠ 全球市場風險｜Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why.",
+    "⚠ 全球市場風險｜中國數智科技(01796.HK)中期淨虧損約690萬港元 同比擴大約85.0%",
+    "⚠ 全球市場風險｜融信中國(03301.HK)：朱清磊獲委任為獨立非執行董事",
+    "⚠ 全球市場風險｜中國港能(00931.HK)中期虧損約為5330萬港元 同比收窄26.8%"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9186.706,
-      "change_pct": 4.0
+      "price": 9499.715,
+      "change_pct": 8.2
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24129.5,
-      "change_pct": 1.6
+      "price": 24458.473,
+      "change_pct": 3.6
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7297.49,
-      "change_pct": 1.4
+      "price": 7353.02,
+      "change_pct": 2.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50774.94,
+      "price": 50936.83,
       "change_pct": 1.6
     },
     "VIX": {
       "label": "VIX",
-      "price": 23.57,
-      "change_pct": -1.0
+      "price": 22.19,
+      "change_pct": -6.8
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -70,13 +70,13 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 83.97,
-      "change_pct": 1.0
+      "price": 82.85,
+      "change_pct": -0.2
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.79,
-      "change_pct": 0.8
+      "price": 88.35,
+      "change_pct": 0.4
     }
   },
   "active_news": [
@@ -89,14 +89,6 @@
       "risk_score": 4
     },
     {
-      "title": "中信金法說》高麗雪看升息 台灣央行12月暫停穩信心 美先升後降 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPSnNGUElELTdTc2puanJPeEZ5b0k2UjdHZ3FPVTQ3bC1FYXJobTRodUZoS1RqYVFmcHE5dkJMRG5oaWVZemNFdzJxRXI1dVJFQ3FwMk5WcmNTMlVYenlzVWZGUjNldnZrWmpLd2FHZmNCSlZ1YkFJNkNVOHI1QS1adlRhMHMwUWs2RnR0U0VzeGdDWl9aMHFTMHkzMkdERXBzY1BxVVA1SUlxTkFpQ1JDQ2hXckNWVkRreEF3R0ZubVRvQldmU243MWl0bmVsLTdsSEJ2RkNXdEcxcjdNS3NCVFdfODdxMTlubGlwMHhoalRJT1B3bnYzaTJMdktCSlp6ZnoxVXkzRmxDWWtNN25DYXY4ZFo2TDF5cTZpRnB0MDFpb3N2ZUNzOThlSFNxeWhYQjFnYzVkaC1QcmlxOU5rTHJVVEp6bF93d3BBUDh4a1BLZUpUZ2ZoNDFmVHQ0U3pGZUU3WG5adkEyZ1gtUkY5WFhtcWRVTmlkNUg0anZUeGVoa3dxV2ViSWRhSjV0aWJCUlZCY0Foa3RSVWZZcXNBSHJHLTU?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-30T16:25+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
       "title": "Equities: AI-led recovery gathers pace - Deutsche Bank - tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmlGMnJGbW9HQWpIdHZPYzMtVmhBWXNfcWVzcUlFck1aUjVqRkI1eTN1enVoUXpmd20zMUVJRFN0Y3ZGd0xrMkpBbVQxZ3FoY0ZIdnowcVBkRUdSem9wTE1YbmxxUUIybUt0cVRRZjRodXZEN19CUVljVVBZcnd0NG94OEFWbC1NLUVEQ3d3TWktYU9reUN3ai1IMEE1V1dHQndlWHVvWlI2ZVEwcXpreTRtS0JDTkdaLXJ2SlNxQQ?oc=5",
       "source": "tmgm.com",
@@ -105,74 +97,82 @@
       "risk_score": 2
     },
     {
+      "title": "WH GROUP(00288) Stock Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTmpGa1NkN2tiOVh2U3RYMGwwOGFkVUtsbFJUclo1Zi1aRnBlSWlJbGdLVE1sRkhQekJrNXhSQllLNGdXRkFPV00wSFZLMV84QjVEcUNTS1FKZ2VRQ3JydFFlbUFYblAtN3RlSi10SnpEMS11Y25tWWg1bURLdDZySDFPV0Y2cTRwQWwwRnpDWkVpeUVJVDFvTU11RWt0aWo3UExZYmF5NnNoOEpWT2RObXh6dlVRU2tVak96d3d6SFYzNUYwcFRiMEp0ZUlDOWdGZ2hKaERKR0RZd3FhTmx0ODF3QWUzcnpJeVZkakFXUjdrLTJsQUJySWNmQnZXY0hkV2VFZXJwTGlxaXFuZjY0UlA1dXJSQkV4cTZKRHR2S3E?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-01T01:46+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU21YNy15QTBwenQtc3hhSmp6dWUyajdXTUhxMHFtblRmZkRVc3hkbm5ZckdqUEJoZnZFMS12bWp0VEgtQkVCNV8yaVEtV2phNXNRc01RcFc5NkhHMGR3djQ0R21XMHBwTDZ6TlVwcGpxVXZIOXBTT3hKVnl0cnU3SlJZbnNWZ1hlMFllTXpKYVNMTE5T?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-01T00:11+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國數智科技(01796.HK)中期淨虧損約690萬港元 同比擴大約85.0% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hSWtnSC1hVVhhMDFmVlNDenNlNnRpeW1CZ3UyeGotd19nVktBSklhMmdMcFJlWmM1Ty05YnUzbmQ3WTZCZmhHT2hSRXZtN1hFVGV2dXVUeWtUQTNSU3hmX2FRRlUxRkZHSEk4?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-30T20:56+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "融信中國(03301.HK)：朱清磊獲委任為獨立非執行董事 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oa0JfdExXbmFNTVNoZE1RV0RXWnU5Y2U3eWVCTzZoQTFNTk5UZnRSTFJjckJCaGZvRHZfOVRhNHFsSzN3Z0FMOURmbGxwVXQ5U1R1TFFweEdURjRQcXZZZTYtRnlCZjllS0o0?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-30T20:11+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國港能(00931.HK)中期虧損約為5330萬港元 同比收窄26.8% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SlpuSjNYZlA4QnhRejN3eTU0anZ0TkhSalpqa3VMRy1IWlR0cWlEd0EzcFpQS2FrMS0xUjFkRmtVNGo2eHByVEpWNzNEZDFGaVhaTFBZeFVIMUQxRHZPTVBiaFNHV3BXQW5v?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-30T19:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Morgan Stanley: U.S. stock market correction has ended; semiconductor stocks poised for rebound - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGRLVG9rUk8xXzdYdjkyMGZOU1ZkbGNPYVNiY2FMSnVnVjk2REpsM09hQTdSZnEzSkV4RVhESFNNTllaa1pIVXdsWUY4bjNKVllhTXFrWlFGT0VIeFBLTlpFTmFzbEhfR2ExcEZFVENqc2JpZkhIYTR4ZXByNm5yRVVLdmRBY0tZQ2dEWVE0RWJhcFlacHRnekQ2MXVTeFpnSTU4eXFBN0luci1VZXcxOVQyeXNJUQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-11-30T18:40+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Morgan Stanley Bullish on Korean Stocks: Targeting KOSPI at 7,000 by End-2027 After a “Cold Winter” - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclhUeHdIaUYtS19EVmczaVIwLVhyejdTSVNPdGNnbnhqSEt4dHoxVVJ2VnB5bnMxZ253QndRa2ZRaHhfaWpuU0YtUkFFN2xaczVCT01HSTBXbXlVRHhsSFREdmN1WEU5QktOZjdPTktDTjh0bFNNcEFtNVFyOWNaTGF3T3drU0d5ZFB2V3FkVlV3RVhKTlU0cFZjbFFDczdCTGYxOG15Zmhudw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-11-30T18:37+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Meituan Stock Advances 1.8% in Hong Kong - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXNGU3ZCeHBjWWxuVTNGcGxCZi1rdGFrWWdZbk1teVhVb1lnRHQ5MFV0WGF6TnljVnF4NkdyUGlOeTg0Ri0ybTViU0JsYTRhaFBZeE91NjNMQUwzM0RhTVg0U3h2OWtkVUN1bnd2U0xzemE3Xy1OY1NZb3JBR0F4SGpMTHR4REdJSHc?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-11-30T18:07+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國旭陽集團(01907.HK)11月30日耗資138.85萬港元回購100萬股 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQkduc09pNTl0dnJuaHFJSDFsb013MDRBRkc2blpFZXFfT0ZUYjZNaUdJYkxwRE9OdGFfeEdfOGY3QjMyTTJPbGJXeWxLWWtNcEg5VENKTF94YUxUMFkycm9ZaGxKUVZMWEo0?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-11-30T18:01+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wNTV3dnZvZFRGTGVWa1BFT2wzOEdaMGNVRjltUTlBaHE5ZnVaOHVyUFJYZ0xaWEhNWVhJX0VpNDVoWGlpY3pPUFhfd2NBT3BNQzkzYjRuejI?oc=5",
       "source": "CMoney",
       "published_at": "2026-11-30T17:38+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國數字視頻(08280.HK)：中期實現純利2010萬元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SUx0bVFCWlpFMEdQdUVkUUpXcDVTSF9ZZ3BqUVFVbnlIc1FpaV9Hc3NORlZQZFgyUGFSWTEwZmd3cG1VUE1NNi1rUmE2dUNndmlfZkhFT2U0NWx2dVRFbkFhaXNIVjVxcEo0?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T16:42+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股大漲近千點 主動式ETF超級熱 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTcUZhcG8ybEJXUVFXYnZiUlEzS2JXQ19vbW94RlZGUTJscWV6RG9tTlhFdUV6b29USnl1UlBuYjRsMnpLakhVR241LXo4ZWtwaHdIdkNZOWI?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-11-30T15:18+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Morgan Stanley: After the \"cold winter,\" South Korea's KOSPI aims for 7,000 points by the end of 2027. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNG14WFgtZTJ5ckJOUVRzVlhSaG53TDFNRnoxTXk5SEtYRkVwTU9VSGVEZ2NRWTdxNXRQUm42UGtwb0poZE9WUXA3cGVuR25odnQwTHVXdkhvOUEtVkZKanNNV1pkOVBLNlRaS3pxUlhvUjFDemZDUGU3Q1ZEZThMbXhPY3dtSERSZUp4Xy1ta3F5YXd1OE4zbEU4ZjBuTF9t?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-30T15:13+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "日韓股市集體大漲，KOSPI收漲逾6%，SK海力士漲逾11%，鎧俠漲逾12% - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZlAyWmRKOHItSUI2b2JGbjNUSGwyckJjS29zWjktNE1raW9lRGFCNHkzZmNkbm5sc3JQRFhXdWJYSUJmSG95cktsZ3N1MHdNcHBjQmYtNV9HUFQzdXdCSkpGTktXT0FOTmdydW1HSzRQZmRneGdnOUJYb3o0U2tISElfSmRNaTcxZGwzbEF4dGhPRVBYbllwUlNsVnZXcmJaalRNUHlYVEhDUV9hRmZRZFgwaTBwc0taNV9BT253SEZkWTU5OWNhakRPQjI3YlQwbkVSTng3STdpV1l2Z3lweg?oc=5",
-      "source": "TradingKey",
-      "published_at": "2026-11-30T15:05+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "〈台股盤後〉台股百花齊放狂飆1811點創第4大漲點 衝上4萬1千點收復月年線 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxNZGNILTFCRk5XcTQwTHM5ZXJUYk15YTRld0c1SVhNcWk4bVlSNGNheWdyc3k2RjNSMFZZUEN0c1R1MWNXN2JpZWkzLTV1T2VGY0UzZ2NZZktnT244alhyR3JEOEd5emp4VFRiYUhJVGExWnFLcVlDTWdpNGl3WXVRQXh6X01wRGNpUTF1Wk5GR2N6ck5wUXUzVTZKVmVSYlZxN0VzaHNJWHM3ZVZtQjhPVzM3OW9KYVNPcWJyV1NPTWdaOVp4THhGbHFnUHV6NVlaYkwyZ2VLWEpxU3JlM0RSd2ZYZktzaXZLNW1UTTBXblZnMHBVYUxUZS1kN3B5T25iTmdSZFFHRGI4R1dXdzB2a3dTS19Va0dfbmdlbXRCVHBHY2JxMTlSdzJxaloxRWNhdFJPY0luU01vQnRKbGVSajYxWDAzeXFfNGN5QkVyV3hkTzNpR2Q4dmw2QjVpQks3VlZ4T3B6Z094NDVRMUJTMng2VDJHa0RNcWdEdzJkc0h5a290VGpkY21Ycjg0RFRGb2REWWdWVHRFUjA4Ti1rc3RLRzFHQ1NmYmpfMThXXzR3ZHI5WFFn?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-30T14:57+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "最後一把狂拉！台股收漲1811點、台積電噴百元 原因找到了 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxNS3ByZFc4VXIyaENfX0Y3STFhOGZ3QUJIS2FHNjUzcTVVLUhwUjZoTThHaFItUXg5eDhZTnAxVHNnZkFhUUR0elBlcGlsSk5kbEEwUlhadV96MGx1S0NkVnFibldXTHpuaEk0b1lzb2I5ZkdRcTQ2VjgxeU9lM1QxTHVkTnI4STFkM09XSjdFSjNOREpLZWNKVzdEVGJuRWJqTHZURm04NG9CYW1Ua09abXYzdDZyLVdaenpOeGNqYXpkZzlOaWNzUUhRaW9uZkVfSUY0WG5DTFNGSEFmWFpnRFNzT3BFRTBxQkFFWGZKS0Y0bXF0VUdyOGxhUFFuUjhKNXUwLVo0eVo1QUtoamNzZkdEMmFVbk5sSjNiWUJhbVVmUFY1NmUybXBpXzk2UUxLb0NMVUJ2cnVId1F5TEZWLTZYTWd0UGdyYVJyejI3dUFob01tWFI0MmpTSUlDeVRTVUE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-30T14:21+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "今天台積電大漲100元，大盤上漲1811點，股災要過去了嗎？\n這段期間我陸續買了幾千張股票，想要知道是哪些嗎？\n免費報名直播課 > #沒有報名就看不到\nhttps://shifuclass.com/UIaxz\n直播時間：11/30（一）19:00 - 20:30\n※ 名額有限，把握機會 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMi7AZBVV95cUxQSzhIazYtREN0VmVxWWxwWlp4Z3A1RlJtZFpnOGVTbUc1MUFfVjNvUU9rTVIxcFNhZmdQUHhNc1lyVEx3d0FJM0xlamc1S2RzWU9PWjhYVGY1dGR6Wm1La3VCM2RKd3V0aTN1ejZUbTVEMzRVV04yV1M5dDVCdTZ6N2pwLVhfVnVMU0k2SVBzUEpyeFVidmNpYUEyWXJxTVVXRVFrWUo2LW9sNWF3SFdUUTN4SERrc2U3WXRJRnlDeGtKZGNVeW9TcDlUcVphdTF6Zk5HWGl4VVlPeHl2U2daSjNOTU5VMzlZQmtMLUlvSy1LRVl4RkUwVFBCVFFCTFFzTHoxZDQwb1pNeDhmbElNcDJIWldXNVBMZlplNG85bHItY3ZTdFRhcHdtbkRFRU1paTQ2ZjRVbUk3NkxsYU1NWVFVQmVjTllrYi1FSGpJS3g3b0l2TEZRZ1FkM0VFLWtMcHoya1VBUkJORnZ4QXY1R0lDeWd6ZndDbHdOTVJLQ0dOd2dXNkw2Q1pCMnZwZkNRc29HeW9Bd3J2UmdHWFRzUGlhUmlPYV9YY2V5Slk2bnJMTUNrd01pZTh1cEs4eGJtTTJ6VjVoTjRwSFNadzNaWTdZREhRR2VfQ0JZbFEzLThqaTJvQTZQMXJvaGttZEJEWGRHQjYzd3BKdFc3cU9zNndLT1R2bDd0X203bzB6RlAxb1FRWHdfQU9CR1FvMkxhcV8yckZCUTBvNEVvM2M3Wk9SMTA1VE9JVlR2N0VfRGwteHdSUzdSUG0tWk5OM3hLR1NuS3J2bHMwaEFSYmpCUlNXNEQ4bHg2emt3QzJEN0s3TlBZcHY0eTFaNGFvWDlnQ3c4Xzl1eTVMMkp2U0xUYWQ2M0h5ZlVrbnhUcnI4SUR3R0Z3Q2RienA3eWlKZUV5bVBvcTN4Yk9WQUpvekViaU5lQThSX0c3RjdmUGVLbG4xd0tEaTdseFg3NkpQc19GZE9XTDVHbXNmaTNkSjV6OFB2UDZWQ09nYlFjek40SC01VFd6UHlkLTdPbkNwcG00V2gtMS1Pc3UwbzBHZFJWbGVUeTJ2bmtlcldvZjZwd1JRMDVUckVKYVpTQXJlN1FKZWQwQlBnYllfa1RyMHdKRkdHNUNScU1ZbWhsMFA2MldMNlphUmpLcUhNeWM?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-11-30T14:18+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股收復4萬！12月ETF除息名單出爐 「這檔」單月殖利率衝2.05% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOZW5UYnBVenlkc1RWQTdhaWVlMGowZXc1VTFWRGJwS2VSZ2g5enNmcG5IMGVMMHcxVWFXMU9uZmdoZ2xSOUZITGV6X0JJamZqUlhsUEVoOG45dzFUNWpBT2pSdnYwSHVmQ3RHYXd3Z1F3N0p3TEwwV2NLczFNb2JwMFBqN1RsZEUtemtPYVQ1TTFjbHBCNGp3akJVSXRnRVluaDdSNVU0UUpqc1lMSndhS1JlVzdTUDJnWmNjV3VQRnlqQUZKM0hzdUpiWTdKMF9wLTlVdFRMQ29WQXEzM2IyTGJ2bXRZQjlFWkJNN2FoVzBad29peXZkU1ZvTzdVV1JnQ0NfM0VFcGdUSVJSX2pLZE5xd1V0X3ZpaWI3Xzd3WDZUTUFGRUxqWjMxa2twOGVDWHdGY1Vpa2h6WE4wajQ0VTg0STNQVm5pQTZXbnZXb0d6LTNSLXBRT3RJM3A?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-11-30T14:02+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -186,7 +186,7 @@
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-11-30T18:42:18+08:00",
-  "checked_at": "2026-11-30T18:42:18+08:00",
-  "news_updated_at": "2026-11-30T18:42:18+08:00"
+  "updated_at": "2026-12-01T03:04:32+08:00",
+  "checked_at": "2026-12-01T03:04:32+08:00",
+  "news_updated_at": "2026-12-01T03:04:32+08:00"
 }
