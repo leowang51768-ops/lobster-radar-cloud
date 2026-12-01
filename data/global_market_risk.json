@@ -6,187 +6,199 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +8.3%｜NASDAQ +3.7%｜日經225 +2.3%｜KOSPI +10.8%｜台股加權 +4.6%｜恆生 +3.0%",
-    "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 22.2｜WTI原油 82.85美元 -0.3%（高於常態，觀察）｜布蘭特原油 88.35美元 +0.3%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜中東戰火未停油價卻崩20％！分析曝「難站上1百美元」關鍵",
-    "⚠ 全球市場風險｜Hong Kong Market Snapshot | All three major indices rose, with the tech index up 0.93%; physics",
-    "⚠ 全球市場風險｜Equities: AI-led recovery gathers pace - Deutsche Bank",
-    "⚠ 全球市場風險｜WH GROUP(00288) Stock Price Today | Quotes & News",
-    "⚠ 全球市場風險｜Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why.",
-    "⚠ 全球市場風險｜中國數智科技(01796.HK)中期淨虧損約690萬港元 同比擴大約85.0%",
-    "⚠ 全球市場風險｜融信中國(03301.HK)：朱清磊獲委任為獨立非執行董事",
-    "⚠ 全球市場風險｜中國港能(00931.HK)中期虧損約為5330萬港元 同比收窄26.8%"
+    "⚠ 全球市場風險｜費半 +7.6%｜NASDAQ +3.8%｜日經225 +0.5%｜KOSPI +7.5%｜台股加權 +1.0%｜恆生 +0.5%",
+    "⚠ 全球市場風險｜美債10Y 4.92%｜VIX 21.3｜WTI原油 83.57美元 +1.4%（高於常態，觀察）｜布蘭特原油 89.23美元 -6.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜WTI Price Forecast: Clings to gains above $83.00; bulls lack conviction amid mix",
+    "⚠ 全球市場風險｜油價觀察｜WTI declines to near $82.00 on rising supply",
+    "⚠ 全球市場風險｜Hong Kong-listed power stocks rose against the market trend, with Guangdong's monthly electrici",
+    "⚠ 全球市場風險｜AI drives growth while risks simmer beneath the surface! Deutsche Bank: Global growth to edge u",
+    "⚠ 全球市場風險｜富士軟片新竹新廠竣工 台積電章勳明以「板前料理」妙喻加速共同研發",
+    "⚠ 全球市場風險｜高盛預測明年港股及中國內地股市走勢將先低後高",
+    "⚠ 全球市場風險｜NetDragon Co-organises the \"Hong Kong AI Agents Challenge\" Nurturing Hong Kong’s Young AI Talen",
+    "⚠ 全球市場風險｜台灣半導體奇蹟！美媒揭秘40年稱霸關鍵 美國也要學"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9499.715,
-      "change_pct": 8.2
+      "price": 9438.709,
+      "change_pct": 7.6
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24458.473,
-      "change_pct": 3.6
+      "price": 24479.207,
+      "change_pct": 3.8
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7353.02,
-      "change_pct": 2.4
+      "price": 7344.73,
+      "change_pct": 2.2
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50936.83,
-      "change_pct": 1.6
+      "price": 50823.73,
+      "change_pct": 1.2
     },
     "VIX": {
       "label": "VIX",
-      "price": 22.19,
-      "change_pct": -6.8
+      "price": 21.28,
+      "change_pct": -3.2
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60070.75,
-      "change_pct": 2.4
+      "price": 60355.85,
+      "change_pct": 0.4
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5221.17,
-      "change_pct": 10.8
+      "price": 5284.58,
+      "change_pct": 7.6
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 41119.55,
-      "change_pct": 4.6
+      "price": 41540.04,
+      "change_pct": 1.0
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22902.43,
-      "change_pct": 3.0
+      "price": 22800.89,
+      "change_pct": 0.4
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.936,
-      "change_pct": 1.8
+      "price": 4.923,
+      "change_pct": 1.6
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 82.85,
-      "change_pct": -0.2
+      "price": 83.57,
+      "change_pct": 1.4
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.35,
-      "change_pct": 0.4
+      "price": 89.23,
+      "change_pct": -6.8
     }
   },
   "active_news": [
     {
-      "title": "Hong Kong Market Snapshot | All three major indices rose, with the tech index up 0.93%; physics-based AI and AI hardware stocks stood out, with Kailash Technology surging 72%, GigaDevice gaining nearly 15%, and Yangtze Optical Fibre and Cable advanc - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSXhkbzdkbWVYT0I3cHBIaFgwVWc0cWIzenBEb19GNExEbzMxeG9pMU1HR1lPVTh0djRKbTQ2b0UycVZ6OURjazFQTUx3SlFZZXRVUmw5VW1fanFhcmRqZ3gzR0Z5aWRjUzM1Ri1ranlVSjYwZFladG04Sktjbm9wbkZMNm1GbGU3eDBRWE5QNjc5bGp5Q1JINWlzVnBlVk1wUkVWYw?oc=5",
+      "title": "Hong Kong-listed power stocks rose against the market trend, with Guangdong's monthly electricity prices remaining strong, and expectations for electricity price hikes may be further revised upward. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPWUtIQ0d0LVNCYjRUME9TRzdmcUNJUU1ocDAyQ1FreDlXWU9wSG55NDcyODA4SUNfbU9odkxwME5KYk1vMzZuYzVqZ3hqcEtpUUF3SmNlZU5EWHJFZDVNa2xfZFZmVF9sWFNBOGpSSGh0a3RSdkE4V1RiN040ajFxRkhNTEVmRHU3SGxydVJ0Q0huRXAybEt1WUhOb0R6SjVUUWdFTg?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-11-30T16:23+08:00",
+      "published_at": "2026-12-01T14:45+08:00",
       "importance": 5,
       "risk_score": 4
     },
     {
-      "title": "Equities: AI-led recovery gathers pace - Deutsche Bank - tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcmlGMnJGbW9HQWpIdHZPYzMtVmhBWXNfcWVzcUlFck1aUjVqRkI1eTN1enVoUXpmd20zMUVJRFN0Y3ZGd0xrMkpBbVQxZ3FoY0ZIdnowcVBkRUdSem9wTE1YbmxxUUIybUt0cVRRZjRodXZEN19CUVljVVBZcnd0NG94OEFWbC1NLUVEQ3d3TWktYU9reUN3ai1IMEE1V1dHQndlWHVvWlI2ZVEwcXpreTRtS0JDTkdaLXJ2SlNxQQ?oc=5",
-      "source": "tmgm.com",
-      "published_at": "2026-11-30T16:21+08:00",
+      "title": "AI drives growth while risks simmer beneath the surface! Deutsche Bank: Global growth to edge up slightly to 3.5% in 2027 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR2FyRlJiSkFCZXlvbjVydmJvaVhFNzNtZjhqaS1PeGpiTzF3RW1BbFpsNDhDYXV2bFUyaGVEWmpRSk05X09rVmVIcXBWZGhvNmxITWxwNmV5UmkxWm9JdDRITWFyREJDYm5aNHY1Yjh4R2FxdkUwVm5sLVJacnZ1WmtyYl8tZTJER3gzTWpDcjBVN3FSbW5PMm1FTldFY21pRXZVa2wxZnByWW8?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-01T14:58+08:00",
       "importance": 2,
       "risk_score": 2
     },
     {
-      "title": "WH GROUP(00288) Stock Price Today | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOTmpGa1NkN2tiOVh2U3RYMGwwOGFkVUtsbFJUclo1Zi1aRnBlSWlJbGdLVE1sRkhQekJrNXhSQllLNGdXRkFPV00wSFZLMV84QjVEcUNTS1FKZ2VRQ3JydFFlbUFYblAtN3RlSi10SnpEMS11Y25tWWg1bURLdDZySDFPV0Y2cTRwQWwwRnpDWkVpeUVJVDFvTU11RWt0aWo3UExZYmF5NnNoOEpWT2RObXh6dlVRU2tVak96d3d6SFYzNUYwcFRiMEp0ZUlDOWdGZ2hKaERKR0RZd3FhTmx0ODF3QWUzcnpJeVZkakFXUjdrLTJsQUJySWNmQnZXY0hkV2VFZXJwTGlxaXFuZjY0UlA1dXJSQkV4cTZKRHR2S3E?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-01T01:46+08:00",
+      "title": "富士軟片新竹新廠竣工 台積電章勳明以「板前料理」妙喻加速共同研發 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE83NktXVDVleW0xN1ZVMmt4Qi1GdU15cGJSRGdROEE1QjRMY0NwODhPbU56RUIzeHVZNWJRU2ktZHlSVkZkQUEyUkFTUy1BRkJiRVJrTW1uVTY?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-01T16:08+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Chip Stocks Could Be 'Stuck in Limbo for a While.' Here's Why. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOU21YNy15QTBwenQtc3hhSmp6dWUyajdXTUhxMHFtblRmZkRVc3hkbm5ZckdqUEJoZnZFMS12bWp0VEgtQkVCNV8yaVEtV2phNXNRc01RcFc5NkhHMGR3djQ0R21XMHBwTDZ6TlVwcGpxVXZIOXBTT3hKVnl0cnU3SlJZbnNWZ1hlMFllTXpKYVNMTE5T?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-01T00:11+08:00",
+      "title": "高盛預測明年港股及中國內地股市走勢將先低後高 - www.5news.com.hk",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQXdEanJlMEFpUGZBV3JseEI1QnhPVEpDd2FEX1RJRWp3SVFIX2tldWVpVnRvZXkyaTVkaW0zV1o2TTlLYzRWeGZ6TnBCanA4eWlmMEZDWWd0dWZERHVDak1fZTdSaEROZ2RGczdCTWY0bzR1VUZSbDh0czNlM0oya0x2SnVEeXoz?oc=5",
+      "source": "www.5news.com.hk",
+      "published_at": "2026-12-01T15:57+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "中國數智科技(01796.HK)中期淨虧損約690萬港元 同比擴大約85.0% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hSWtnSC1hVVhhMDFmVlNDenNlNnRpeW1CZ3UyeGotd19nVktBSklhMmdMcFJlWmM1Ty05YnUzbmQ3WTZCZmhHT2hSRXZtN1hFVGV2dXVUeWtUQTNSU3hmX2FRRlUxRkZHSEk4?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T20:56+08:00",
+      "title": "NetDragon Co-organises the \"Hong Kong AI Agents Challenge\" Nurturing Hong Kong’s Young AI Talent and Turning Innovation into Real-World Applications - Macau Business",
+      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOTkhmR3hWOHZTblp6VzVmQ25IQ2xNOVBpV2NubG9DRUViVG9XOGoyTTNYd2k2TkJzSzBLQjVSenFoVHFxM3l2MEx0Sk1aeHJITXRlTHA2emFVRTA4VnczeVZUT1Ixc25wOURtMnBXM1JDUi1RWHpoeWZZZkpPQ0xHaGt6TGtaT2tuSWpYM2doUE4zQ2xnbEV4Vm8zN3R5R3BHaUFGa2FtUUpFRXdmbzhlaFk5WDE3cG1obmV5WFdTMjQ2ZTRsb2VSZXlkN1JQUFZsOWI5NWw4VUFCdFlPSGhfOGVzVTZreG10SjluaHZ1QTliemFQUk5pWHhuaVRHb1lYSkE?oc=5",
+      "source": "Macau Business",
+      "published_at": "2026-12-01T15:53+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "融信中國(03301.HK)：朱清磊獲委任為獨立非執行董事 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oa0JfdExXbmFNTVNoZE1RV0RXWnU5Y2U3eWVCTzZoQTFNTk5UZnRSTFJjckJCaGZvRHZfOVRhNHFsSzN3Z0FMOURmbGxwVXQ5U1R1TFFweEdURjRQcXZZZTYtRnlCZjllS0o0?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T20:11+08:00",
+      "title": "台灣半導體奇蹟！美媒揭秘40年稱霸關鍵 美國也要學 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9jdnlRQU9vN3RPaHJDVW83SW1YaGozZUdySzUzYTNjemdvWFo3RlFPcnA1YzlmcnJiR0FRU1l2UzZ4N3ZVWUlpODZEZHdiSVU1RFR5YkNscW4?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-01T14:47+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "中國港能(00931.HK)中期虧損約為5330萬港元 同比收窄26.8% - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE54SlpuSjNYZlA4QnhRejN3eTU0anZ0TkhSalpqa3VMRy1IWlR0cWlEd0EzcFpQS2FrMS0xUjFkRmtVNGo2eHByVEpWNzNEZDFGaVhaTFBZeFVIMUQxRHZPTVBiaFNHV3BXQW5v?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T19:10+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Morgan Stanley: U.S. stock market correction has ended; semiconductor stocks poised for rebound - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPTGRLVG9rUk8xXzdYdjkyMGZOU1ZkbGNPYVNiY2FMSnVnVjk2REpsM09hQTdSZnEzSkV4RVhESFNNTllaa1pIVXdsWUY4bjNKVllhTXFrWlFGT0VIeFBLTlpFTmFzbEhfR2ExcEZFVENqc2JpZkhIYTR4ZXByNm5yRVVLdmRBY0tZQ2dEWVE0RWJhcFlacHRnekQ2MXVTeFpnSTU4eXFBN0luci1VZXcxOVQyeXNJUQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-30T18:40+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Morgan Stanley Bullish on Korean Stocks: Targeting KOSPI at 7,000 by End-2027 After a “Cold Winter” - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNclhUeHdIaUYtS19EVmczaVIwLVhyejdTSVNPdGNnbnhqSEt4dHoxVVJ2VnB5bnMxZ253QndRa2ZRaHhfaWpuU0YtUkFFN2xaczVCT01HSTBXbXlVRHhsSFREdmN1WEU5QktOZjdPTktDTjh0bFNNcEFtNVFyOWNaTGF3T3drU0d5ZFB2V3FkVlV3RVhKTlU0cFZjbFFDczdCTGYxOG15Zmhudw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-30T18:37+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Meituan Stock Advances 1.8% in Hong Kong - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZXNGU3ZCeHBjWWxuVTNGcGxCZi1rdGFrWWdZbk1teVhVb1lnRHQ5MFV0WGF6TnljVnF4NkdyUGlOeTg0Ri0ybTViU0JsYTRhaFBZeE91NjNMQUwzM0RhTVg0U3h2OWtkVUN1bnd2U0xzemE3Xy1OY1NZb3JBR0F4SGpMTHR4REdJSHc?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-11-30T18:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國旭陽集團(01907.HK)11月30日耗資138.85萬港元回購100萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4wQkduc09pNTl0dnJuaHFJSDFsb013MDRBRkc2blpFZXFfT0ZUYjZNaUdJYkxwRE9OdGFfeEdfOGY3QjMyTTJPbGJXeWxLWWtNcEg5VENKTF94YUxUMFkycm9ZaGxKUVZMWEo0?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-11-30T18:01+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures rise as stocks look to build on last week's gains - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wNTV3dnZvZFRGTGVWa1BFT2wzOEdaMGNVRjltUTlBaHE5ZnVaOHVyUFJYZ0xaWEhNWVhJX0VpNDVoWGlpY3pPUFhfd2NBT3BNQzkzYjRuejI?oc=5",
+      "title": "個股概覽 | 個股 - 股市 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
       "source": "CMoney",
-      "published_at": "2026-11-30T17:38+08:00",
+      "published_at": "2026-12-01T14:46+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "無畏11月台股大怒神 吸金王0050淨申購近3000億元 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5IT0laOTR4NDF1NUF1ci01QUJKWURwSlhoUUI2T0ZJaW9KRlhPUWJFWXRTUk41c1ZfUUtrNE9qLXVRZklHbW5CdF9rRDVsX09ReElzbjl2ekE?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-01T14:13+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Asia stocks trade mixed after end-November AI-led rally; China and Hongkong markets lag - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQVVhQaUYwdExrXzl1aElmdDE1OTJRaXJEajlCaXNQMUNDT2RDdzFiZl9CRXlGVmVYaXZDcXRpWVlvLTlXRGRhWnlGZDl1OVZOdzBkekQydFhJalFjX0hHQWFMczNvVGg1bHdxRjljNExMRmswRjJIYndXVHA2aEt2OVQwYVY5RUNzZEFVd3l2ZXZyOVBBRXhzS2NBX3VLUXhKRmdIR21PZzJJemJfRzBKeFBxT0Fjb0FPMVYtWUxEeEN6TDF2YVh3SVl1eXRGSGtWVmlGLVNYZDFvbmprREpsUGRJQkx6NWhQVlNqLWtn?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-01T14:01+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電尾盤爆172億元賣單！急殺10元無緣2300元關卡 分析師：外資逢高先落跑 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxQLXZrSWZvckVkcXd1d1luR2R2ck5HMlZ5ZWtJcmxnRFB1cWtGNjQ4amFqRXFqWG5LOGc2Z3hhR2c2dEhPRGx1LVdkN056cnFzdkZ3bm91YlVidDZueGFITDNGeG92bi1ZRzFHT2YyU3dpVTFrNk5jMU5sZE5iZnVmcDBMX2tPR0stcTIxLVY5a1FWc1RQZFJqYkNYNUZVVjV4OTJwWG9kbnRrQUozSUNoMWVob29xaDFOX01JOUx3cGk3SmlKQ2NObkZNa2ZneGVkTzNGQ2IxcjRURWdTaHZtWmRpaUl2YzE4R0dZZEI3N3pKNzdhdURWRm9NeWlTdFMtRkFMWjU4M190TWRNYzZhdnBuUE94Q1FaTGpBRWYtSFN3WnpjWUs4eC1xM0piby1mbkYzZk1XN1FaR2pnWTFxT1dzZmhTX21iaGRsRzJGQ3hBNzEyQm44WVo2TU5DQllKaTZhUVU0T09VX1pWcUp4MnB3cFo0Nm1oR2tCX2hYX3N2QUV5TThENTczZk5PLW5MNDc2eWkyU3hwVzE5bzgxMU11NklNUFpaMlBZNWE2bHdkMXlyVm8xNWJ5d0gycmhRNWE0OWlaYVZkV3lYSlo5LQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-01T13:52+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台灣ETF規模衝破11.6兆元！受益人逾2千萬 專家揭「配息vs.不配息」怎麼選 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxQTU8ybUpBbXd2LXBDRjN4Y3BCNk5hVUZ5cXZxSXR2UDhCNEFka3RMWE5FbWpTRVNLaks3RjdRSVZPWkhLcjNMUHBvMGFYSzhHNllQR3pyZE4zUGdhSm42RFpqZ3NYSDJ6c19lS2MxT3FVVTRITUtpN3dZdm9BcUxURHhvdG4tdnRvZlZ6Y3hWbGNhb1BhZ3hyY0xVbkcyU3RJTF9BYnl6VENYWTdnU2phS1RhczBJMDI1UUlJTFJzUzhmWUE5S1B4SXFPMmRpb3FETTVyVEx4Wk00RmJYXzVqVHBCZVpHSGdQRUxfbjJNaWtrUkhQOHZSOFVxaGhsaGhGam5kcHY5djd4QTg2Y3FaT0lSbjFhejZRWFRTZndXbHItUTdidUp5OWUtdzUtZV94UENsMHQteXhRVHFrMnVNSklVelRZbnQ3d0E1NkcwZk4?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-01T12:24+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Hong Kong Stock Midday Review | All three major indices fell, with the tech index down 2.52%; tech stocks declined, with Xiaomi dropping more than 4% and Meituan falling nearly 4%; biotechnology and Chinese property stocks rose against the trend, with Ca - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONTFkUE1RRjVFXzF2Mkk3bEdfS3FMQk9DY1pTYkdkYS1pNGc0Z0pWcndkeS16NlI4QzRXQllmSU9tZktnZEFVZlJYSzBLTl92QmpXOU1ISGQ4akNmSDFOZ2pQenpxa0VqMHRRc1I1NHdKdnpGOHN5MWFrNmoyZTIzRTFrdlFMaEE0Ul84cGE2LVAxTlNJZFhLRGpjTTVkT3RsdTdN?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-01T12:13+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [
     {
-      "title": "中東戰火未停油價卻崩20％！分析曝「難站上1百美元」關鍵 - TVBS新聞",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA2d2JLNm9CcV83QzN4MHNnSGlCZlFVMExfYVBKOWxjTmx0U2FqR1d5cklrZkVKNWNlOW80WHVQN25BS0l3S1V4R1MtTGhITzA?oc=5",
-      "source": "TVBS新聞",
-      "published_at": "2026-11-30T16:19+08:00"
+      "title": "WTI Price Forecast: Clings to gains above $83.00; bulls lack conviction amid mixed cues - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnM3aVFSeE5Nb1FFMHJ2ZXZYSEV0ZDdvazY5dV9heWZ3Snh5NXptcHBRRG43U21Jc0NKU0hpVTdZZ0JRcDltYlAtanFqRjE4eFBRTTl2WnZ3T3puOHE4Y3ZFTlAzd2JsNWIwWXlkdHN2bnhkd3FfNEowOV9jbjQwMllIQUhHZmk4Uk1zWFd6OUt4dnIwSjZxTjhiNUhreEFQaDBxNF96U1RKOU9JWUpxcFFkbGNiQXQyVzdhcEo1VHQzeGNhMzNURXI0Q3hfRWQxTE5sVFRSbVFxWlBjMmRjZEpyMU5hZGUxRUE?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-01T16:38+08:00"
+    },
+    {
+      "title": "WTI declines to near $82.00 on rising supply - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNLTkyOEsyc2V0NDcwTjFnZW5TalhSbEdRMFdPUHVDNXNSa1hXUEl2VFVkNUZUcXlBZHhPUVI0VXVQRHlCdnYxa2RNd0RtUFB4cWQyWWdNNUk2Sl91X242eFNha2ZaLXlxTHpzZXd5YVJmczFCd1ZMTlJ0bFFKTmplNk9ybmR0czhBUTNkUTRYSW1PWkNWNmFoODdTR1hoQkNyWHVpU2RmV2RnWFlqTUZfc1BtNA?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-01T09:53+08:00"
+    },
+    {
+      "title": "油價11月重挫近兩成 Brent收90.44美元 - VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9zdTV2SGw4SGU0S2lpOVB4ZFFURWZfU25oMkZPdmc0ckRqcDYwYjUzSVROOVJUVjdWaTlJZ2FsQ3RaSmpCVmh5ZDRld2ZDSUh6VlY0SHFISTVWZEhzV0hoLUhqWXhETEdqSzRqS3hhZE04ZlR2RzJ3?oc=5",
+      "source": "VOCO News",
+      "published_at": "2026-12-01T09:02+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-01T03:04:32+08:00",
-  "checked_at": "2026-12-01T03:04:32+08:00",
-  "news_updated_at": "2026-12-01T03:04:32+08:00"
+  "updated_at": "2026-12-01T16:58:14+08:00",
+  "checked_at": "2026-12-01T16:58:14+08:00",
+  "news_updated_at": "2026-12-01T16:58:14+08:00"
 }
