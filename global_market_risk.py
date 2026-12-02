@@ -12,6 +12,7 @@ OUT=ROOT/"data"/"global_market_risk.json"
 OUT.parent.mkdir(parents=True,exist_ok=True)
 TZ_TW=timezone(timedelta(hours=8))
 UA="Mozilla/5.0 WallStreetGhost/1.0 (+GitHub Actions)"
+ANUE_HEADLINES="https://news.cnyes.com/rss/v1/news/category/headline"
 
 MARKETS={
 "US_SOX":("費半","^SOX"),"US_NASDAQ":("NASDAQ","^IXIC"),"US_SP500":("S&P500","^GSPC"),
@@ -118,6 +119,53 @@ def collect_oil_watch(verified_queries):
         seen.add(title.lower());rows.append(r)
         if len(rows)==3:break
     return rows
+
+def collect_anue_headlines(existing_news, previous):
+    """Add recent Anue headlines independently of the risk-score inputs."""
+    now = now_tw()
+    cutoff = now - timedelta(hours=6)
+    try:
+        channel = ET.fromstring(fetch_bytes(ANUE_HEADLINES, timeout=6)).find("channel")
+        if channel is None:
+            raise ValueError("missing RSS channel")
+        items = [{
+            "title": item.findtext("title", ""),
+            "url": item.findtext("link", ""),
+            "published_at": item.findtext("pubDate", ""),
+        } for item in channel.findall("item")[:50]]
+    except (OSError, ET.ParseError, ValueError) as error:
+        print(f"Optional Anue feed unavailable: {type(error).__name__}")
+        items = previous or []
+
+    def title_key(title):
+        title = re.sub(r"\s+-\s+(?:Anue\s*)?鉅亨網\s*$", "", title, flags=re.I)
+        return re.sub(r"[\W_]+", "", title.casefold())
+
+    seen = {title_key(item["title"]) for item in existing_news}
+    rows = []
+    for item in items:
+        title = " ".join((item.get("title") or "").split())
+        url = (item.get("url") or "").strip()
+        try:
+            link = urllib.parse.urlsplit(url)
+        except ValueError:
+            continue
+        if link.scheme not in ("https", "http") or link.hostname != "news.cnyes.com" or not re.fullmatch(r"/news/id/\d+/?", link.path):
+            continue
+        key = title_key(title)
+        if not key or key in seen:
+            continue
+        stamp = item.get("published_at") or ""
+        try:
+            published = datetime.fromisoformat(stamp) if re.match(r"\d{4}-\d{2}-\d{2}", stamp) else parsedate_to_datetime(stamp)
+        except (TypeError, ValueError, OverflowError):
+            continue
+        if published.tzinfo is None or not cutoff <= published <= now:
+            continue
+        seen.add(key)
+        rows.append({"title": title, "url": url, "source": "鉅亨網", "published_at": published.astimezone(TZ_TW).isoformat(timespec="minutes")})
+    rows.sort(key=lambda row: row["published_at"], reverse=True)
+    return rows[:2]
 def q(m,key):
     v=(m.get(key) or {}).get("change_pct")
     return float(v) if isinstance(v,(int,float)) and math.isfinite(float(v)) else None
@@ -146,7 +194,7 @@ def compute_risk(markets,news):
     elif len(negative)>=3:pts+=2;reasons.append("多則市場負面消息同時發酵")
     return ("red" if pts>=3 else "green"),pts,reasons[:5]
 def signed(v):return "—" if v is None else f"{v:+.1f}%"
-def ticker_lines(markets,news,level,oil_watch=()):
+def ticker_lines(markets,news,level,oil_watch=(),anue=()):
     parts=[]; mtxt=[]
     for k in ["US_SOX","US_NASDAQ","JP_NIKKEI","KR_KOSPI","TW_TAIEX","HK_HSI"]:
         m=markets.get(k) or {}
@@ -170,7 +218,9 @@ def ticker_lines(markets,news,level,oil_watch=()):
         if title:parts.append(title[:95])
     if not parts:parts=["目前未取得新的重大市場消息"]
     prefix="⚠ 全球市場風險" if level=="red" else "全球市場正常"
-    return [f"{prefix}｜{p}" for p in parts[:10]]
+    return [f"{prefix}｜{p}" for p in parts[:10-len(anue)]] + [
+        f"鉅亨網｜{item['title'][:95]}" for item in anue
+    ]
 def compact_market(markets):
     out={}
     for k,m in markets.items():
@@ -193,14 +243,16 @@ def main():
         print(f"Source check incomplete: markets={healthy_markets}, RSS feeds={len(verified_queries)}. Keeping last published result.")
         return 1
 
+    old=load_old()
+    anue=collect_anue_headlines([*news, *oil_watch], old.get("anue_headlines"))
+    print(f"Anue headlines in ticker: {len(anue)}")
     level,score,reasons=compute_risk(markets,news)
     payload={"schema":1,"risk_level":level,"risk_score":score,"risk_reasons":reasons,
-      "ticker":ticker_lines(markets,news,level,oil_watch),"markets":compact_market(markets),"active_news":news[:12],"oil_watch":oil_watch,
+      "ticker":ticker_lines(markets,news,level,oil_watch,anue),"markets":compact_market(markets),"active_news":news[:12],"oil_watch":oil_watch,"anue_headlines":anue,
       "source_note":"全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。"}
-    old=load_old()
     checked_at=now_tw().isoformat(timespec="seconds")
     changed=any(old.get(key)!=value for key,value in payload.items())
-    news_changed=any(news_signature(old.get(key))!=news_signature(payload[key]) for key in ("active_news","oil_watch"))
+    news_changed=any(news_signature(old.get(key))!=news_signature(payload[key]) for key in ("active_news","oil_watch","anue_headlines"))
     payload["updated_at"]=checked_at if changed else old.get("updated_at") or checked_at
     payload["checked_at"]=checked_at
     # A legacy timestamp also includes market changes, so it cannot date news.
