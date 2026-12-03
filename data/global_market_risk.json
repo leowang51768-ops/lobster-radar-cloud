@@ -1,193 +1,199 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 5,
+  "risk_score": 3,
   "risk_reasons": [
-    "美債10年殖利率快速上升",
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +7.6%｜NASDAQ +2.8%｜日經225 +0.5%｜KOSPI +2.5%｜台股加權 -0.7%｜恆生 -1.2%",
-    "⚠ 全球市場風險｜美債10Y 5.05%｜VIX 19.3｜WTI原油 87.28美元 +1.0%（高於常態，觀察）｜布蘭特原油 93.01美元 -1.9%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜WTI Price Forecast: Clings to gains above $83.00; bulls lack conviction amid mix",
-    "⚠ 全球市場風險｜The Bond Market Is Flashing a New Warning on AI - Heard on the Street -- WSJ",
-    "⚠ 全球市場風險｜1771點大震盪！ 台股「漲1115⭢跌288」全靠台積電撐盤",
-    "⚠ 全球市場風險｜台灣CCIM迎新舵手！施甫學揭未來2年「3大任務」 助商用不動產接軌國際",
-    "⚠ 全球市場風險｜Revisiting Buffett’s Ties with China: Two Landmark Deals Become Classics, Value Investing Philo",
-    "⚠ 全球市場風險｜台股開高走低又現4萬1保衛戰！00981A跌破23元轟37萬 「這檔」逆勢上揚噴29萬張",
-    "⚠ 全球市場風險｜台股開高走低「狂殺1600點」 法人曝漲勢急吐三因素",
-    "⚠ 全球市場風險｜台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預"
+    "⚠ 全球市場風險｜費半 +2.0%｜NASDAQ +0.9%｜日經225 +0.6%｜KOSPI +2.5%｜台股加權 +0.1%｜恆生 -1.0%",
+    "⚠ 全球市場風險｜美債10Y 5.08%｜VIX 18.4｜WTI原油 87.38美元 +1.1%（高於常態，觀察）｜布蘭特原油 92.99美元 -1.9%（高於常態，觀察）",
+    "⚠ 全球市場風險｜Hong Kong Stocks in Focus | PCB-related stocks lead gains as global electronics association war",
+    "⚠ 全球市場風險｜Wall Street investment banks: The export control bill is \"more noise than substance,\" and the T",
+    "⚠ 全球市場風險｜The sharp decline in U.S. stocks in November has paved the way for a counterattack! Citadel Sec",
+    "⚠ 全球市場風險｜Why Warren Buffett's Death Is a Pivotal Moment for a Stock Market Caught Between 'Gambling' and",
+    "⚠ 全球市場風險｜The next telecom giant? Wall Street investment banks predict Starlink could reach 500 million m",
+    "⚠ 全球市場風險｜台積電失守2300元！跌30元陷5日線保衛戰 分析師：守穩有望翻紅",
+    "鉅亨網｜輝達五年訂單邏輯遭正面挑戰！Meta傳租Crux AI與谷歌雲TPU 兩筆合約估達數百億美元",
+    "鉅亨網｜巴菲特辭世 細數拍下「股神」天價慈善午餐中國人"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9883.186,
-      "change_pct": 7.6
+      "price": 9626.798,
+      "change_pct": 2.0
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24800.047,
-      "change_pct": 2.8
+      "price": 24689.012,
+      "change_pct": 0.8
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7404.2,
-      "change_pct": 1.4
+      "price": 7401.26,
+      "change_pct": 0.8
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50935.33,
-      "change_pct": 0.4
+      "price": 51257.32,
+      "change_pct": 0.8
     },
     "VIX": {
       "label": "VIX",
-      "price": 19.26,
-      "change_pct": -12.4
+      "price": 18.38,
+      "change_pct": -4.6
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60632.73,
-      "change_pct": 0.4
+      "price": 61007.04,
+      "change_pct": 0.6
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5348.85,
+      "price": 5415.83,
       "change_pct": 2.4
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 41252.01,
-      "change_pct": -0.6
+      "price": 41281.05,
+      "change_pct": 0.0
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22636.84,
-      "change_pct": -1.2
+      "price": 22663.35,
+      "change_pct": -1.0
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.054,
-      "change_pct": 2.6
+      "price": 5.076,
+      "change_pct": 0.4
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 87.28,
-      "change_pct": 1.0
+      "price": 87.38,
+      "change_pct": 1.2
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 93.01,
+      "price": 92.99,
       "change_pct": -1.8
     }
   },
   "active_news": [
     {
-      "title": "The Bond Market Is Flashing a New Warning on AI - Heard on the Street -- WSJ - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPQW9WSngyNXF2bGxjNjhOSGRfSzQyYmxwOFhld0dGYUtUZzNXRUg4T0M1MWJrUVQzamxwS1h2MjRBRE9rRmtaa2Z5S0VOT1pCUU5BeGVyTUVHeUR4WXNYaWZQN2NZb0IzY1ZfcDRlLUJ4MUhpb0VSajlNYzhoMGloSXE3eDZDWHRyaTY1ZzdwNDF6bjVf?oc=5",
+      "title": "Hong Kong Stocks in Focus | PCB-related stocks lead gains as global electronics association warns of PCB shortage; institutions anticipate significant earnings release in the second half of the year - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQU0xJdFhJMXBoT3lkRGxHLUIyU3RzbDV2VE91dTgtbXN0MGRhWk1ZM0dtYURZN3VtQzRHRFdnVkMxRzM2MFAxbXF4bWFQUXRhSUQwaGN6RWdhdTNqU3cxVTBkclVTeVhMQ3Y3YUU1bG42SXVuRkF3QklITm1NRmRTcUtlQnJuSGtCbVJPUGg5NDhWODJzNWpkSGhlMmlWYWRw?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-02T10:27+08:00",
+      "importance": 7,
+      "risk_score": 6
+    },
+    {
+      "title": "Wall Street investment banks: The export control bill is \"more noise than substance,\" and the Trump administration lacks the will and tools to push it forward; the implementation of \"remote access restrictions\" remains uncertain. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSDJiblhsMzhaaFlBNFNEbmpWcUd5Y25BYW5vcWp5Z0pBSGt3OWRTckFyUUNLVEZqdXNhUmxRYUlZa042VFRjTEdoV3pYV2ZMWWVpR0RhdFVEamhyRzJsOWlNMXpIakZBSUViSjlCSEJiNlAzSEdaR05aMExDbXVpb2Y0WC0wQ2RsTEVpbjJ1a2I4Tmp6ZXdJTDdRRzQ1WEtTZXVCeUhn?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-01T18:30+08:00",
+      "published_at": "2026-12-02T21:22+08:00",
+      "importance": 6,
+      "risk_score": 6
+    },
+    {
+      "title": "The sharp decline in U.S. stocks in November has paved the way for a counterattack! Citadel Securities identifies key signals of a year-end rebound: multiple buying forces are converging. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVjkwMEcwdmtrRlVKTXcyWGVWYXVyMEFITE51LUtnanM1VUE5Nk1DcXhZUERmLW5tS3ZEZGRzdjFkbWtzSmdCdE1xLTlvbGVxQkFFc1ZERXRLMklMQU5ZdGt1M20zM3FlZGhiUzJBRG1laXZxdkt6aWYwdl9GZVdPNXU0RDNlc25neTd2RnNXX3lTVlNFMHcyZ0dtbw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-03T08:34+08:00",
       "importance": 5,
       "risk_score": 4
     },
     {
-      "title": "1771點大震盪！ 台股「漲1115⭢跌288」全靠台積電撐盤 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMUJWS1RSamNsMlZCT0huSWE1ejNmVEQtTjU5Sy1CbTZaeURSZjJxYzAtcmpaSnU2V19PNHRFRmpza183djJFTVR4czdLVnllN0F0SFJRM3l0Wm01aTRDbG0tb3FOOW1ZdXE3TjAwOGhrWU8xUW8xQnA4X3hzOTJhblhHUFk3TU1tWThJMEtpZDZTUXhRRG5NZ0pTd202SkplaDJUNmthVVpKOEhqclNkRGlxOUdGZWxJa0NCNW1VYzAzUGZkdHpwam1uVGhBWkN4QVY5TVJnWkJJcndVWlZMbzllTWQ4UWt1bjV1b3pJVDVWLUM0cVNnOW9hVUMxVFh3cUVFYl94VjRPOUc1Umtja0VVLXhQYkk2d0J5TS1acVg3T1k?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T14:33+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣CCIM迎新舵手！施甫學揭未來2年「3大任務」 助商用不動產接軌國際 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwANBVV95cUxNLVhsVGVhLWJITVIydHAzMFNkRDFHLVZ3SkNINVNZbkd3eGh5VXZRZkVCX3hvalg3bW5RRlFWcWx5VHAyLVMxUVlwY1pEeWNmbDl5Y0ljR1BFQlIzal9sZk13RDhWMlI0dUJFXzQ1VWJ5NHhId3NLa3R0UzJwU3JfVGNzeFl6c0pLQ3VfZ2M2NGhZNTEyVzlzQnIydTUtZFRfUy14VmM5alJja0w3cy16LWNWR2xVc0lwYjRsOWZUMzA2WUFLTnJUOER4cy1adXZmVVlBdGNhOXlaNkdGOFFtR1l4VjAybVpsTGJTZnM0bHBUVXBDRzdxNUdoZzFkV01WeEFXNUo1WkdmQ0Q0ZDM3dWZBVlRIVk96SzVWRFQzVmppMU1ESG5JRm5Bb3dSSXhYbFBKbGd6dWxQd3A0dEoycVNJR3I5d2lFSWR0NkpmcHJBRHVWT2duMWR2MU9SQmozS0FDWEJLb1MyQ0JsSVRmdVZZUVdRZWpuVkw5NDBkVkpLY1hMLW44cGRfbTJ3MEktUzZOU0hZTjRGVkJEUTNEN3NfSmdtWmxJVWl6bEpzNFRtV2psMzBlRmYta3hreWZB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T13:43+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Revisiting Buffett’s Ties with China: Two Landmark Deals Become Classics, Value Investing Philosophy Resonates Across the Pacific - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZDBhb1NLMW9fU3hQZ0pkSjdzWmNvV2hxR2hJVERYRzdPQXo0SDd5N0l0NnFqTEcwVVM1QlBGVEtnNy1jYVdCNjE4UHdRQkpmYnpUMWY3ZW5TWDJjNE4ySERTMTdSREd4TUxVNVVIeGdFQ2dwLXlGa3RwejN1TWtaY0RlaDlDUnlQU3FfRDMtOXBXeW9CSnVmQ3J3MlA2TFFyUEpoUDViQk0?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-02T13:39+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股開高走低又現4萬1保衛戰！00981A跌破23元轟37萬 「這檔」逆勢上揚噴29萬張 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOdEgwanBnTGdJZTRSbkZJU2ROT3JSeHlaanlYSmxPZ0tZbXhPVnpkNjZwY0wtai1UbzlFeWxBVlVsQldxNmZhUFNQby1tZWU5M1k4RENOUVR6VFQ2ajdEZm4xQmpHWnlzR0ZUalpONWdTX0xoOEwtekxjY1VzRDlHMnIwV3AyWTJobUtaVnBpaXhMS0RRR3VOc2k5Nl9ZcEkxSkUyRng0OGh1RUtibXdCMWVSWm12d2dWY2h4eWF2bUVCVXhGd3lubXVsY2RibjdHLWFqTkJXNjBHYXVqWkYwZmdrUEkxMWduRGZUQnpDNS1VQlhTeWdWdU1jMG1LU0FFTm43UmJEa1NMaUVTOE9IZ0FweHJxeERXS0ttU1BicUQ2Qy1wbmVwZm5QTE84WnFZbHZPTFBXbXBTd0IwTklOTFFUTUI0M05QZnlBaGpxX0U1bi1PN2ZYck9CZkczVkM2dzE5a3k5cjNzbFdfOVlySDY2UHhRaDRtbElSWGxhcnR0N2FJN1NOUGNrT2Z6VEJ5NUtFOGtiRWVDOHVsUGdmMjFtYXg2U0x1S2c?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T13:09+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股開高走低「狂殺1600點」 法人曝漲勢急吐三因素 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxNTC1lRERPWFJYbC03dGl0UXd3Yjd2ZjQ1QllqNWEtR01jWDh5VWtjVWtIWXprcU9adXpWeXktRmhyWGdaLXZGMnJka0VxaldZdTZ0eTlacko3eVRtZFEtVk5MbjhHOEVsTTNRbWJvS3Ewd00tVm1tUFptbVlXNTJNQTFuYk9nLUJsQmhpNFBWeDZuU2I1a3hYeDAtQ0JIWDNpQzhSeklaMm5PVUhLdHpjWllFNVRwc1hPSjNyYm1DUDU2dTlaRnplRnlyc2NKYU1ibnJZQ2tHbkVGT2pTazdhSnFid1F1S2p3aDFyM3pkalgtUE5YZ19QT1VSTWsyS2dPcDR6NXZiR3Yxek1EencxZWRnWUtTX2lmVEU4d2hmVnd5djl4RVQ5Tlpvc0VwYm4tYmN4bUlEb1BlXzF6ZXRvcnVSOHRaX2c?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T13:01+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電稱霸全球跟政府無關？紐時揭台灣半導體成功秘辛：扶植而不干預 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixgNBVV95cUxOVWRwOVkwSEJrWlYxUDRfdUV4OHd3VlZQUmZ1RFpSUG5DcUVkWGZyZGtnUjkzZXFCeXhtX2puOGl0Y19aazB2Z3hGOGhDSzlnR3d2UlRaWjEwdG9UaS1tU0k0RGlEMElKN0lNd1lLWmZDVmdGbWtwN2NZVm5MOW1sckpzOHFqWS1fUDdpVldLUzJCM29HUmNvTlRqT1Y5clRqNmwyZ1YtOXNPWTBNOXIzY0Y4QTVBdmhzYzBEYzBwa25EYk5xM0ZsWHhDZERfMlVRcjJwaHR3UzNfS3g0REQzVVA0SUdEcFpwYlFKb0VqNVhObnVhdmdFZE5IVDZWRDhsZnJMQjdwbmJOOXdiZXZmY3JOWktxMlFaUnFfTEkyWG5LWXBvQ2FGNXZTY19PLUd4ODZNY2lCd05Ya1FkenNrNnlBazRRX280Y3g3T0xjM09uU0FxX1Jrd2YwQnUxaTBzUm5iR25LazUzSngtZVQwZlJ5YUUyOHR2dndLbFVMVXpac2ViNll0eV90WW5Kdk4tNVpkbXdjdDc4N09nMG4tMzlacmdkSFdBb0VicHdTMFUtbTNpb1FXUXJvamNzV2M4aHFCajR3?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T12:57+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "股神巴菲特辭世 ，96歲傳奇謝幕｜從波克夏6萬倍到0050、台積電，留給台灣人的4堂投資課 - CMoney投資網誌",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5JQloxYUZXQkdZcThpQVFmM1dEZnFrR2Z2cUJ3NWE1eXFTQWx1emFUWEVqcWM5QXU4TTJwNVJaQVRydG02dE96MGdKZm41SFNsaDJOOHhzTmFyalZyOXhHb1JodVRnSVcxOEFXZWRPcU01UDlFS29rcGliNUhHZw?oc=5",
-      "source": "CMoney投資網誌",
-      "published_at": "2026-12-02T12:39+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股搭雲霄飛車翻黑 高低震盪1600點 法人建議提防二變數 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOaXM2d05LMjR1NEtjM21qLS1XUlA3dkdFaE11VWVNbHB4XzJybXBEa1hsWVd1bjlGOHF3Zm9rdWlLWDNES0wxNVVYVm1qbUJpemhWNjI0S1VzdlV4ZWVhcmdSakRvc2F4V1BwbEJMbC1jUVJEM1hKNW5UYXUwRnpMdVM5dXQydHpWdXhlTk5qbUh0TVRDdXhNTXhMdmw2eG80VV9hM2U5X3JXOTFDYmhuVTJULUNFNmw1TTBwc1IyazFrXzYydVlzNWExSzlfaFZ0ZWdic2YtWjVFTUhNak9Kbng1TElISTl4OTZ4eVN1bW4zd3BIOE1ZbndZdnJ0bUpyTUUwamM0Zi1FSzZwb0ZjVEFzZS1wNW55UUhKamJUMHJKOXhZdGowdDhwS3JDM2Z3OGdIaV9rcFlMMnkwNFZHUEhjb08yRkpnYjYzeDR0VHJLTkJ1R1JSUTNtSDdtZEprMWYybkFsM2ZjNFlJTkY4S1ktUDJjc0U?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-02T12:36+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Global X China Semiconductor ETF (03191) Stock Price | Quotes & News - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxOQzlqVEJQbFBBbXJRUnk3Vk9VZDFmaW9BRHVMNkRiVXl2c01ZVGhUTU1nSkRDdDJFa1FVMFBDVmY1RGI0N05aWVNoOFdYUWhFcTY1YThvalNzQjB5Z1JMQWVwMmF4b04wV1M1RXdhX2UwUWVlU0pUTzNBUmtxRlZSRF9lTlFBZTFoeU1Hc1luLTN0R3pub3RpMXNVOUkwa29aajh5a243VWxaRGV1WGZUMmVyV0I5OWx2dWVRelVlWlpYM29iaEFIYk92WTlNYWpIWXJLaWwzUXl4WUtnSGIwM0k0QzBnTkVsOGo1M2FYczlURWV3MjBTejJWS3hoVUJsMzMtT251a3JoZFJ2OEJSdXhZbWlCS1RURmFuWGl2R3k?oc=5",
+      "title": "Why Warren Buffett's Death Is a Pivotal Moment for a Stock Market Caught Between 'Gambling' and Artificial Intelligence - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORHVNZ1VQZ0lzMllnX3JlT3VZbXlrNTVkbnBBTWowTzZ0M3NxMHBXdDQ1SlIyRmNORFk2aUlidUlXYXlsTVF0Z0JmOTRCSmxBTFdfRXFGV2tWOVFjWWxOZ2xleFplVWdzbzdFS0JKc0lCSmIwTmxLQ0diX2lGSXd4MU8xcnUzMHllNnpDNUh4OEQzdmotRkd5S29oeW85YnBI?oc=5",
       "source": "Moomoo",
-      "published_at": "2026-12-02T12:30+08:00",
-      "importance": 2,
-      "risk_score": 0
+      "published_at": "2026-12-02T19:46+08:00",
+      "importance": 5,
+      "risk_score": 4
     },
     {
-      "title": "Hong Kong Stock Midday Review | All three major indices fell, with the tech index down 1.92% - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPc3Bxdk0wWWNmZjZUWVVNX1RyOGRzQ1l4czhCdi1DUFRKaWZvbHNpS0lNLU4yd0ZlT0lpSUVlSF9hQ1hYNG45ZU1FWG16ckgzRHhsMXJuYWllLWRkOVdrMnNPVzg1amJiWGJtMDJfcjVBV0FXYk9FR2U1V09VakR1SHhWcEhvZVd2dnlKa3p4NUtwQXktZmVZMzJ3dG03TnNZcmxN?oc=5",
+      "title": "The next telecom giant? Wall Street investment banks predict Starlink could reach 500 million mobile users by 2030. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQa3ZCTGpiQjRzdVNSMnlyeERwcVEtWjZUbFNUYV9hVVRRYXVRUnlrRHdzZ0RPSU5zV2NmZGNCWEFmbFdPQnYxRXd2d01MSlVRaDVTSGtRTTBHN3lmdXdhOF9HczFrcVg0dlMzamYtOVlyckR0Snp2T0tCekJrTDRGaUNZcmIzaXhrUV8zZThMakRhbTZWQ256YVhIOU1ydHMyQkwyaHQ1dTRwWFNIQVduVA?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-02T12:14+08:00",
+      "published_at": "2026-12-02T18:47+08:00",
+      "importance": 2,
+      "risk_score": 2
+    },
+    {
+      "title": "台積電失守2300元！跌30元陷5日線保衛戰 分析師：守穩有望翻紅 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMikgNBVV95cUxOWTZtLVBXc0U4T0dBV29wUlVOa3lmZEFjWjFnVWlGU2NJODF1bUxPQzB4VURFT081SlNJS0Z4LWNwLUVWSFUzZGJ1SVFENE9pVmJVTkxtcm5fZW5CWk02RHY5N0h3S0lKd3l4Q0JJdmgxMm51OEpTOElYNUhZbjhvanR6VmNVQ0p3eDVoREhtN0EydF83ay1SMUJiTHZoVGppZFptM3N0OVhCS3l1N3c4ZHZoRWpjeUI0Ri1wNkg0VGdmbXlXR0JrOVphVTRTblI5dWsxZVhiWEpjbDUwQkVxeE1KRmlwMXFjSERJcjdST0dlanA1d0lwSy00YTluTWJNZFBOdHc5cFUyMVFNelZ6N3llemVseVgxT25lc2dQNkgyeDUtdXJZTnRZRDlwVG1hQjZlUlpjTFdKaVFoa0dUVnpHLVAzZWtXMmZGVkdncFBPUm9LN29GQS1TTjVTbXZkT1ZSekJ2VHlNZzRSYXZKbVZ1TVUwc2Y0SkgweE1uUGstRUQ1N2llaFlJUVB6cmJOdHc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-03T09:17+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "股神巴菲特辭世！一句「地緣政治」賣光台積電 錯失8700億元成生涯遺憾 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxNbFNjOG94bkRBMno5UFluMm5tWmpRYXZ0b3BPMXFDanc3dmlQUGtGaExUWTNad3p1OXE5TkYwMWFlUm12d3k5eXRNSkpvd2Zfb21RVzFEOWprZHpwaVZxOXV2UUlibENlTjhONWl2anFkbzdpcERWa3hkQXYySTZOOUNHREg1V0JNM3piN1VmWHpnRkRVekxMR1p1dGgwWDU3ekwyS1hJVDBXczNpXzV5WER2RUNYLUlxcFhaZnVMVnM4Uk5kOHBoU0hKelc0bDBnLVdXeGVGREtCbkVuTm1KN2w0ZjFhX3FZcjVyQklEcEdIM19BRkpCS3VOc0JmdFFMTDd0OFd0a2lMbEFqbWRhZXJRMTB3elBkQzJOWkJZT2Q4eHBodldZSnMzSXFuRm1jOFI2NjY3YWczVnBaWFh0dTdybzBVOVhmclg0ekVtVldWMG5Od3NKb25YVl9pV295YThpUmZaVEdHR2RMODljeVFUc0hMQ3NuNFR5c2d0M1htbUJMVTVNQVFqRVFidy1kcUFTRlZFRGp5UXpSc2Y0bTU0d19TOW15VkVSLV95SlFRM2xIR0NQbW5tcE83V3Q1NDNXQ3NWZ3VpZw?oc=5",
+      "title": "中國建材(03323.HK)：中聯投資擬增持天山材料股份 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1ralNqdlRsUVJNcWU2R0JNY2JsUHlWTkNRdWV1SVlQNXdXZ1BaYnlkUkNKRnZJM3ZWRE5VUkxOcmJGNlNSTUR5R2dtQjBMRHdZRjZHZnBjNDg1blE2bGtEZUM1bGZkMFNaWHpB?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-02T22:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "抽中現賺231萬元！萊爾富羊年福袋「抽台積電股票2張」 加碼300人立即抽10股 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMirwNBVV95cUxNMmtlNVpKSWlpU3lCbHlGajE3N2MyWlFBV3BfYzJjd09CM3BJemR2ZTM3czhnX1pBbWs1ZWlsdFA2dHBYTVFyT0w2c0lBdmlYREhwT2xYR2FZWEpGRVJlSWRRYV8wRTNZNVRPZ2c0UGEzZV82NXRXRjVyNVRyMEd5bzEyWVJjVUQ3bzdIcEltdF9ac0RWandSQnhQalpBeTdnVTFDX0hzMWhiNnhudUxyQlJyZ2JJbnY2eGUwa3ZwcG50czJINXBIdHB3WW1oYXNwUE5rSlRSenJ6UmlBbHNaVnNEMTdLWlBmaE9vWk5ERnZrZTA2blFfa3ozTXBkUEpNTkF4ei1aTVNScnpGcjVxbVpPb0EyLWs4TDh5WFhvaW1USjNHN0FMckIxQmVqYmN0OXF6eHdveGd0cnJWZGdBZHNGMU1yQTRyX0ZlV1hTR0NCek1jcHlhYTVpd2NYM1hCZnd4RmZaV3VHWTl6MlN6YWZuMG5fY3I0dFJuREl6Zm84ZUN0UU1kY3R3aHV4T0hHYTlrSDJIMmxLR2lMdWpHUkFBN1RYTnE5a1ptcmVoWQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-02T12:07+08:00",
+      "published_at": "2026-12-02T20:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "長風藥業(02652.HK)：ICF001中國I期研究完成四個劑量組給藥 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBMYkhDTDdjN1lSMXJBeUMyV00yb2NPVlRDbkJKejA0a1NwMkpxNFFrYVJ4QkRTNHFma3FkaTMyQUpoRks0V2JsdXpfRS1hVUxVSnNwMTI5ekUzSTVXNlVTRWlQang0dHpMeFpN?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-02T19:56+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "67萬股民歡呼！00406A重倉台積電、台光電、聯發科「今開盤秒填息」 配息這天入帳 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxORnVOODd1UTJLM3Iyb3ZhX3JraUFWbXVHR3dKWGFycW83cldnV28yMmlZSURZRXhyblR6dWpvSUhlNFlkVVdZQ0ZDeGdCTDZEczJjRV9FSGFYa24xY2pnNmhtQkVlQ1RZSnAyQWFoQXRMMmM3akhDOGxHVG9HTkJEVUQzbG1lZkt6VDlUWEl3aGt1MUx0SzI5MXY1eTI3bERKdDlFNjdvTG5GWkFaVVZqT24wLTk0M00xR01xbExRWUpITkNTbTlxdGxScDNyQUlHdkdWRUdDdWI4Q29CcHBVcmEwMWF3b1I3dWxFRmpjLWpTVUcyZ2pMck5YdWY2OVpKMEFPUVRkU0RFRmNBVlR6ZlNET3dJTVQ1cWRhN0RYU3pPVjJGSnRuV1QzbFU2ak5uMC02ZDF1M1FiekdTNnp2WUN4Rk1FQ0FDNndzUGNJWHlLa2I2RlJxbzNpdDZaWURrQU1YaWJvVXNFSkpvandFeGF5dw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-02T19:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Global Forex and Fixed Income Roundup: Market Talk - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPWmcwZzBxVUFCSlhDZGh5YnlWMTU3REozeWRBMnRXSEZzVmFVa0c4ZTZsa1RkNmlGdTIxVDlZUkN3bWNRWjJHb3o3UzNnTUt3SnQ5dGNDcTAxZXJiV3hIMlpxMnBTMnBWZVVPMmpTYTh1eEk4N3B2X3VvbjdNUmEtX0t6WG9PZk1pS1RXREktTDN1aFFsMnVIRmpoS29IeDQ?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-02T18:43+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股下跌288點 外資調節記憶體及成熟製程族群 反手敲進台積電 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxOX01iajJJT3dfRXdoVGEwUFliempaNEV4ck5TdFdpYzdGcWQ5WXk1YzNxanNkZVNMdlBEeG1UZUFlMHVucy1xUzdoMGtOSm9OQS1tX1JvRkx2MVRvazNXOGtUSzg0SjF5V1FnbXVWb3hxcU9wdS0taHRWMWRiQ0YxQmV4TlMzWDBndVl5N3M1cENMZXRtWkhsc1NmdnMxSjFicGVtQm1rWS1YNmtrN2pnd0hrNndoUkNvdXU4ZGpvWmgtUzJPSTlHc1lDUFpYSUE1c2NnNlhhZVBkc0J4M2JJNHNrSmJFeFEzNlJKYmRUMGlYQjZLY2t6RnhnWTh5RHB4NzV5cE1ZZVpTREJwNEhjT0ttdG1LYWVDYlhZYTdkb0NmSVBRT0JZN1EtT1VWaWtOdWVZU01WMmpNUEtPTGx5RmJtY3JvVmR2T2VXR1IxYmN6RmxXdEloNkVJeHppTURTU1ZuTUxCZk9uZEZpb1VNbXhPY1RIanhScDlCSW44ZEdjSGNqNVltTFVVUWdBYUhlWUppNE9XMVRDQQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-02T18:08+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
-  "oil_watch": [
+  "oil_watch": [],
+  "anue_headlines": [
     {
-      "title": "WTI Price Forecast: Clings to gains above $83.00; bulls lack conviction amid mixed cues - tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRnM3aVFSeE5Nb1FFMHJ2ZXZYSEV0ZDdvazY5dV9heWZ3Snh5NXptcHBRRG43U21Jc0NKU0hpVTdZZ0JRcDltYlAtanFqRjE4eFBRTTl2WnZ3T3puOHE4Y3ZFTlAzd2JsNWIwWXlkdHN2bnhkd3FfNEowOV9jbjQwMllIQUhHZmk4Uk1zWFd6OUt4dnIwSjZxTjhiNUhreEFQaDBxNF96U1RKOU9JWUpxcFFkbGNiQXQyVzdhcEo1VHQzeGNhMzNURXI0Q3hfRWQxTE5sVFRSbVFxWlBjMmRjZEpyMU5hZGUxRUE?oc=5",
-      "source": "tmgm.com",
-      "published_at": "2026-12-01T16:38+08:00"
+      "title": "輝達五年訂單邏輯遭正面挑戰！Meta傳租Crux AI與谷歌雲TPU 兩筆合約估達數百億美元",
+      "url": "https://news.cnyes.com/news/id/6678875",
+      "source": "鉅亨網",
+      "published_at": "2026-12-03T09:20+08:00"
+    },
+    {
+      "title": "巴菲特辭世 細數拍下「股神」天價慈善午餐中國人",
+      "url": "https://news.cnyes.com/news/id/6678856",
+      "source": "鉅亨網",
+      "published_at": "2026-12-03T09:18+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-02T14:52:45+08:00",
-  "checked_at": "2026-12-02T14:52:45+08:00",
-  "news_updated_at": "2026-12-02T14:52:45+08:00"
+  "updated_at": "2026-12-03T09:28:35+08:00",
+  "checked_at": "2026-12-03T09:28:35+08:00",
+  "news_updated_at": "2026-12-03T09:28:35+08:00"
 }
