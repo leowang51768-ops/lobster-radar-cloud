@@ -1,51 +1,51 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 9,
+  "risk_score": 11,
   "risk_reasons": [
     "費半明顯下跌",
+    "NASDAQ明顯下跌",
     "日經明顯下跌",
     "韓股明顯下跌",
-    "台股明顯下跌",
-    "出現重大風險新聞"
+    "台股明顯下跌"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -2.6%｜NASDAQ -1.9%｜日經225 -2.7%｜KOSPI -2.0%｜台股加權 -2.6%｜恆生 -1.7%",
-    "⚠ 全球市場風險｜美債10Y 5.00%｜VIX 21.2｜WTI原油 82.03美元 -2.8%（高於常態，觀察）｜布蘭特原油 87.76美元 -5.6%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 -2.8%｜NASDAQ -2.0%｜日經225 -2.7%｜KOSPI -2.0%｜台股加權 -2.6%｜恆生 -1.7%",
+    "⚠ 全球市場風險｜美債10Y 5.02%｜VIX 21.7｜WTI原油 83.07美元 -1.5%（高於常態，觀察）｜布蘭特原油 91.44美元 -1.6%（高於常態，觀察）",
     "⚠ 全球市場風險｜What the Swarm of Interest-rate Hikes Gathering on the Horizon Means for the Stock Market Right",
     "⚠ 全球市場風險｜Southbound Capital Flows | Net buy of HKD 3.781 billion; Significant divergence in AI hardware ",
     "⚠ 全球市場風險｜Hong Kong Stocks in Focus | AI hardware stocks opened higher but trended lower; many names in t",
     "⚠ 全球市場風險｜Hong Kong Stocks Midday Review | Hong Kong stocks surged then retreated, with the three major i",
     "⚠ 全球市場風險｜Waning faith in AI, a sharp plunge in Bitcoin, and rising expectations of interest rate hikes h",
-    "⚠ 全球市場風險｜U.S. stocks will enter a 23-hour trading week next week—what changes will Asian investors face?",
-    "鉅亨網｜盤中速報 - Applovin Corp - Class A(APP-US)大跌5.04%，報380.63美元",
-    "鉅亨網｜盤中速報 - 直覺(INTU-US)大漲5.16%，報286.58美元"
+    "⚠ 全球市場風險｜Spillover Risks from U.S. Equity Sell-Off: South Korean and Norwegian Assets Bear the Brunt, Wh",
+    "鉅亨網｜最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+    "鉅亨網｜Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9373.995,
-      "change_pct": -2.6
+      "price": 9362.482,
+      "change_pct": -2.8
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24233.328,
-      "change_pct": -1.8
+      "price": 24186.78,
+      "change_pct": -2.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7325.19,
-      "change_pct": -1.0
+      "price": 7297.07,
+      "change_pct": -1.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 51168.48,
-      "change_pct": -0.2
+      "price": 50760.79,
+      "change_pct": -1.0
     },
     "VIX": {
       "label": "VIX",
-      "price": 21.17,
-      "change_pct": 14.6
+      "price": 21.67,
+      "change_pct": 17.4
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -69,18 +69,18 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.0,
-      "change_pct": -1.6
+      "price": 5.022,
+      "change_pct": -1.0
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 82.03,
-      "change_pct": -2.8
+      "price": 83.07,
+      "change_pct": -1.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.76,
-      "change_pct": -5.6
+      "price": 91.44,
+      "change_pct": -1.6
     }
   },
   "active_news": [
@@ -125,6 +125,46 @@
       "risk_score": 2
     },
     {
+      "title": "Spillover Risks from U.S. Equity Sell-Off: South Korean and Norwegian Assets Bear the Brunt, While Global Economic Drag Remains Largely Controllable - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNXzhEWG1YWnZMb25jYXJyMmdOVWxiOVduX3hnMXR5Y0h2d1o3S1dMTHFZWFd6c01CTnRsZ2lPLVdzVWhjOXFXN2R0WDh6MnFiSnc0RmNXekRyVzVtR21ZYVVCd1R3akVhdFFuTVR4WWtselFPdDFnSUx1TGlwdy1uYlgtLThReWZaZkJmTmtNeThQM2tDVUxtMl9hWWYxLXhG?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-05T05:37+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "JD-SW(09618) Stock Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOb0dOaXp2ZEUyQTZNWW1PenRld1NucTB5VDFURjhXS21pVEVoZjhkUS1ERTBMVWVtWmxpMDUzeHdlZnNrS1pocW1jWEpQblNlMWh2QlROWDBZT0dCYk5IOFB2OG8yWGFzcDFhTHd5OERMS292WFFibmhvaHNRMFhvZjJpXzQwRFpSa1B5d1ZFUmpCSTNLaGRBTHBZMUVsRkl4ekptMUh6RTJJMHJWMnZDTkNOMHZqWnEwSU05eVJsRjJ6c0FZdDU4T1FQVDB5NlZfUFBzMDRUSG9LdVZ6N1FTTGlNeTVMX2x2NlEzVVRJTDJkeHkwWS10QmlFS0swZXZ5ZTNIZF9zczV0ZVdVd1pRblZVS0Yxdl95Qm5kal9nVQ?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-05T00:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Kweichow Moutai(600519) Stock Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPeHRfaGl0WmlPODdIYUhTYUttMGNiaWtzdmVSR3VLTkI3NWRaOTl3X3dQNFQwUk1SQndFcDRmcWdISXphU1M3Z1huMUxULVB5VVNtTllsbEVyM1NCc3NQYTNyWkItYnFxSmF5eUtuV1RaVGNNMWdseVBoMDRuem1vVDFIRDhHWXFnT2tCenFVczBOelVOajJuZnZlSm5EM21vSGFlLUpmM0pBak1HUlIxZFdqWElrcFctZG9Ob0RIOXBkeW5fbW1tZFZBUDJCdVFOOHRBWjliMll3UGFzWmJhalV1Z05EUUUtdmhCWUhnWkxzYmdTb2RneUJlQWNROGQ2QjJYU3JETXlYdTBpbUFtRzdYRFVaSzJ5cm9PQzZpMW80aHc?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-04T22:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Taiwan Semiconductor Manufacturing Co Ltd(TSM)股票12月4日開盤下跌3.61%：關鍵驅動因素揭曉 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGNwS3hraF9iX0Z2bjNlYVpZeEZSM3U1ZERZQWRKeUdHNVJFbno3T2h2RHRyVzVUVEh0WnAwb2xHb0tUY3FiWkNmU0RlY2NCMEt1b09QaHU3Z01uZ0hFNmtWR2dKeTlTN0hLWG9XWHo5SFJMaDJFNWJrdnVfQ2N2Z29vSWw4RjRvdkFmSDJ0bTlNWEZN?oc=5",
+      "source": "TradingKey",
+      "published_at": "2026-12-04T22:48+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "年末送禮直接送台積電股票！萊爾富「羊年發財卡」12/9開賣 登錄序號抽台積電股票1張 - 威傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZX1p4bVVmLVZOX1VGZDFYSl9wNGR3NVBXVlRqYTh0RnJEWnFWZjQtRE81bl9MdURRR3UtUV9xN2dSR0tBZElZMDhR?oc=5",
+      "source": "威傳媒",
+      "published_at": "2026-12-04T22:07+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "U.S. stocks will enter a 23-hour trading week next week—what changes will Asian investors face? - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRE9TQ0xmWE9HWVkyQ0RWc1ZheWV5YXlSTGpfS003SnkxRjFYZTNYX09HS3NEbDI5aWtpZWtPcGNRVHhDRUJCY3NXRFF3NWNlVjJqQ2tMSlEwYU05VEEwREFGemFXR1FpaUc3S29XNXVJcTVtWVI3S2JoUWFkaE9Rb3BTNHRYWHdSTUZsNzczaHlDM1ZERFE?oc=5",
       "source": "富途牛牛",
@@ -133,50 +173,10 @@
       "risk_score": 0
     },
     {
-      "title": "綠城中國(03900.HK)前11個月總合同銷售額1828億元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4xY0Z3eWV1TVF0ZU1SdTVRY0xkUEZGcGQ1NVRfcTJRaVNSYnpscnlBbGVzTV95SkJVODhudzNGR0JvcFk3MWVYUkdoX0MyUklmWjQ4R2l1U3prVUlxMWFONEs3cUE2RGNuMjVr?oc=5",
+      "title": "中國儒意(00136.HK)12月4日耗資7222.56萬港元回購5960萬股 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hVWJ6cDRrenVYNFdyQTVZZ3U4RjY1YTBuUS1HVkcxOWtobWc4a1c1cTFBUFRYaWp3czk3U19wX2UybzZ0T1FwbVpvbE1uMW40bzNpWGNIa21ZOUIydEVDZTNzZk16U2VxdE1j?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-04T20:51+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "As \"AI trading\" regains momentum, risk-off sentiment remains strong. European equities captured nearly 70% of global equity fund net inflows, while money market funds and the healthcare sector also attracted significant capital. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNGV3cUNURmktZUlrRVpSd0xHZUNHM3FlOVZwQXlLeWxNZ2E4dTd1NXd0dDA5LWI2MHh4b3NCMElkdHk1UGl5VGRMVm9BS0RyZ0I0WDhGMGFWeFRqclhKM1BTTUVTT1VScm5zUENONVp4VkI4QWdzWXoxbXpxUndRQUtvZmNqLXV2dlZoSUlfcW4taUM3Z2phTlpicXVJaTZqaWc2WmRIaW84Y2c?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-04T20:13+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "護國群山加大全球布局 台積電、緯穎領軍對外投資逾23億美元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxOaVQ5ckxBNVBzVnpDRUJaNU5uclhxTy1YWFdGeVM0dnByZ1FJSjY5Nmhkb3pPWE1udFozX0stNTZSOTdIY3MtUm9MTmo1Ty05bXc1UmdlZVZrUkFTUDZQX2N4c3JZZzYtZXNCQjlLMVpubDQtbXI2V1UzcW9YLTFvSFpjWmh3ekh0TVZPSmY5bDl0WDNLSXBBUWxOUFBjZFJGSFJsR0gwSm4tcENOSUpRU09hbUU3a2ZhN2VmNlowelJzRm9MZkNkVnY1VVVJRmhIR0pUN3BOQmNlZGVPVWNzRm1LU0tDOUhZY1pRQktKaGE2ZDNhVC10aEdScHJ6MWNBQ1ZtNXpia2pSM0VHZmlXeTJxYjdMamZwbUV4UlJwZ3R3aTlfS0d2MWNsYXUwc2ExZGNqT2k5YWstem9GUEJLc1VOcFVta2tpZnpONEtocnFZckx4dldIZHRGRmo0VHJCMjhfc3NlUkgwSXFnaVNXTWNrVlZhZWRWR29KNDIxeG9jRk8wdmZ6cHVvclA?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-04T19:53+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "外資轉賣412億元 倒貨00406A達12萬張最高、調節金融及面板雙雄 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPNEhwSGIzNlVPb3FXdzhzdy10QXlQMXU5ZDdnb2xXd2NYcDdRa0hXaE9kZ0tzSUZ5OU5tVDFNeDExUkprNEFzVlFsaEVuMWU3R191bnhUaVROeUR0Yno0QlZEdThfb1VjTngtaVFSQXc1RUJpSG40Mk9VQjNGOUtLMjBHdmRSZ1I1YXQ4X1p2anFNbjBUak1nNFFROHJQZS05QjB5X19QRFZKN20wZDdsbTdfWlY4cHJpY3hQbUVxRjhmcWg2bzRPcFhTcVJGS0RrdVRzbnJ2cTc5SVB2OFJvckVvMVkzOEVoUmd0dnhfYnVHdHg4S1Z0MXRBZTZFYS1NaVVFcDc4ZndtZU5EcEhGYmpSd3dSdk15NDlwblRnRGpkS0hiRnlvYjBNSm52YUlKV3lzWk1RYUFrREF1NUNyOXdRcDU5NG9FWDJFVEc1QkhjX3UtVGJxVVJsRm5abnN3Y1lXMzlIcWdreFFiNkg3VFp0RGM?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-04T19:47+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "黃仁勳醜聞加劇資金退場！台積電股票失寵 兩大指標發出警訊 - 知新聞",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBqRGZSSGsycmFqa3pWLVd4NEtsZDlyQmxvQTRvOFVkamcwaUtiOEloRzhSSFF0VlNmTUdxemR1RzhkaEdRTE9nbzZzOW9kbGVyY3V2ek9jaVFqWTg2VDJTY0xBWThXLWlGUzFGSDRQcw?oc=5",
-      "source": "知新聞",
-      "published_at": "2026-12-04T17:57+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Alibaba Group Holding Stock Slides 2.8% in Hong Kong - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWF95bmpKSWZpaU5kdHlmZ0RCOS13SW1SWi0tcWt6Tks5Q0xfbVVUQllzbTJrakpMZ1AzNmFnTHFjZl9lM1lSaFQ1UjNlaGdJQ1BPVmhoTnZzNmNGVmFnangyMkttelQ4Rk0xNFF4UzM5RlgyX0JtUzVhSU45MGREZmNGN0cwa2RYeGpvM01ZbjQtMlJQWkJQVHZlRk1CZlZGLVE?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-04T17:46+08:00",
+      "published_at": "2026-12-04T21:04+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -184,20 +184,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "盤中速報 - Applovin Corp - Class A(APP-US)大跌5.04%，報380.63美元",
-      "url": "https://news.cnyes.com/news/id/6680937",
+      "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
+      "url": "https://news.cnyes.com/news/id/6681280",
       "source": "鉅亨網",
-      "published_at": "2026-12-04T23:50+08:00"
+      "published_at": "2026-12-05T06:50+08:00"
     },
     {
-      "title": "盤中速報 - 直覺(INTU-US)大漲5.16%，報286.58美元",
-      "url": "https://news.cnyes.com/news/id/6680936",
+      "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
+      "url": "https://news.cnyes.com/news/id/6681260",
       "source": "鉅亨網",
-      "published_at": "2026-12-04T23:48+08:00"
+      "published_at": "2026-12-05T06:50+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-04T23:55:25+08:00",
-  "checked_at": "2026-12-04T23:55:25+08:00",
-  "news_updated_at": "2026-12-04T23:55:25+08:00"
+  "updated_at": "2026-12-05T07:14:12+08:00",
+  "checked_at": "2026-12-05T07:14:12+08:00",
+  "news_updated_at": "2026-12-05T07:14:12+08:00"
 }
