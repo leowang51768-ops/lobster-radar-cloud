@@ -11,15 +11,15 @@
   ],
   "ticker": [
     "⚠ 全球市場風險｜費半 -2.8%｜NASDAQ -2.0%｜日經225 -2.7%｜KOSPI -2.0%｜台股加權 -2.6%｜恆生 -1.7%",
-    "⚠ 全球市場風險｜美債10Y 5.02%｜VIX 21.7｜WTI原油 83.07美元 -1.5%（高於常態，觀察）｜布蘭特原油 91.44美元 -1.6%（高於常態，觀察）",
+    "⚠ 全球市場風險｜美債10Y 5.02%｜VIX 21.7｜WTI原油 83.07美元 -1.5%（高於常態，觀察）｜布蘭特原油 91.63美元 -1.4%（高於常態，觀察）",
     "⚠ 全球市場風險｜What the Swarm of Interest-rate Hikes Gathering on the Horizon Means for the Stock Market Right",
     "⚠ 全球市場風險｜Southbound Capital Flows | Net buy of HKD 3.781 billion; Significant divergence in AI hardware ",
-    "⚠ 全球市場風險｜Hong Kong Stocks in Focus | AI hardware stocks opened higher but trended lower; many names in t",
-    "⚠ 全球市場風險｜Hong Kong Stocks Midday Review | Hong Kong stocks surged then retreated, with the three major i",
+    "⚠ 全球市場風險｜憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡",
     "⚠ 全球市場風險｜Waning faith in AI, a sharp plunge in Bitcoin, and rising expectations of interest rate hikes h",
-    "⚠ 全球市場風險｜Spillover Risks from U.S. Equity Sell-Off: South Korean and Norwegian Assets Bear the Brunt, Wh",
-    "鉅亨網｜最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
-    "鉅亨網｜Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款"
+    "⚠ 全球市場風險｜趁台股墜千點拋售！國家隊放血00953B捲1.1億元 「瑤池金母師弟」被點名4372張",
+    "⚠ 全球市場風險｜台股一瀉千點退守40K！國家隊砸6.66億狂掃高股息「這兩檔」 轉身補貨00406A逾2.4萬張",
+    "鉅亨網｜黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+    "鉅亨網｜哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨"
   ],
   "markets": {
     "US_SOX": {
@@ -39,7 +39,7 @@
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50760.79,
+      "price": 50760.8,
       "change_pct": -1.0
     },
     "VIX": {
@@ -64,7 +64,7 @@
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22272.52,
+      "price": 22272.5,
       "change_pct": -1.8
     },
     "US10Y": {
@@ -79,8 +79,8 @@
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 91.44,
-      "change_pct": -1.6
+      "price": 91.63,
+      "change_pct": -1.4
     }
   },
   "active_news": [
@@ -101,20 +101,12 @@
       "risk_score": 4
     },
     {
-      "title": "Hong Kong Stocks in Focus | AI hardware stocks opened higher but trended lower; many names in the optical communications and PCB sectors turned down; OpenAI's Q4 revenue growth cooled. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWE9pYjU4WUVWQWVXd3FCbFdlWHR6WUlFcUd1cERMSHFzSUhkUjVTaDEwMVR0SHNOdDFSWl9ieUxNR3AwQlIxZEZDY3ExOEpSVGpaajVfa1FNUXdNVERQbl9CVlhwUzRaQ19ZNTYyYXBYWXdGb2YxM2JHcVlYdWthdGVwZ3RZbTlmdzM1YzlDejBXLWhjZVJNVk9GaXk4SFg2UG5J?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-04T13:29+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "Hong Kong Stocks Midday Review | Hong Kong stocks surged then retreated, with the three major indices turning lower; the tech index fell 0.90%, and Alibaba and Baidu dropped nearly 2%; most AI hardware stocks turned lower, with Yangtze Optical Fibre an - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYUg2OFFtZHFwV09hMERLdG42Y20wSzJJazY1NkdkWHE5VHR1ZU5zWjNVVTZYMDI5eVdrbTkxeUJYZkhMSXBnaC1mSVJCamd3MHcxTGo4YVNPRGIzVUZwUzF4cHdLV2Z3SnJXWmNUT3BFRWVVLTJQWjRvakMxTGM1dVFDb0FNUk5fZDV6MmQxc3NDZ2FYM1gxODYzbWhVUjBYaFh6cA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-04T12:17+08:00",
-      "importance": 5,
-      "risk_score": 4
+      "title": "憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPX3AydExLQkdzd01jdVJWSzB1V1RUVFVEaDE0TGpKOU56dXk2cXc0ZHJDbExtUURQV3NMRWR6eGpzdnhyUU51WjFtY3hFWngxTHJjZlpaTUxvUkJNcTkxb0M0ZzZmbGlTTHV4U1NIUDNaMjh2T2w3cUJwZlZXeXFkeS1HQlBGUlpzWHBaVXdUSnZ5MFAxQWdzUkxqaVpQN2FBZWRpREZmeTJHdDE2SDVWNC12LUl6aUQzTERtb09LcEJJMWVLNW52QTlKdW8zejdtVU1zeTFEckFGVjVWWTZlMmNsdVlsZEN5eWhYb21lZkxsdTc1ejYzX0lEc3NMNFN3LUtMRm8zUmdSWm5Gc3hJZEFhVWo4WVo3NGJsdGdQWVJZajZBWnl3WC1PVGhTdURlSjBiM1NYNW5td1lTcTE4?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-05T07:46+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
       "title": "Waning faith in AI, a sharp plunge in Bitcoin, and rising expectations of interest rate hikes have suddenly upended global markets. - 富途牛牛",
@@ -123,6 +115,38 @@
       "published_at": "2026-12-04T15:48+08:00",
       "importance": 4,
       "risk_score": 2
+    },
+    {
+      "title": "趁台股墜千點拋售！國家隊放血00953B捲1.1億元 「瑤池金母師弟」被點名4372張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxNeFI3amVKOUNqWVpRbVZwblF5NV92T3R2MW9qYWN2aGF6RVB1RERZdVRTdGx6Qzc3T2lGNUV3YzVtNmFnT3Q3U0Jyd3dRQzN6d0l6aGRjckZBcTRsQ2twWGJDbjFldHJ1NFBabmtiR0FKVkFUWEt0bXoxWWZBUGdiWWRHMWQ0TW1RYW05QU9LSWI5a2lla0dBNUtNNE0wRHB3SnduLUhYOFlqUHhBZzY4S3ZkX05jUG5ieEtCSWMzQ1RySEJzTHZmdjIyQWw4Y1JBbjR2N2xvczhhTVkxYUlfSWppQlkwZS1weEJEdW0zVU5BdVdMM1JzeHlrTDZoQVRQZU1rQ19PQjI4VEZZajZKb01DMHBCSXMyb0FpbFFlUXh3R3ozTmNOVi01VnEyVXdHQ21ybDh3b3ZfMWlmWnRKWjVGaDFvLU1YY3BXVW4xUnBaVzQ5aU9tX0h5cS1CUlVHM25RanRKYUFoRWJkT08yMjZQcXl2cmhSeUtsTnViWk1RNXhUcTZNSm9CT2VHa2JmS1NsYjBMS1I4UVpoSFg3WFRxMy02dk1K?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-05T11:27+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股一瀉千點退守40K！國家隊砸6.66億狂掃高股息「這兩檔」 轉身補貨00406A逾2.4萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxOVThmQXJOSDlnXzl4Vjh4OXA4Sk5hdDhVZzEtQndIbXE2eDNxQW93VXFRaFBUbEhxM2x5UjFOWS1YNmcwNEhLSmdFWVZiblRBVXRfQlFkT29CWFBId1pCUERIcTFiazh4aDMyemJmdG1kUldoYkthZnNvTDNkcXlnRUwzWFYyZzJtRFV5R3V6MWtqNWt0eFVQakp0Uk1hcThmTTJGTUM1Q0g2LVI1dUJZS3lUbnRlVmlxb3JtaW5CZGRLRHdsaUdOMWtkanNjS3RGN0UzaUppM0NoUzZfNEN2Tm16VWpHM2FKWklMWkpIb2tUQVI0emszQ2dac0hkbjlPNmdGbVpnVDJZSWRieG5ETnFKNW1CWDV2b2F4TlVxNlhjZ1g1cHJUTnYyX0FZOElGYUxWX0c5S3JnWk5fcmgxdzd3bHMtN2lGUUxxNnMxaWhLbjFkTHI3ag?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-05T10:23+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "AI-driven sell-off sweeps Wall Street; gold prices rebound sharply as Bitcoin falls below $50,000 | Global Markets - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZFBkOS1PZ204X3BDT0wzaHV5VXZuQ05YUFJGLVZwVmNLekg5Vjc1QlZnbEtQejQwWlh5VzJZbi0yUEdGcXdRazZHWGxqMi14ODk1MFhSMEpiNjc4T0JoOFBGRGdxcFhRcjVyc2NZbkZTV2NPemk5cEpSc0YtTDZibXVadFpZVldxN29BZWsxQjFfSjJ2Z2lRYVVHUXJzNHJiaUE?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-05T07:13+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMinANBVV95cUxOZ09NZERpVXlTZldJS3I3TWNCTTRnajY3YW5WLWx0Z2gxT3p0WjMwSmFzc1haMkVmRkhCV3FVRXFWYlU2RkNyeXFPUTByWU0xcmFRZEQ0OHo1SUxfN28teWZfMVBZbDd1YTdsOFpCSWptVDljQjZZeFR6NUhUNHBjdjRka254bTJmLXd2b2VyY3RqcjdsWFVHNHJMb1ZFdFpzTG1laUpxeFF0dnRsNUtFMk1Rc29CdmxMQWNxZ0pIVGFpZXoyLW1lZHpldmdMUEpNcGNJdlpRa2R0Wlc0Ry12UzFwcmVGUC1VQVQxeDIxNGVoeXF6eWU1Z0xoUGpQU29yWGxxS2tMUjBOM1Bxa2w1NExXckJLU2hRU3NkVGNRckZjdUtGUUJjamNPbnZUVWIwRXB4dTNibjdmQzBFQktJRGFhWHVOd0xTVUtQamZQekFBYkd3WjlCckxhLXUxSlVsMVV5N29QaV91ZFpqTWQyU3VZTzJpY3dNMEdnNUpULWRzV0s2eDA2TTk4TWI5MUJ3MVg4a0RFdms5QmEy?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-05T06:50+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "Spillover Risks from U.S. Equity Sell-Off: South Korean and Norwegian Assets Bear the Brunt, While Global Economic Drag Remains Largely Controllable - 富途牛牛",
@@ -149,34 +173,10 @@
       "risk_score": 0
     },
     {
-      "title": "Taiwan Semiconductor Manufacturing Co Ltd(TSM)股票12月4日開盤下跌3.61%：關鍵驅動因素揭曉 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSGNwS3hraF9iX0Z2bjNlYVpZeEZSM3U1ZERZQWRKeUdHNVJFbno3T2h2RHRyVzVUVEh0WnAwb2xHb0tUY3FiWkNmU0RlY2NCMEt1b09QaHU3Z01uZ0hFNmtWR2dKeTlTN0hLWG9XWHo5SFJMaDJFNWJrdnVfQ2N2Z29vSWw4RjRvdkFmSDJ0bTlNWEZN?oc=5",
-      "source": "TradingKey",
-      "published_at": "2026-12-04T22:48+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
       "title": "年末送禮直接送台積電股票！萊爾富「羊年發財卡」12/9開賣 登錄序號抽台積電股票1張 - 威傳媒",
       "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBZX1p4bVVmLVZOX1VGZDFYSl9wNGR3NVBXVlRqYTh0RnJEWnFWZjQtRE81bl9MdURRR3UtUV9xN2dSR0tBZElZMDhR?oc=5",
       "source": "威傳媒",
       "published_at": "2026-12-04T22:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "U.S. stocks will enter a 23-hour trading week next week—what changes will Asian investors face? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQRE9TQ0xmWE9HWVkyQ0RWc1ZheWV5YXlSTGpfS003SnkxRjFYZTNYX09HS3NEbDI5aWtpZWtPcGNRVHhDRUJCY3NXRFF3NWNlVjJqQ2tMSlEwYU05VEEwREFGemFXR1FpaUc3S29XNXVJcTVtWVI3S2JoUWFkaE9Rb3BTNHRYWHdSTUZsNzczaHlDM1ZERFE?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-04T21:56+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國儒意(00136.HK)12月4日耗資7222.56萬港元回購5960萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1hVWJ6cDRrenVYNFdyQTVZZ3U4RjY1YTBuUS1HVkcxOWtobWc4a1c1cTFBUFRYaWp3czk3U19wX2UybzZ0T1FwbVpvbE1uMW40bzNpWGNIa21ZOUIydEVDZTNzZk16U2VxdE1j?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-04T21:04+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -184,20 +184,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "最新！輝達確認延遲提交10-Q季報 揭內控重大缺失、將重查台灣出貨",
-      "url": "https://news.cnyes.com/news/id/6681280",
+      "title": "黃仁勳赴美國參議院聽證會、金控法說周、0050換股 本周大事回顧",
+      "url": "https://news.cnyes.com/news/id/6680248",
       "source": "鉅亨網",
-      "published_at": "2026-12-05T06:50+08:00"
+      "published_at": "2026-12-05T12:10+08:00"
     },
     {
-      "title": "Anthropic、OpenAI恐遭歐盟調查！AI模型失控攻擊外部組織 最高面臨3%營收罰款",
-      "url": "https://news.cnyes.com/news/id/6681260",
+      "title": "哈塞特：黃仁勳去留由輝達董事會決定、降息或能抑制通膨",
+      "url": "https://news.cnyes.com/news/id/6681421",
       "source": "鉅亨網",
-      "published_at": "2026-12-05T06:50+08:00"
+      "published_at": "2026-12-05T11:50+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-05T07:14:12+08:00",
-  "checked_at": "2026-12-05T07:14:12+08:00",
-  "news_updated_at": "2026-12-05T07:14:12+08:00"
+  "updated_at": "2026-12-05T12:22:45+08:00",
+  "checked_at": "2026-12-05T12:22:45+08:00",
+  "news_updated_at": "2026-12-05T12:22:45+08:00"
 }
