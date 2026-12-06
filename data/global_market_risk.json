@@ -13,13 +13,13 @@
     "⚠ 全球市場風險｜費半 -2.8%｜NASDAQ -2.0%｜日經225 -2.7%｜KOSPI -2.0%｜台股加權 -2.6%｜恆生 -1.7%",
     "⚠ 全球市場風險｜美債10Y 5.02%｜VIX 21.7｜WTI原油 83.15美元 -1.4%（高於常態，觀察）｜布蘭特原油 91.63美元 -1.4%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜全球原油供給過剩潮來襲 專家估油價恐跌至每桶60美元",
-    "⚠ 全球市場風險｜Non-farm payrolls data unexpectedly miss expectations; Yardeni abandons forecast of a 50-basis-",
-    "⚠ 全球市場風險｜憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡",
-    "⚠ 全球市場風險｜川普超愛台積電「求子神器」！動土完直接帶上空軍一號：我想留著這把",
-    "⚠ 全球市場風險｜川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億",
-    "⚠ 全球市場風險｜NVIDIA Admits to \"Material Weaknesses\" in Financial Controls and Delays Q3 Earnings Report, Ini",
-    "⚠ 全球市場風險｜台積電亞利桑那廠僅佔產量10％ 美半導體供應仍依賴台灣",
-    "⚠ 全球市場風險｜輝達重查出貨 專家：台積電影響小、組裝廠防庫存"
+    "⚠ 全球市場風險｜輝達出口管制再升級！嚴查台灣AI伺服器供應鏈「2大廠」傳暫停出貨",
+    "⚠ 全球市場風險｜台積電美廠產能僅占一成！外媒揭殘酷真相：美國半導體供應仍離不開台灣",
+    "⚠ 全球市場風險｜AI多頭轉「慢牛」 台股外銷連21紅、中長期挑戰5萬點",
+    "⚠ 全球市場風險｜買股票注意 ！美股12/7明天新制上路「交易時間規則大改變」，台股影響/4 家券商一次看",
+    "⚠ 全球市場風險｜台積電低碳電力新布局 點火CCS產業鏈",
+    "鉅亨網｜手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億「這縣市」最愛修手機",
+    "鉅亨網｜慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機"
   ],
   "markets": {
     "US_SOX": {
@@ -85,35 +85,75 @@
   },
   "active_news": [
     {
-      "title": "Non-farm payrolls data unexpectedly miss expectations; Yardeni abandons forecast of a 50-basis-point Fed rate hike next week - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYW43Yy16MUJFMVptMWVfTktwWWVfSFktdHFDQThiVHgyVnd3WXVfOGY4Qnh3dXNtSjh1ZkpEbWFnSWlDbXVUd2Y1cjBqYXdWQzhDZ2hfSWpjS0M5ZzYySHBqcUNaTE8zbnVqcTFUVXJ6TDVnM0I3clZCMVFfTlZVbXJkOTJ1eGxNNEtqdlNwSldfR3UzS09mcE11LWtvQUlYSzZVRFU1Q3NsYWstTTVYbzlzSHRoS3lyam9GdTdiSQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-05T09:10+08:00",
+      "title": "輝達出口管制再升級！嚴查台灣AI伺服器供應鏈「2大廠」傳暫停出貨 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPXzM2SXBTOEl1WjNVaHk5dTNYMF85MHNmWURkUFVKNG01WmNEYjRXanpiNXhGelFMMkVUZnluaVBXd25ENVZTWEYwSTRtVWN2YTkxR3NGSDZwVnJJOXpRcW1pbkRRLUx6b3QxNVdGNC1wZnEtdkZXS1NNMVVhMFJia0ZBX1Y4SGFfRkZLNVBRSnNFMmJNNWZyb1RvT1BkdEhlcVZ4Y3lrUzQwVmVYNGVoVmw2UC01LS1yckxDVXhDMnZDT3JxVDhiMmpxYTJ1ZnRmUGRsZFBEZExfZ19QdmF3TEIzVGlYb2VhRkZ3OTdTczZMUEpLa2liN0l1Q1drcWxLNDZhc3RpTVlsNHJsVVZUUWVsSGdjV2lnWFBfNjhhaUdHcnRYMFJEdl9WeHV2THVmUFlFeFFSVnFmQmtxMU1TUnRWalJCcmlESkNUZGIxdlF5dy15aFkzMmZVTlh3TmI1OXNuLVRnbkFUcUFQRTR4MDVvMXR6X252am9DMllES1VRZzg1T3AtZFFodUt4Vk1wSU11V3lwU0c2Skk?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-06T07:30+08:00",
       "importance": 4,
       "risk_score": 2
     },
     {
-      "title": "憂美出口管制緊箍咒 台股週五重挫 1079 點失守 4.1 萬關卡 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPX3AydExLQkdzd01jdVJWSzB1V1RUVFVEaDE0TGpKOU56dXk2cXc0ZHJDbExtUURQV3NMRWR6eGpzdnhyUU51WjFtY3hFWngxTHJjZlpaTUxvUkJNcTkxb0M0ZzZmbGlTTHV4U1NIUDNaMjh2T2w3cUJwZlZXeXFkeS1HQlBGUlpzWHBaVXdUSnZ5MFAxQWdzUkxqaVpQN2FBZWRpREZmeTJHdDE2SDVWNC12LUl6aUQzTERtb09LcEJJMWVLNW52QTlKdW8zejdtVU1zeTFEckFGVjVWWTZlMmNsdVlsZEN5eWhYb21lZkxsdTc1ejYzX0lEc3NMNFN3LUtMRm8zUmdSWm5Gc3hJZEFhVWo4WVo3NGJsdGdQWVJZajZBWnl3WC1PVGhTdURlSjBiM1NYNW5td1lTcTE4?oc=5",
+      "title": "台積電美廠產能僅占一成！外媒揭殘酷真相：美國半導體供應仍離不開台灣 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPWnJCaVowbURkS0FURjVvLUZqMkZvNVd0MmZLWTRsS3dSSEdYbzZTdi1hVDRXMUtWa0pyZF9HS0FsY3hscmY4Y2R1VFZnOHlZUFJ5T1lGMEM0MzV1cFV6TVk0blQwVUZ1czU2RXNGZEROREFJM014U1BtbzVWVC14NUdweEp0Q2ZyVzh5OUhwNnhPcXhTUlNQbGdoNUd5ZzhsM0xwNnVuRzE5Rnd0akJWT2hXZmptY0dPc3dnVjBGVXRLZ19HWTA4Ym00YVlGZkVLN1hGWkFSRjYyN3JkcVhEXzd2RXR1anQyMXNvbEM2TFNsWkxodWhNRldBVGZEZUNzNWRMWlp3OEhqNFduVmhQRU1aRUFVNllzWVdxdF90ZFk3dy1RWE1Gd2I4ejZya00xLXBRUDMyR2JnYVVZekZmTkNnbUtWVlZoYTBxemtKVElES18xc3JsNXNybXQyaURZR3FRczh0cXdZU1dsTUxNMmVVcjJTOFlvRkg1MmhzaWZQWlFUaXNmNVpGczF3Y3lIdWdoSEY2dkVubUZONEhOeEg3Umdhb18zbHdOU0dPcGdxNDRmaFJ3RlZqbFUxTF80aFpjMlUzaw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-05T07:46+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "川普超愛台積電「求子神器」！動土完直接帶上空軍一號：我想留著這把 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxPSHp1M1lTUTQ4d1liaFBfLWlMNzdTQVJ5RUwxTGVSWWo4VmlEeGEtODZsc01mRGlvMGkzeHdMVkQ4eFJuU2UxR2dNclYwZExTSy1PdlFVUlhEeUZnV0FVS3AzQVFoYXd3UnRudWVodmxmUU8tZjhPSDB1UF9KaDAxNFVnN0NIUXptVXhWQ0piVTFjQklWdEFXa2kyd19fckxmVEMtWE5ieWdaaWw5a1I4dmUwdllHNUR0NTlQVS1pa2xYS2p0WkVPRjhVdkViNi1HaXA3cm5zaTd6MDM5bFNGNlVBYk1maTEzMGRycG9MUnA4Q205dkt4Ul9ldDBQVW5XOFlqLVZnN0RnckkxMVlpcWNzLXpOZVdsMFRvdkctS1JRRkhjQlVfVU50V3B0ZlJfWDcxb2YtNXRIMzNNN1UtMEFVZjZOMzZCZ0hJYWgxTXRyZmFVUUxaTVhTNGZTWTZTQXdoa3JoYkZTQXh3N2paTWRXNVZrZF9BQXpseHFvSnlJOUFjWG50QTFxTlJPWGVkSy1VSElTRUxUQzMweFpqbkJBckY?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-05T10:08+08:00",
-      "importance": 3,
+      "published_at": "2026-12-06T11:37+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "川普喊台積在美投資增至3650億美元！台積電急澄清：仍是2650億 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxObzJxRmlQUjBOQnN5QS1QU01DOHNIaWJnbnBRUE9nWUpDd2owa2ZfelN5aXY4S2JxZ1prbWZXNnY3VXR5U2pBaExxbFBwS3pXLXd3SGpWUVJqYW5OSVdsVWVrV0xzcVFwanhkR2V6SXRVX01TRlJVUFRQMmZMRlJqUHI2QTZ4MGRaTG84NHlNWjZyUDZvNE9BVUVqQmpQamhSdjVjLWY2QkFkUWs4ZXk0SmxLOG5fUUFWOFhYX29wU3ZPOWxjZkNBVzBDV3A2ek5kYzhiOWNjekplaGt0bFZkUmJOY0NFam1sRUdFWGJaaW9NWkpGSi0tbFNDbzRQU3BkMko0R0JqNHFLS3NneXJqN2k3UEY0SE5aeTFHZWFzc0Y1WVRFZE9HZmhJdklSY2wtOFZVVG1mbmM0ZENhdGFyX1p3LVVPRmkza1BjUzRQVHZzU196S2NBRHNEOURuWVh0U191RldvdEZjS1IzMlV0SFhZbk5kRS1SSy11Uw?oc=5",
+      "title": "AI多頭轉「慢牛」 台股外銷連21紅、中長期挑戰5萬點 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5Ca09YTmpIb1NwZ2RVVkZlSnYtb1padHRaNXlZeTRCaE82MFpWUnFSN1VVMWtxbnBObEFhWHdhbGFIZ0RqeUZGWXVONDN4RVNwZ1F2eWs5NDQ?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-06T11:20+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "買股票注意 ！美股12/7明天新制上路「交易時間規則大改變」，台股影響/4 家券商一次看 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5zemZIdjB4cDRXNEJhTkJIS3dJcXV3cVVHZXRjTVRNQW1ra2JEOF9WM1lYODVpVEV4Q1BlM0hfUEZOcV9obmh1dGtUNjEzb1Vi?oc=5",
+      "source": "風傳媒",
+      "published_at": "2026-12-06T10:58+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電低碳電力新布局 點火CCS產業鏈 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1feEVTY3ZlbVI3blQ5WkZ1N2Iyak5iTUJhV0tWYzlKbjdIZHZZQ1dJaC1PZjkzeWhLVXUwMXc5V3FTbGowR3FFZmgyTlcyVi0xUlhGSXhEMHI?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-06T10:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "示警輝達「台灣供應商」小心？他：恐成為替罪羔羊 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixAJBVV95cUxNUjZwUG9INHltUnJCR2l6T1dQTmNVTmhvYlV2OHpGZ2V4X2lUY3FYTWZHd2J1UHByUW1ERWMyR0FrNG1tZ1FHUmg3ZWIxNE9nNXFLbm9fR1RsRGVjQ2RQMC1zQVNTbmFIOG9ydDBzN0JNMFJrNUhFYUdyX0M5RDVLY3UwWjM3OFR0SWpFX2IxWjlOSHNrdnZzWXNnRlBzNHpXVnU5YWFwWVliU1RwVVhTeGZ1Y1hmQ1p6QWVqNm1mR0hSdUJzbVc2X3JLOTJoSFlSRjdsdl85X3FXRjBSWUxPWEoyNWxkYXlLYVJaUTlJaVZTSzFWUjdLYkc2X09WWDBsdlVaNjNWeHJNMEZoczRqNG4yTDVlLU5LVllUVGFHTVNZa1p2RV9LZmdKTDdNSjhtOGhuWHljM3JTNk9iOEl3c3FXSnM?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-05T09:31+08:00",
-      "importance": 3,
+      "published_at": "2026-12-06T09:24+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "「這2類」台廠首當其衝！輝達急查台灣出貨 阮慕驊警告：台股波動恐加劇 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMisgNBVV95cUxOUkFwdlJReUtKdUJwa0l1Sk5CQzNtWk9hVnUtRm5GOGlTakhIOHppNG5CREZrM1pHVFBEbDZJXzlSSHFlaVJwUTdyLW56R0NuN0NENmVHSEZuQ1Q1RE8yTkU4NEVmeWdCN0lrZnlOX3plVnlZakdhTnhVRUVRbnJ1bWFFVV9EcHVCTmdfbXByXzdyTGJ5NUtwOEFVSTZiQ0RHaGdrTkQ0alVpdHMyY2pMMDg4MnlUejJISnk3emJGUWlBNS11S0FrUzBsajV2VGF3aU4zcHlrVlFYbTFVMklXc2JQMDlOM1ZnVFBRTXl0Ym9UamNnMW1DVlcxNEoyQ3ZFc3BFMm1Oek1EbmZIcWxSVkxsTy1icUFUUXRHQTRLb2t4MlluejNWanpmVEdKbzVSV2RPVEZSR3pQbXJHWnA0SVFSVXpWWHpwQ292YTVuT29lcTF6M1g1Y2lFWVd0d185WDF2dGFJdDBULUJMTEVRVzNvQ3FpdDgxN005QV8xZ3ZLSklnM19aOUpxS2szTTBHc19ZdTFYX3ZWa25vWFpOQ0w2UWdGYjNSVlBadWRBYnB0QQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-06T07:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "費半指數重挫免驚！投信：台股逢低都是買點 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oSzJVVFlMTGRjZUY4ZUl3VGZqZnhJSmhiYVpzbkhQYUFfVW5YRUk1TDFUbER3b1E3SkhBS1FwYUwzclE0dUVGd1IxZWRjUTVqUlJKM2ZpaGI?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-06T06:49+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "「晶片美元」超越中東石油收益 台灣與南韓順差突破百億美元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxQWjJtV3lQODFBU21jaGdkUzFtdnpsanp0S3lLejltdVVVNkZtc2NvWGdfN3pHZ2dRcDV5Rzd4UUpCZGNuby1KNm9RbmpoMUp3b3FreTdnaUZOV1l3eENrWGhIUlVELVUzcnctTEVibHhHVkxlelpMOUk5M1RwbzRsZHRfenB4MlBVZ0Z0ZjV4SHA4RHoxSEs4VmFjZmtMcVNmcjFBNnJDb1FBT3M2SWxhTGhNVThZSmdtb1hJSHZDY3RETmFxNkh6OGM2dk94TUJSXzd3QmdwVE5CZzgtZ0Y4Z0E0OTJCSklGNXRITW5hWWh0STZGVDNINy1OXzR3M1JlLXc3eTJpNWZIT3pIU2hXYW5hRzhCcGtyOUY3M0s5OTJjdTlzYy1nb21iT1Yzc09zMlhKelg4Q3l0U0Z0TDYyNXR4NHRwUjFrZUN5Y2cyeHhrR2k0bVEzRDJJVjZjY0lsdkwxTnAySWcyYUZJVlB4bmZrQzFkY00zNjFsVzhQSUhKWmdCUFhTc1dR?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-06T00:25+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
@@ -128,15 +168,7 @@
       "title": "台積電亞利桑那廠僅佔產量10％ 美半導體供應仍依賴台灣 - 自由時報",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1ZjFaTWJMTG1zb0R2Ti1XOG1nY3V1ZEdxZ1BvaDBNNUNValAyVDAzcUtnM3h6aDZlSUhEblM4Y2NrUmF5Yzc4MVBmcHFUR2dNNl92NVRRdzI?oc=5",
       "source": "自由時報",
-      "published_at": "2026-12-05T22:26+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "輝達重查出貨 專家：台積電影響小、組裝廠防庫存 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5EamRnOWFSQVkxM2ZLNC14SUxyYVd3aXNWS0gzQ29QZW5ydEh4NUFZRmQybV9xTmlOcE4zVnFMbkYwVVRVUy1ST3NkdnIxdlB1NEJQbGx1eGQ?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-05T21:20+08:00",
+      "published_at": "2026-12-05T22:28+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -145,38 +177,6 @@
       "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPeFBTaEpIMlZISjJtdGN1eWFSRzB1dGtmZ1VZZE1xbmZsYU9NS1dSMFNxa053MDUwZGc4NlA1NUlxS0pCNXhKN21KUTN2aXdZa2taZjJjNG5kNW9BeDBxVGZrbGtqQVhrOUVyLUJCRy1SMVc3WTY2T2hRQWQ3WmE0Q0p4LU1NSEFPNDdUT0hKWnExLTlXc3NMYzhWc21wSERpNVAwblpwZ1RRTGxpNi1va2FYMzlxTTJ1QkFHc1Y4YzcxU1N2b0Zib1RXczE1dGFZczBvTDUtSFIzbHNrMjNNZk9TTUszTGFlZ2Y5b3hCSS04clV6OXdFQjZ3RXgtd18zbXVkM2JwSVo2SkZURjl0a09ndFFGdF8yOGduME9jWloxLXBQWjZXS0tYeTNtNDJmWTNhMFJrcDhPbEpxWDdhX01IUjlFcWxORHVpVHRqakg3UzU1VkdTb25HMHF5MmRSNzJaUWpxM1dPb0FjRTNSdGpWUHJPMkJFSmE5NU5kTDBYWGhWY1ZfcXNTRTBTcTNmajNya3k5cWdlTzg?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-05T19:50+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Breaking Through the \"Moore's Wall\"! Goldman Sachs: Beyond 2028, These Technological Bottlenecks Will Define the Semiconductor Industry's Prime Growth Avenues - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYjBRTUxMbHhkemlLN3ZCbW5TMHRySkV6ZUo2a1M2b1lsZ2JFY3lxUXhDVmhyeHM1b2JPNmlQVzliV1dFV0hMN1lVbk03VFJ2Q25HWTB5a0cwR19fY3ZpdXd5WWxqa0NpSVRVNHBZTE5hbUcxU015a05WdDZLVEE1aXFqVWhlOG1ieFlUNGpWVHhwT0xXM0E0S1RNZnVRRWRJUUoyQg?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-05T17:46+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "萊爾富「福袋、羊年發財卡」12/9開賣， 抽台積電股票1張、台積電股票10股、3C福袋同步開賣！ - Cosmopolitan",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOR1FpWEcxai1VcWd4bERjYjFvSHdQN1NYZUxReEVkLU5pc3NQMDlCVkVTNnhRUlR2QVdSOEd5U0VvLV9nTnRHdE1nbUNnSlU0UkJfR2lQMV9HOVlZX3pDNEE4ekZwNVFTMFVDQ05rTXc4LWhsdUROMGZRUmN2MGVXWg?oc=5",
-      "source": "Cosmopolitan",
-      "published_at": "2026-12-05T17:27+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "巴菲特走了股神誰接棒？網一面倒點名「台灣1人」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxPQ1lVcV8wYTl1Y3ljQUl4dWJ2NmhfeHZHd3JrSnl0M2U5eTVuY0Q5X25VVlUxRmFOOHdqZEdjeTN3LUF5YXlkRnZXM2JKWmx0aDdjX1lEWkxyU2VYb2VOZ1N6UzF0WV9HN0RYUnIyOUVkNmNTNEJMT2JNWk16TTJ6T2Z3eGdmOHJmb0MxMVBfMjMxaDFWODRCeWc2ZlozekI3cV91QkRXS3IwSVJGZTNybjlZajdfeWRJOHZ2U0RBVzlKajBjY01jcEI2TVk3T0JTY3lIeEV1dHl5RUsxQlJZQm1PcjhPYVQ2b3BFeVJGOEc3U1lkMEJlelJMSG5HSWRabmlHaFRRajBqN2h1RkJQYnZZTzRfcEhhS2RIN0kxUXdJUDQyRER5WE1MUTdQdUFzQkxaNHlfblc?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-05T16:35+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電外資持股降至68% 創近20年新低 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQRm04SllxeDJzX1hROHlWWXpNR3U3MnlZN3I3S19CQXFkV0NIUE1WNmZmbmVjdHR2N3RBQW9LTGJZV3cwV2k5S29kVkd5ZTN2MlExdl81dTNIZVhKeVNSMFJaOHhjTUx6U29lLU5NYkhZVmVVVmR2SXc0RnJJQldjR1ZuY1R6OXdMSDRiQTNBcFQ3dHVKcktsbFRpWklrN0J0MHNRYjJVT1A4aEdxUWd3d1Q0SEM3aGE1ay0tVnpoczJILVQ2SVlVRkRtelJ0Y1FYNUdJSWltQlNPNkRYbU9vcmpOWUtUVWN1ZDdocGxJVVhpLXdBWXgtMTBFYkJZVGlJNTZVUlFmQlRHQQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-05T15:36+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -189,9 +189,22 @@
       "published_at": "2026-12-05T13:04+08:00"
     }
   ],
-  "anue_headlines": [],
+  "anue_headlines": [
+    {
+      "title": "手機漲價催出「修機潮」！維修店5年營收暴增6成衝破千億「這縣市」最愛修手機",
+      "url": "https://news.cnyes.com/news/id/6681738",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T09:10+08:00"
+    },
+    {
+      "title": "慧友明年本業力拚損平 攜手亞元搶攻機器人與智慧工廠商機",
+      "url": "https://news.cnyes.com/news/id/6680922",
+      "source": "鉅亨網",
+      "published_at": "2026-12-06T08:30+08:00"
+    }
+  ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-06T06:18:24+08:00",
-  "checked_at": "2026-12-06T06:18:24+08:00",
-  "news_updated_at": "2026-12-06T06:18:24+08:00"
+  "updated_at": "2026-12-06T11:55:13+08:00",
+  "checked_at": "2026-12-06T11:55:13+08:00",
+  "news_updated_at": "2026-12-06T11:55:13+08:00"
 }
