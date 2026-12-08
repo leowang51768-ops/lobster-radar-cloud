@@ -5,198 +5,204 @@
   "risk_reasons": [
     "費半明顯下跌",
     "NASDAQ明顯下跌",
-    "韓股明顯下跌",
-    "台股明顯下跌"
+    "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -9.9%｜NASDAQ -3.3%｜日經225 -0.5%｜KOSPI -5.3%｜台股加權 -5.1%｜恆生 -0.8%",
-    "⚠ 全球市場風險｜美債10Y 5.02%｜VIX 22.7｜WTI原油 83.26美元 +0.1%（高於常態，觀察）｜布蘭特原油 92.02美元 +0.4%（高於常態，觀察）",
-    "⚠ 全球市場風險｜Equities: Tech concerns weigh on global stocks - Deutsche Bank",
-    "⚠ 全球市場風險｜A Federal Reserve rate hike this week is all but certain, with more than 40% of economists even",
-    "⚠ 全球市場風險｜台積電赴美設廠恐掏空台灣？美智庫提議美軍退至第二島鏈 日學者示警：川普只在乎半導體",
-    "⚠ 全球市場風險｜個股概覽 | 個股 - 股市",
-    "⚠ 全球市場風險｜盤中零股新制上路首日 散戶狂搶台積電、元大台灣50",
-    "⚠ 全球市場風險｜台灣人壽54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口",
-    "鉅亨網｜同屬馬斯克也談不攏！特斯拉與SpaceX合併破局 分析師憂科技股估值",
-    "鉅亨網｜烏克蘭攻擊煉油廠 俄副總理：國內燃料市場形勢相當嚴峻"
+    "⚠ 全球市場風險｜費半 -10.1%｜NASDAQ -3.8%｜日經225 +0.1%｜KOSPI +0.2%｜台股加權 -0.1%｜恆生 +1.4%",
+    "⚠ 全球市場風險｜美債10Y 5.00%｜VIX 23.3｜WTI原油 81.23美元 -0.4%（高於常態，觀察）｜布蘭特原油 89.58美元 -0.3%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩",
+    "⚠ 全球市場風險｜Nvidia Stock Crashes Toward $130 as Citi Slashes Price Target by 20%",
+    "⚠ 全球市場風險｜Hong Kong Stocks Midday Review | All three major indices rose, with the tech index up 1.61%; in",
+    "⚠ 全球市場風險｜加權指數重挫 2,077 點，創歷史第 4 大跌點！股災潛在原因、資金避風港與歷史紀錄一次看｜股市話題",
+    "⚠ 全球市場風險｜〈台股開盤〉開盤一度跌逾600點後收斂由黑翻紅 聯發科、鴻海翻紅 台積電跌約1%",
+    "⚠ 全球市場風險｜台積電陷2100元保衛戰！遭黃仁勳、馬斯克夾擊 分析師：小心越撿越煩惱",
+    "鉅亨網｜川普怒斥涉殺害華裔廚師13歲少年「畜生」！痛批恐僅服刑18個月：應付出更大代價",
+    "鉅亨網｜罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9012.989,
-      "change_pct": -9.8
+      "price": 8991.846,
+      "change_pct": -10.0
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 23945.64,
-      "change_pct": -3.4
+      "price": 23826.035,
+      "change_pct": -3.8
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7253.64,
-      "change_pct": -2.0
+      "price": 7222.54,
+      "change_pct": -2.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50722.16,
-      "change_pct": -0.8
+      "price": 50420.6,
+      "change_pct": -1.4
     },
     "VIX": {
       "label": "VIX",
-      "price": 22.74,
-      "change_pct": 5.0
+      "price": 23.26,
+      "change_pct": 7.4
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 59623.36,
-      "change_pct": -0.6
+      "price": 59681.47,
+      "change_pct": 0.0
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5223.94,
-      "change_pct": -5.4
+      "price": 5249.76,
+      "change_pct": 0.2
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38886.28,
-      "change_pct": -5.0
+      "price": 38857.96,
+      "change_pct": 0.0
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22351.86,
-      "change_pct": -0.8
+      "price": 22584.45,
+      "change_pct": 1.4
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.02,
-      "change_pct": 0.0
+      "price": 5.004,
+      "change_pct": -0.4
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 83.26,
-      "change_pct": 0.2
+      "price": 81.23,
+      "change_pct": -0.4
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 92.02,
-      "change_pct": 0.4
+      "price": 89.58,
+      "change_pct": -0.4
     }
   },
   "active_news": [
     {
-      "title": "Equities: Tech concerns weigh on global stocks - Deutsche Bank - tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxONE96c3UwVzVVRnoxUjI2Rms0ODlZT1oya0hIRWdEY0IyazZaMkg4bVhGNThyTDBUVWFEZ2pGNVhYZnMzcHJZcHZXY2RPWUNDdGpleTcyMV9Qdmhab3pvMVRFQjRiTklYWXAzVS1KTzk1Wmc2ZGZ0MHRSOTFPVzNUN29WLV82dXRTTWpZTzZCTnRubzdFOWpSTjZZVGFSMm5CZEtlS09NRmNqa0RYTjVUcWdWM2tTWkJXb1lkbWlqVkxZa2gtVVlaSThn?oc=5",
-      "source": "tmgm.com",
-      "published_at": "2026-12-07T15:50+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "title": "Nvidia Stock Crashes Toward $130 as Citi Slashes Price Target by 20% - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaXpGWGZraHE0YTA3NTZPakt4cEJScHVXSk0wUXVfV2U5U1V5MjFVYXcyY1FmWnVyWGlmazh6N2xpN0ZXQkZ4THozamxRZUdqNE5oakRHUl9lMjdIUnZoY3Eyck5XMU12b2VBdVgyTXdyTDhCMTMtNUZ2NVowVWszTEgwQ2Q3dkljSHFQQnRJMU1xdmV3RGpTTzVYaTFuNUo5cHVXNGZLMkVNRHE4cGV2S3BjTmE0VmI1Zk9GbmZtSzJfUXM?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-07T22:27+08:00",
+      "importance": 5,
+      "risk_score": 4
     },
     {
-      "title": "A Federal Reserve rate hike this week is all but certain, with more than 40% of economists even urging an aggressive 50-basis-point increase. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3FIeTBMcG9heW5uSmg0UTQ5a29BdEpReEJ6SXo0NTZ6Z3B3eFRiNzN5VzNGcnJNaldqc18wSzhvZWZPTnNRNGVuaEFUOVZpSnMzUzdoQ2Y4WkxoLWxjdFBabi1hSkQxX214VHQzdlRlaVZ1bEdnbTJIZmg1WmxtQ284TDVsWWxwS3piNlRzLWtvRnB5eVE?oc=5",
+      "title": "Hong Kong Stocks Midday Review | All three major indices rose, with the tech index up 1.61%; internet stocks broadly advanced, with Xiaomi gaining over 4% and Tencent up nearly 4%; semiconductor shares climbed, with Lanqi Technology surging more tha - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkhna2JSSXc5S2M2ZVQxU0dkNmxFYXBkQ3dXWkd3N19vZVRiZ3NpbUJoS1IwaUw1SVdIb1luaFAzSDRSRHl5QmtSVFo3eGZsRXJMZmdvcThwYnRnY3QyeElQai1EUU15TnY1emQwVmtzR2ZRM1B1WWtiVzZNLXVMazFqNFlGQXVURkd0bFJpMU9SNUNuTlgyZWpOaFhvTEJrWTZObA?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-07T14:28+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "published_at": "2026-12-08T12:07+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
-      "title": "台積電赴美設廠恐掏空台灣？美智庫提議美軍退至第二島鏈 日學者示警：川普只在乎半導體 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMipwRBVV95cUxOS3dRUHdKVy1raC1XY1NNbFgwZTRiX3dyUHB1UGtTcjhZVml5dC1GejA3RHlwZUlUR04yLVprQV9PNVAtV3NCRzB2elpsdTMxWlpqVkMwTWtGdTBHWFFkVXFJSUJIUkFaV01MNlNpcG1xdzBnU2pkelMwU2FjRkZ5Q3N6SHd6OU96QTF1dmVkWG5DSWlpU0lpdjFnaUtGUURjWEgwSkJwV0tDd05uSHN1M25mMXJNUVlSVEVKWGZjZmh0ZFFBVFlxdnk2YXR5OENHeUw1NDhHa2FmOE52VEgtQ2dkSHdBdmhsZmcyQW1nT1hJQ0ZMbHFkdzZLT09qX3FqUmxNelFWVU95S1JldjFUYXNEZE1zc0JZVUI2NUg1akVMd3IteGdjOE15enFqUS1rX3REMi1UcDVVVHFtNjZ2LS1fVXdFRk9sZzljMFJzd3o0UW5qTUk0b1JxVVNsdjBTYUhWU0haWEJzY2tFbEsxLWo3aHY3WF9uWXk1XzI5YmFXcWJiS1ZPVVFmaVh0cGVwUmpiR3BfY3pMQ0N1Q3owcGcwNUl3NU16XzF5YkxmQ29VOUdlTmFjSEdjcG1lQnZEX2FiazBkRlZ4YkctNWprYWVSclZFMGs0V09TNktZOE5rSjFXVjFZT2c2SjN2STBSZ2RBekFVdnlDTEY0QnEtYU84VloxcHo3a1VsME15Q3pCcHl3bmZfWUFfQkFXX2lWQk5PV3NHUQ?oc=5",
+      "title": "加權指數重挫 2,077 點，創歷史第 4 大跌點！股災潛在原因、資金避風港與歷史紀錄一次看｜股市話題 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiywRBVV95cUxPZ3A0Q29tQ256YTZOR1FqUTVQM0dlRmdxR0ZFTDJ4Sm1JMmdtU0w2WE9WNFFORi1CamhlWTdGYzFCazRjOWFCN3JJSVZZX3NGdFpVLWdobmxsSS0taDg5Z1dER0t1RnIyT3M2eG44bkFGcmN2MUpkN1J4OXQ0bXpCSjViVzVVdzhWNXNnX1UtYWk1ZVdRcjZ5bGFDUWphRGp6ajlEc0Z1NmJ1alhxS2JCbUJGTHRMLTh1U3paTVBCdE53bEpzUlI2b2tUME1YaTNRUmEwaFFnYVlRRjJCdTU2NXpXcFFWMWd0ODB4clRBLUJEQ0tmR1NqaFF5Vmk1ZlZSSmVHMmlmZnpUSTExOFlUTVcyNkJ5QjdJYTVxWUpVWmtienF4anREVGNVMjJjLXIzQVNqWG80b0JyZm9ZX1hUVmJ0bXprOU9kbzljNDVKSGs0WWhsWEpIWDJiTHhVS2xPY3o4c194SHZpY2VuRVZKU3h1cnl1NmpXSlM0bUdZUlVRYzBwMk14RkpQZEU1TjJMRjF6TEdJUXg1Q19tX2d0S1NiUTg1X0ZQOWl3QXRsUGRYYmRUbFdKTndpMTBlaDczODBIZVlfbG85QlVFdlUtdG15blI0SGlBSFBjS2ppRmY3QkZzNVdlVmtNTkY4eG55eHZfOWxkZXA0Z0szU1V6UEx2V0JmNkpMZFZ4b0w3TWxCQnBNOHdIZDUxX2JBN1NSWXJKNmFYdC1PUlhYaGlRdno4VWF2Mm94UDBmYk1oUkV5WFB3YTJoejZ1WQ?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-08T11:16+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈台股開盤〉開盤一度跌逾600點後收斂由黑翻紅 聯發科、鴻海翻紅 台積電跌約1% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxPWWlEUjFfTDFiS0o4OWd4VWlhR1lQUWcyQ3QtS0dlZU5YQVRHU0tSWWhGbHVNNHZ0V0YzdDZ3UEp5cmJKUFBOcDNsWkxreWlwZmZXRDZNQWV2YkctWjgwNVVMRHJRZkZ0aFppQk5TUFVaaTBQZnp3SUQxdl9GOXJadDJOQTZDUTBWeFNHOGVlbG9CNmJ6UXhmNnBOS1dNZVJXV19oYnVxU0I4cVhBRm42b1dZWXVpeG9IM0R0WlRpdVNLeHVTb0dHMk5EYlE3eWZUQzVqM0NWMFRYOE5JQVZISTZoSTFrd1JXVmZzWTRzOGpSX1NPSjN5enR6WVFVTTJWNlNfWTdxUnRhYVFvRV9WVkRQcGRCNXZ0T1NDM2MxSF9aX0VLOWhyeHZqMDZqUjA2XzN3M3FRdkcwSUJYejR5RGJ1LUtJNEI1d0pOSGZXd25zQlRtU0dFMV8zam9NVlg0cnJzVEhxSEI4Z0hvYXV4Ymxyd1pGU1gzWUpDTTVPV1lmYURN?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-07T14:50+08:00",
-      "importance": 3,
+      "published_at": "2026-12-08T10:29+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電陷2100元保衛戰！遭黃仁勳、馬斯克夾擊 分析師：小心越撿越煩惱 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiygNBVV95cUxQRUU1T0J4X2kxQk1OTHF3OGtBdTlseVNvcU1IRzN6YmJxOWVmdWVLXy1JZld4NGI1eXEyUXFkRmJOaVpHRldlbExvZlRBMkYzVWlUYXRpSjh6MFV0UzVDSXhzNXBDdFlkcFpIMlJMa25TSjdELUVBaF81TGNiYW9BR3VIdmtFZ00ycmp6QUhBZ2NuRjVTVnJCOHNiLXZvUWdDOElFbnBRZmhLTGlCWS13Z1ZpcXptOUkyS3Y2Wko4SjdNMlZVTWF5VWR2MTdOVGlTeG1sSjRCSGZDQWowWks3WlVwMHNOYWN6TVVVQ194Tkpodjg4RHp1ci1WNnBzdFVzOGtoWW9ORzlmWm90aGFTRjdkazE3dGNGcVNNTHdzMnZFblQ1V1FudTk0STE3b29IcGZvR0xGVlR4MmVVZVNtRDc2aXA2VUxtTzZhb0JaYmtJLVZ1d0o2Sy05b19qdDU4TDV0OW05RW9paExpUWlsc1JYVldGeDJySnNJOWdBVHhIZUlLbjFXaFIzRE9kYzRoZVhaYjNFdHQyQnFrNDF3R0Y0TE1UQV96d1FvbmdsWnQ5ejJtQkZ2eUJta01xRlFpb2NMMU1aZGNKdw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-08T09:23+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股暴跌2000點背後有玄機？ 專家揭「禿鷹劇本」：別在恐慌中亂砍 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxQS0dlSGdMdlZBSWtlb0xUbmI2V252am9IQlZPQVU3ZWFIZmJrNC1IUFVZTzZDMWFtYXFzeUhYTllqTzZ1XzZQOGFsc1JlX0JtSldpVk41UFNTTjFuQm5MTklCSmFQLVROd19XVzJSQU53N2hEQWF4NWRKNFVBTUJWNUh5U3lOWmRfMjRzVGJYLUJaUFdZaU9aeWNPVF9SXzh4NGVkMTN0TGY4bTRqS29fQXdRTk5PQjNOUXAyRVJ6ZXhva0NJODVOOVZPVmhYSmFacnN5czNFcVU4MVdSaXdSUEtVT0o3T3oyWWYtM1k1RFFISzdsaWhyRkg1bXEzZmFXRTRDaXdJUHA0SlZMOWpTX1Nvbkw0djk4S1NPYVR5MHVNbG9FdUdKc19QWjMxdGViMERRUENzQ1JvOE15UWJ5Sk5vMHZjc1JycGJabnQtQTRRNEpaNnYyN1V5bGJBckNUb0hpdTNpY0NFbXRFSzk1ZDZQZ21VV2RmZFhTcTkxaWYwSmZQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-08T08:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股暴跌2077點！專家揭0050、0056買點 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNWkk5Qnh2dElrcWtCNVJ1enJGbUFjbFUzWWtZZ083VWhFaklKYmJCa0F4TVdnLVYwRHduUkhfUWk2Qngzdlc4ZFNfd2dQZjdPbFZaWm5MX2ZIWDg5NkZtWkpBczJmTkRMTjBJZ09tOTBLaG5SSEhXUlI3X0lhQkJEbzhjZkY0Z2poVW43MFVFVExDcEdrc29ubnNXWkpEOXVKVVNyOFdzSDh2T193QnVDVFpubTI5bjNyWXhmb2ZLRndsajRNTmh3UEFONkJEcFIzcnQyeEMyclYzUURTa1NMbk10NWVTUQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-08T08:20+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Technology stocks led the decline in the Nasdaq Composite, with Tesla falling more than 10%, the semiconductor index dropping 4%, memory chip stocks plunging, and Bitcoin rebounding. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNYzhsSGpNX0taN1pBNWw5ZkxQV0tZWF9Db2pZUkxsTEprMmdJTFdDNWVSeG0xVVJwTi1ycnJZYlVWUnRTWFhLMEdfcndDRGJtLTFNZmdmaURMeFFneGl3ZXkxeWlLeXI3OVhSMGVOVFJMVlVaQUdEalFQV0lQZlk5TkFBX052NDMxaTZuaWVtczlXMnUtRG9sQzl4elB5TThZaUhFcm9TTEE?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-08T07:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "盤中零股新制首日上路 台積電成交破 72 億元居冠 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxONVJpc3ZDRVVWWWg2Z2J3N0l3OXVXLVNMdG43YVF4Y1BQQ3dIX2p4dHk5elVobDZXb2hvMzMwUDYtM0pjNHpxOTc1Z1EwVXZRRHZGbDBZSVpyQ1RUQ0tLTjFwcFQ5TUdPaDBOOVdLRnlQQ0tQaDhQWlhNRk4zT00tcGhTdjAwVVp4NWwtOEtkcjdvRHdtRFN2NmQ5ZjRabDVsT2NPVjNhZjd5ZWhMU2JkVTZaVzVUZk1BajNzUkkydWpyLVhlWHVUZ3FpX0xDOWpxMlUtQWkwUThGTE51WmttRUdkVEVFdWxWc19iRmpJR2RmenpSeXZCeUIwYmRtamxHd3hRcm1ibEZ6azRUdHhBczBQM0hXb3AtOVFpZHoxdFpIX0VzaVNOc05QbmZFN2JJUjdiWWlMbVhqaHdKbFF5Q1ZoNERJT0pMODEzTHd1Q2I2UQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-08T06:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈台股盤前要聞〉國泰世華：台股明年獲利拚10兆元、台股第四大跌點外資連兩賣 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WVnZJbi00dFFISnlfdDBBX1hQZTdPcXlkMERWY3NXYjhHcTRMLUVjbmYtMDNmdGhiUVhaM0FPemZVcThlaWtwSWNObWoyZHhDU0R3SHhHdUV3dU9aY3pmMGpPbE1CQQ?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-08T05:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "The Technology Select Sector SPDR® Fund (XLK) Stock Price | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOMGxVV0hYMTMwajVOQWhLNmc1M0dpWDR0cHZsU0lzRzlESGVmNVJFUHB1Z3o4R2l6LXlZd3BuZy1ZR09jVzZOdF9XWjhMX0RFQzJvR3N3RHFsWVo1R2l5UHhzUXpqUWZBT2E4VE5NckRYUHVaMWlYdE9yWmdtel9uZVN0NERwX3M5UVhXLWRQQjZfcEJiYW5mNG1MdWdrYzZlekNCQkFVMl9CbVpHeG1XZW9OblExMVU0NmdyNks0UzZjYm9hdDZlSVFpOTJTQXZGbzVra2VienRfbFBON3o1N3RfUWtZMUIwb0NxVjJnTFNVNkhCekREbU0zX3luY01YMHVBTm04MUFHNDFMRUZYSzBHbUx4Um9rNW1ORTctbnFDbS1RV1BvdlZ1V3lOajBvbTQxdTM1VUowN0FYaW1wLXRMTlZvaUZBQVlOeEMyek95STlybWtEOGc0bVhIbE5tTFE?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-08T05:00+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
       "title": "個股概覽 | 個股 - 股市 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
       "source": "CMoney",
-      "published_at": "2026-12-07T21:12+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "盤中零股新制上路首日 散戶狂搶台積電、元大台灣50 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxOOENVTnh0YjdhT09BMWtwZU95QW5iWjRfbDNHTXBVU0R2WEl6SVFGVW92b2dTbkpNVHlQemJlQjlITXIxZ0pIU2hjVlFYajdlaFVnaEhQQXFxZG93UTRubTNaY1JVWmFhM0tOMVozZmJiUC0tT1VqWlYtNWxwMTBtS040UVJzZmtmU0VvdXdOUXBlaXNQZGlhcXJldlROdXJrZWx2XzRHUTJOM3h2YVluckZYUzFnWTJubml0SkdCcGdRQzltN1lJXy1kU014dTdlU2RBS0NXUWpXbWdGOEtNRVJ2dENTYzBfSlVRWlVFOXVybzZGN0k1R2c0cm1iYUpXcTRGQnBoVDBDbk9ZbU90cDFKcHYwdmlsVnI1cVRZd3JFT0dPUWRTUE42SUlKUTJsaGYwM3lSQ3FBSlNsWDlwYmJZU1lGbkVLYWxsX1dfWnJhaGtQWUFURkhUNmI?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-07T19:09+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣人壽54萬保戶個資外洩驚動中央！金管會聯手數發部 急下令補4大缺口 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxQUjV2bG5RdDBsYlhVeGx2VHNVTzU2b2RKd3laRXZvWGo5SHF1aFNnTnBydWUtWHBLaVp0eHBMNHFlREpTTGFlVTQ2SG1vd25fdW0wbl90cU1sTVZXT3BOZHUweUZYMHRKUkhoUm92UTBwWThTa2FqQVR2bmpHcWxUMjdhQUdfcGpWQU9PR0VCWDZDS1lQOV96NDBoajVhNG5yZDlocUk5SXozYmp5SVhXdk9sd2RsQ3Y3VGRoNExocWhEdDdjdERkbkFXWVVXMEFLblFpZjVsQ203NnN4ZmhLS25DUnp0aEV3c2lXQm5CMkE5bzVGNEVQS2I1UWxNYU1nejlwVzRTZG5jRXNaV2cyUENXaVlOVVcyMk5xLTM4cUhJdFRBWHdncHFPdFlNai1ud3ppVHVlSEFSekNjdkpWVUhrZjhaajRTNkdScTJnNTZYdmhlUkxQLXJPUGJWbkNXamRvck1MQkhmTzVfOFZzdE5YekFoNF9rcmJvakpKcmFMVlQtSlpQcEtYV1k3cndnVEZkRzNTUUp5WmkzUUI4OTFzWjVRcGJITjZ1VEtRSmdSYzcyZFNZMng1eDNRYjVYZkNnb18tamJRT3FtYXpMalQ5OUs?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-07T18:22+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "European Midday Briefing: Chip Stocks Fall on AI Doubts - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeFgySXJLQm5ZaUM3WTl4cjNxNHdIS25ESFpIc0hmOV8zVnEtc0Vxczc4NXNidGVVOEZnNE14UUpqTm1zbGdiYXdvY1BKUy1FY1QtS0pwNHpJWUFNSTFiZkZqRnF2R2V0N1VMWDJfbktaQlhqc3VzOGh1ODk4WVV1QjRiUC1fSlZsS3FwSlJFVUZQOTk2bFJPX1JWUFJGdw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-07T18:02+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣ETF市場躍居亞洲第三大！專家示警2027：別在號角聲中買進 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxNSk04VE05UXp0aXRBTHZKWC1SeE5Vdl9iYXZURTgxNUVjM2ZudXY5T2t3X1JJLUlrRXNCbXI5c3kxTUVHUDA1Q00wS2VPdDJLS09jYjA0ZGlZcVU5MzBZSzFERTc0NDFjd0RiQ1ZrV2RBSDJleThqc24wZlRmQnBWNUROQ0k4SjdFN3VfeG5ZZ1o4NVhGM3MxLWNzbmYtVGQtSVY3cXk4MnhDaE91dHZMcE9nR1lJZ0N1MXJOLVdqa2ZUaTRuYk9PU2dmNHN5QTRkRjRxWWNKNTVISzkxSnlNSmpVUzV2bHplcnM2TmV2UGIwWVcwNExvU0U3bWtCUWd0b196WnZFZ1NzeWN0ZjlFcUJPR0xFSEt5aXpqZl9UWmVKTlptWEctVHNxRnhZcHBReFJHbUxXTW5xbHdWUS1DcnlYOUd5Zm1rZ1BZYkdGS2FDdkxXWVBIclZWU3pXVlc2d2tkbkk3eXVYZjNrVDhBOVFfaUJfV2l4QkE0?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-07T17:56+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美高梅中國(02282.HK)12月7日耗資446萬港元回購47.2萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAxRl9LUEN3MWMySllwbFRJQUFnRU1vUWszQWRUcFRxTzJvbXg4a3BmU1VlLWZBbFEzZTJqejF0MUFmVTZ5Uk9GSVBndkoxeEdYVExCZ05Jb01FcHg3dmxGb2lUdUdad3RNeHdj?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-07T17:47+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "U.S. stocks launch 23-hour daily trading, but volume remains thin in the initial overnight session as 60% of Wall Street giants choose to stay on the sidelines. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONGlKU1o1eHB0ek8xNDZ1MExwOTFULUd6LXJscGtYVEp4ZjNoUVQ0UjNsRHR1UWt4YzRrSjlzSnVfemJCZ3V1TGdoMFV2VFVFbng5OUYybHdVd2VyWUlKQXA0czIxaWN6Ukl6QVB6WFJtVkJIU0F4OGNIcTVCdUd3Q2V0Vmk3amxmZEdrVldudkkwWERHWGhWeFRLXzlzYm9EdFE?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-07T17:42+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "CSOP Brings Hong Kong-Listed Emerging AI Leaders to Malaysia with Secondary Listing of CSOP Hang Seng Pioneer Technology Index ETF - etnet 經濟通",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOc3g3eTBrTDE5VjZpX3phbE45QmowU2RCcDJYWmV3MTBtMGdwMnpfa0hWeDROM1F1dXJWenpURVBMdWVwWXNJYnRxS3hMUDRrWDlSTUlXOUpnT2I2N2JJeVFxdm5yTEtlTmJ0QUE0V0FRNFJYVGpIbTVKd2l3VnlZSzFwTzdQdG9GUDl2ZjlFdXRBZ2RnWGVvQ1BUZnRkNG5WNUJsaEllMA?oc=5",
-      "source": "etnet 經濟通",
-      "published_at": "2026-12-07T17:20+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美股23小時正式上路！台灣投資人怎麼買？交易時間、券商資訊一次掌握 - GQ Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE01c3VuTDBIT1RnaEppWGtLR0NfV3BIUUJDem1DaUtrYm5vTkszQm5MaVcyNjV3Q2tPaUh5dTlRS0Z5ako4X1pUNUEwdEwyengwd3E1Zzl6Skc?oc=5",
-      "source": "GQ Taiwan",
-      "published_at": "2026-12-07T17:01+08:00",
+      "published_at": "2026-12-08T04:49+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
-  "oil_watch": [],
+  "oil_watch": [
+    {
+      "title": "〈能源盤後〉油價連跌3天！Brent失守90美元、WTI跌近2% 中東遇襲仍難敵供應過剩 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE54dW5maVJnZHlabjdHQl9VWGh1WkgweGdoakJURk5oenh2Qlh5WjlkVTFhaHkzeVdNRnNvSFVoSzZIZDZwZFJub0laRTZyRk0?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-08T05:29+08:00"
+    }
+  ],
   "anue_headlines": [
     {
-      "title": "同屬馬斯克也談不攏！特斯拉與SpaceX合併破局 分析師憂科技股估值",
-      "url": "https://news.cnyes.com/news/id/6683536",
+      "title": "川普怒斥涉殺害華裔廚師13歲少年「畜生」！痛批恐僅服刑18個月：應付出更大代價",
+      "url": "https://news.cnyes.com/news/id/6684057",
       "source": "鉅亨網",
-      "published_at": "2026-12-07T23:10+08:00"
+      "published_at": "2026-12-08T12:10+08:00"
     },
     {
-      "title": "烏克蘭攻擊煉油廠 俄副總理：國內燃料市場形勢相當嚴峻",
-      "url": "https://news.cnyes.com/news/id/6683547",
+      "title": "罕見！美債、美元、黃金齊跌 國際油價連三黑 市場進入全面防守模式",
+      "url": "https://news.cnyes.com/news/id/6684050",
       "source": "鉅亨網",
-      "published_at": "2026-12-07T22:45+08:00"
+      "published_at": "2026-12-08T12:00+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-07T23:12:04+08:00",
-  "checked_at": "2026-12-07T23:12:04+08:00",
-  "news_updated_at": "2026-12-07T23:12:04+08:00"
+  "updated_at": "2026-12-08T12:21:01+08:00",
+  "checked_at": "2026-12-08T12:21:01+08:00",
+  "news_updated_at": "2026-12-08T12:21:01+08:00"
 }
