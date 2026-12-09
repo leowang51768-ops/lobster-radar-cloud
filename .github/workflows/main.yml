@@ -1,5 +1,7 @@
-name: Official Prices for Branch Tracking
+name: Official Prices for Branch Tracking (Retired)
 
+# Retired 2026-12-09: branch tracking is no longer used.
+# Keep manual entry and history, but do not schedule or run the obsolete job.
 on:
   workflow_dispatch:
     inputs:
@@ -7,12 +9,6 @@ on:
         description: "Optional trade date YYYY-MM-DD for manual testing"
         required: false
         type: string
-  # Official prices only; radar and LINE are retired.
-  schedule:
-    - cron: "30 8 * * 1-5"
-    - cron: "0 11 * * 1-5"
-    - cron: "0 12 * * 1-5"
-    - cron: "30 12 * * 1-5"
 
 permissions:
   contents: write
@@ -23,6 +19,7 @@ concurrency:
 
 jobs:
   update-price-database:
+    if: ${{ false }}
     runs-on: ubuntu-latest
 
     steps:
