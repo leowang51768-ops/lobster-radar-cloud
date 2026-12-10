@@ -6,87 +6,111 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +1.5%｜NASDAQ +0.9%｜日經225 -1.1%｜KOSPI +0.7%｜台股加權 -0.9%｜恆生 +0.4%",
-    "⚠ 全球市場風險｜美債10Y 4.97%｜VIX 21.2｜WTI原油 82.41美元 +0.1%（高於常態，觀察）｜布蘭特原油 88.31美元 -2.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 +2.6%｜NASDAQ +1.0%｜日經225 +0.8%｜KOSPI +0.7%｜台股加權 +0.6%｜恆生 -0.4%",
+    "⚠ 全球市場風險｜美債10Y 4.94%｜VIX 20.7｜WTI原油 82.11美元 +0.1%（高於常態，觀察）｜布蘭特原油 87.98美元 -1.9%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜大摩調降明年油價預測，WTI原油周線六連跌、80關口岌岌可危？",
-    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉中東能源設施遭襲推升風險溢價 原油止步3連跌 收漲1% 唯明年供應過剩陰影未散",
-    "⚠ 全球市場風險｜Is the AI memory supercycle changing? Wall Street issues successive warnings: prices may peak e",
+    "⚠ 全球市場風險｜Hong Kong Stocks Midday Review | The three major indices were mixed, with the tech index up 1.3",
+    "⚠ 全球市場風險｜AppLovin stock: Why the analyst who warned on Nvidia and Jensen Huang is now short",
+    "⚠ 全球市場風險｜Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy",
+    "⚠ 全球市場風險｜U.S. Stock Market Update | Tonight's rate hike is all but certain; Nasdaq futures fall 0.25% as",
     "⚠ 全球市場風險｜Hawkish expectations for the Federal Reserve may be nearing their peak, with the market having ",
-    "⚠ 全球市場風險｜AI Trade Outlook in Doubt? Wall Street Banks Successively Slash Target Prices for South Korean ",
-    "⚠ 全球市場風險｜游庭皓的財經皓角. . 2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】\n\n開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n",
-    "鉅亨網｜鉅亨速報 - Factset 最新調查：Snap公司(SNAP-US)EPS預估上修至-0.01元，預估目標價為6.50元",
-    "鉅亨網｜鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估下修至3.15元，預估目標價為35.70元"
+    "鉅亨網｜工具機11月出口回溫年增16% 關鍵零組件年增2成",
+    "鉅亨網｜全球資金爭奪戰加劇 武士債2026年發行規模創7年新高"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9126.619,
-      "change_pct": 1.6
+      "price": 9228.145,
+      "change_pct": 2.6
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24051.102,
+      "price": 24063.383,
       "change_pct": 1.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7252.76,
+      "price": 7258.07,
       "change_pct": 0.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50664.45,
-      "change_pct": 0.4
+      "price": 50735.17,
+      "change_pct": 0.6
     },
     "VIX": {
       "label": "VIX",
-      "price": 21.24,
-      "change_pct": -2.8
+      "price": 20.73,
+      "change_pct": -5.0
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 59354.99,
-      "change_pct": -1.2
+      "price": 59814.04,
+      "change_pct": 0.8
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5260.88,
+      "price": 5366.42,
       "change_pct": 0.8
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38633.29,
-      "change_pct": -0.8
+      "price": 38880.12,
+      "change_pct": 0.6
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22443.29,
-      "change_pct": 0.4
+      "price": 22461.48,
+      "change_pct": -0.4
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.971,
-      "change_pct": -0.6
+      "price": 4.937,
+      "change_pct": -1.4
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 82.41,
+      "price": 82.11,
       "change_pct": 0.2
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.31,
-      "change_pct": -2.6
+      "price": 87.98,
+      "change_pct": -2.0
     }
   },
   "active_news": [
     {
-      "title": "Is the AI memory supercycle changing? Wall Street issues successive warnings: prices may peak earlier than anticipated! - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNa1VOR041S1kxakw0V1EycjZZQzRLcElHZGljZXVfNE1YcnZKcVNfZ01FcVBJVE1ROUxPemRJR3J3dU40MjZ2QWsxRFEtZk10Ylh0QmEyMEFrQWZZQjVwU1N0T1FSTDhZUVZaVUtUNDZsT0pFZkxFVnZFdWdRZ3BUYTBZSWZJOGY0UWdNMDA3RU9WRHVabFhfOHM3bm1XaV9DNG9seWh6eDVpSUpfQ3c?oc=5",
+      "title": "Hong Kong Stocks Midday Review | The three major indices were mixed, with the tech index up 1.35%; AI hardware stocks rose, with Tianshu Zhixin surging over 12%, Biren Technology gaining nearly 9%, and Acbel Precision rising nearly 7%; MINIMAX climb - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb19mREpBT1ZqNTQ4SFpOV1k3ZllhWDlwbDBWOE9uVXNSTE9wR1BrVGxxQ0xTX1ZXSU5jZHZMU1VqT1NMSkxrWjl5eWI0VTVBSnFJUkFGQlhkSG4zSVhoMUV0dHVWYlozT2RKSi1CdlBjR25ibGY5akpaUWhKdXcxbVlzR05JWnNjMDFUbjNaUGlpNXdpWmhvaG1aLTdUWk5DSGlhTQ?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-09T10:07+08:00",
-      "importance": 3,
+      "published_at": "2026-12-10T12:08+08:00",
+      "importance": 5,
       "risk_score": 4
+    },
+    {
+      "title": "AppLovin stock: Why the analyst who warned on Nvidia and Jensen Huang is now short - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZTFjWkJoRnYzY2hwR19nRnljYm1GTzd4UXRwcmhTdW1lVU1Za0tPbXA3YjlpTi05S1pCWXI1SC04NFB0SmdveGJPaUJfY2pjVHZwS2ExcFV3N0NJem1UMXZIVURmeHpzaDBNS0I4TWJJU2U4S3RvS1QzT05POWJ2VFVNV2QwNm1adGl6NTF4WGlYS2lTYlN6R19Na0U3NTNZM2dPUVNCQ2V2WGJSTmlUdURrRmtzU3oweHVXYmRiSC1aNmU3TlRfYWhMLWZVZTdiMTVR?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-09T17:52+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
+    {
+      "title": "Asian stock markets capitalize on Broadcom’s upgraded guidance, ignore hawkish Fed policy - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNMXh1ZjFuc0t6Xy1xVTE0YkJNdkxlbFVUTExCdmJKWFVkeXFjWWw0WWlsYlJvbjlCYWMtN28zQk1CTHhFZEI1STlYaVBSYnRWN2NwanBDRUlzWlFGZW5IRTJfVGRKTjR3YlNoVlgyZ1hDdVU0Zjh0N1h1R3FGR0dXbzA0VWtLZlhZSGdEdkFYT1VMSWx0enRNTERGTjZxZXRQZncxY1JTZlByWkY1TXRZY0xYNlM0UGhUOGdFdmw4SGhzclRxN0M4aG13RmFTcEs5YlZNMzhnUTljbkVxa0I1TXpLUUVpSk1tdkRwOFducw?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-10T12:21+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "U.S. Stock Market Update | Tonight's rate hike is all but certain; Nasdaq futures fall 0.25% as most high-profile tech stocks weaken in pre-market trading. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSjZNeXl5S2JkNDJqeVZ2Z09MZ0ZDb0UwMXU4RkhRa20yS2FWeWdjTG51LUprbUJaS3FLSlVkcmFHUTl4UWF6Y3liYnBKcmg3UTJIZ1JEXzc4QmVOQmtTVkdhdDNNMjZhTkpXSFczZ0hva3lYd2Z5aVJsZ1c5M0FLQWVwWm0tcjVqQ2poajltY283ODB1OE9j?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-10T06:42+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
       "title": "Hawkish expectations for the Federal Reserve may be nearing their peak, with the market having already priced in subsequent rate hikes. - 富途牛牛",
@@ -97,82 +121,58 @@
       "risk_score": 2
     },
     {
-      "title": "AI Trade Outlook in Doubt? Wall Street Banks Successively Slash Target Prices for South Korean Stocks; Memory Sector Remains Favorable - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQjBvc3FsWmI4R2NGNW9sajlMdlliOXpheFpuaGRFUFFGajFtWGVucTZCd1NNanJZakhwZzNoZ1NrOUo1aDNUQm5SQzRZVFpUNzlfaWVqVmgxREhyMDlic1ZTbEM3MGxoTjNENXVVa2pFZmxWQXdyY0dOTkhPdjhMakIya3BDY3QxUzF1N1VfN3VqVmRYWEkzaWdweV9rZkx4SUg2WUNKNTA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-09T12:54+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’ - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPeFRJWG9RRDFmRG9nT0I4MkJfNU0wdHRpNmxYc2t1NW5Ec01xQjhVZlJxVE82dm9zRm1kOGIzX2V4dGU2LVh6ZmQwbUxDTkpjNTBQeGZqYm9LcHZ1UWhYRjFoYU1scEFNamZiX1VPWjRMQWYyQk1fODQ3anlhTWwyclNhNW1oNkl3QkV6VEpEVDlRaVZxUXJiLVV5XzJZek5yNjVsRU1VeTkxS1JjXzE1NmRaTWFjMzVRemphNHBVZFFTNG8wWFVORmUxa1lCOW9abmZYX3piN3NReVhUT2NzNUQyNl9Tem9DTWRtcFJDZFVSZDE1MndBOUZDbzg?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-09T14:50+08:00",
+      "importance": 3,
+      "risk_score": 0
     },
     {
-      "title": "游庭皓的財經皓角. . 2026/12/9(三)輝達連五跌 台股還有救?升息在即 美股扛得住?【早晨財經速解讀】\n\n開盤前30分鐘，08:30 - 09:00 讓我們一起解讀財經時事  。\n參加財經皓角總經訂閱：\n財經皓角會員 https://yutinghao.finance \n\n我的粉絲專頁 https://reurl.cc/n563rd\n網站參加會員手冊 https://reurl.cc/rvvqAr\n如有疑問，歡迎來信 jackieyutw@gmail.com\n\"\"\"\"\" ♥️ 打賞網址 ：https://p.ecpay.com.tw/B83478D \"\"\"\"\" (不提供退款服務)\n\n《早晨財經速解讀》是游庭皓的個人知識節目，針對財經時事做最新解讀，開播於2019年7月15日，每日開盤前半小時準時直播。議題從總體經濟、產業動態到投資哲學，信息量飽滿，為你顛覆直覺，清理投資誤區，用更寬廣的角度帶你一窺投資的奧秘。\n\n免責聲明：《游庭皓的財經皓角》頻道為學習型頻道，僅用於教育與娛樂目的，無任何證券之買賣建議。任何形式的投資皆涉及風險，投資者需進行自己的研究，持盈保泰。 - Facebook",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxPTHJVNFJycnNSdUJrdEw5T1I4RGxjbHRBN2NpNTJRSGJmMzlHOFo4di1ZT2FNZHVFRVRQRmFRenhJUWhGeklPeGwyVWFKSDNidnVTVEw5Rm5RWm0xVG9QVTJOUlY5cXp4TEFVZ2VyUmJrTDBCYUs0SlpiS0dUY1RLcHRDMzVDVTBPNkE4UFpwcGRKMnN6M1lLX3M3d21oV1NHUEJkMTBiT2xkNkJ6YjVhdVhWamllR1k3ZEZPTWYtZXpFalhvcnFMUEs2bmdjVC16ajFxM2d1OVpsUjNwVmcwTEN4VUpzZ0doTGFPTjkyWWc1bWhwby13X0dvaUlrVjNDa2RPLWtKSnNIWWZVTUI2RXAzS3QzVFdXVUpZQ09QMkx4bGdBVDJzT1kzZ2x3ckpISFJJTnlvemlOYnlOb2xuX0p1aEVzWkdRUW9HY2JtQklPNkRlQW9DaWZjcFk4OV80YXRwUHVWN1R6Z1Jrd29iR2NXZHU5S3huYURudFVTYkVoZ0J5WU13aWFsSTYxT2ozRFR3cllKa1ZVM3pnMGgyX0tlLVZ3WVpWT2UyMjFscUdmeGxQV1c3MHZvVlMxR1FOWW1OdHQ1NA?oc=5",
-      "source": "Facebook",
-      "published_at": "2026-12-09T08:31+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-09T20:32+08:00",
+      "title": "張忠謀指台積電非矽盾、海外設廠因缺電 經濟部回應了 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE94MmUzLUFMQWNxbzFONllGaVU2RWhZRzRVMzFpUi1teklXejR3VWxJSEJLU0NXdnI0RWEzLUlicUs2S19QcTNNeWZJVXBOUHZJRHBIUW9wWjQ?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-10T14:32+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股慘跌！郭哲榮逆風喊「明有望大漲千點」曝兩大利多 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxNOE1CampPeFdTaXRKWVVjVEhsOGNsMUZ3OFVnSUdkY191Y0VtQ0tjbjNZWGdUSHh4QW0xTE9sdGlaN2JLSU5WZi1PQ0dObVBma2w2allvbjNydC1malRlaUx3TVhTZk9STG1LTGQ0RGpXRzg0V0ZuOGtNRTdYM0lXZ1BONk1QTnhmcDYxbGhvME9vZVBCbXZzMzl0b185YWQzekNnRW1EQjEtLU44NzRjME42N3lJV2cyeUxRQm1vdDNkR1dLdzRKdEFfQktVVjhuTkFqWlVJNHhqU3hNbV9VTllLZUNiT0JxbW9OVEJ2N3BVOUk5aE1Ha1NpdjhqYUVFVnJicmktM3Y4NFlzNzNnMzdMRkVCbW5IRHRrTUdsMkpabVMya1oybUFXVGdoQUlKQnJCYmdDcWhXUlpITjM3ZlktdzVzU2JHUGdmNmFhMVZSbmkyZWo0WU14c3JyNFlHQmVkQU42Zw?oc=5",
+      "title": "0050重押台積電、AI股風險高？搭配全球ETF分散布局 網熱議配置比例 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxPU0Nfb3FLbGtvMnRuR3MtZDhITHdhUzFyWEE4M1poU29weG5pWFg4WEF3N25CeERsaVRBZzRCT2dRQmhoZzZ5bWV4VTdodnlWaWg0d29TamdaR2NEWkNtS3djYmZMQWhDR3N5NFFRT1l5VF9xMWJBcDRZRG8tSkt0Y3lkVlZXREoxc3BRcXBHNlNpWWc3ZHI4clBIQmhac3gzclJLTUxjMVFHcGlCR1pfOUlQZXRNQjFuTzk1akpCbzhDUTRCZUhVdGUxX3JwQk4zQ3lBaklfMFZlaVdfTF9WbjRuZWhLVEtLaXh3X3JWenFDck1MakppZklmektLUUhqVzgwc3lQTDFQSGJjTmRvdFo3dl9Scnp1MmIxVGVsTDl6eXR4WjRiazQxN25GQXpmTHN0eHlsb1hieXUtckY1Z1k1alptRW85Q3Z2Uk90ME5rblhtYmdrWk1NVEFiejRvQURXbGtUcVFWV2UxTm1NeC0weGNyZ3Y0UzNzT1VTaGlQaTJVM2cyblFRUQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-09T20:24+08:00",
+      "published_at": "2026-12-10T14:21+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "中國金茂(00817.HK)11月取得簽約銷售金額84.97億元 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE00dTZ1SjlQeU1YcjdURFdwX0NlRFZwTG9OME41MW9CT1Vxcy1iOUhyemNwWkZSMXJ1ZlhjaUlPcGFad0xtRG5uWUlfOE85ODVTcE1VeHppYm42WVVsLWtqcTlTWG1kVzlEOEh3?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-09T20:05+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Capital Flows | Southbound capital recorded net purchases of nearly HK$3.7 billion in Hong Kong stocks, increasing holdings in MINIMAX for five consecutive days - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWNwbW5jTDZCUURKVFpQdGdkUTBHTWdmdTB0RDdlVGduZHk3ZGQ0ZWRMVzIxaGhUTlNoN2JtNUVKZ0doMWVyZkExN1VWVkxfOXhiV09fU28tSWM4dGlBXy12OFE4WF9MOTlIS2Z1T0Z1b1hzRkJ2NGxhUWNMVFU1SC00cG5rZmU2dks5aGRZZmlxS1pLUWdHMHgwclN6dDNZYXhBcU9WTFpraVBhUThlSA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-09T18:56+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電、迅得明除息　影響大盤指數55點 - ETtoday財經雲",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15NnpUUnlxQzFpYU54Wmg3RXlYcTFkVElSSWQ5VE9NS2ZPd1phVkp6NHR0SjZsNkM0a1d5SGFEbFZzM0JsVmQwOXRqMWEyWXg4YlHSAVBBVV95cUxPWUxwRW1NbEpCYi1ZWU5DUTRFUTg4Rm5MaTliTnVRZ0xJYmUwRGVHSHNra3BSaGg3U1ZYQl9SaVBHWDNaZnppR2RhSTNPV3FoUA?oc=5",
-      "source": "ETtoday財經雲",
-      "published_at": "2026-12-09T18:48+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "津上機牀中國(01651.HK)12月9日耗資1323.86萬港元回購38萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9mRFlwS2t0Um13VEF6dHZrcXlHTjdjMnBhUkZHUWdaeFdZalJTTkJwMUFfVDNLX3JsTlQxVDdYS2V0YWhnd1ZyWGZjQjBwbTU5VW5uLXFFajVMLUxWRHlRcl9OWWVqSEZqRkcw?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-09T18:19+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電等2檔股票明除息 市值估蒸發1815億元 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxPZkFyNWpWVURnTHBTQlE4YllxMjdVcGUyZVN0blJRWklabUJaMms1dkdjY1JuREZPdUljUFVlaXlGSkFXQ0V2TUxtWUs2d0g5NXdob0luYWx6Q2NjU0tzR3FzZTlUblFtQm5VdC03MkJGY2NJTUlGVmJiWVJTV0lQQ21hRHZPUGtrSjg5cFFvTnNGTmxQc1VoUkxIQ0RtVDNCNXZTT3dvb3dhRFRVQm1wMDhlRUhmYlZabDVsVGFhUm14VlVuTzJVNnA4MVFZZ3loTlIteXNoS2NDQVpsNHg5SVJWaGQ5bFFtcGNnWnhZd040M0xwSmxnRmNxaU85MzJfaENqbDllTDNwTkZ6SGpLUFlUQkt0aUxmdVJ2VW1tbkZ3V1NQR1gwcjZ5Wng2NlU?oc=5",
+      "title": "張忠謀坦言台積電出海是因「台灣缺電」？經濟部急發聲：未有聽聞 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwwNBVV95cUxNWjJ2ekxzUWtEakthVWdiR2FRbTBjYXZYOGpyRzNid2dhTFZ3eGVpOGVCVVU1czVUS2JNWnZsa3NWWm8ySUlmTGd6VHA0OTA1dEVHbTdrc0NMSUR3M29xNVd1RXFseHhFYVZBRm5IZTVERDd3c056Tl9IamQ4YUJoOW5MVnZ6M0t6MGl0T0hIcGh2VnBrT1dUVGdWTExHSFlvU3BSWjNCMXdwMkRUUkMyWG1EZ0FzRFhGM0haTnlmVW1jUlctSFhrcG5LMXhPcTlDTFBVanlhLXJrU2twUUtHaHNBMTJoR2tqdVhpREtFZF9lNUF4OGJXMmRmQ1VOeXlaNVI3VkRfdldKeEFRbnNFOXgybXJKVlFRR1ZQTDdJQ1pNV1REVUV6cDV5eDBWU0VJSDNsb3lVYWhQXzZtNV9pVVhoNzRkOTRoUzNoNFBGRjZTMVQ3VHJodGM1XzYtdDBVd2hSdDl1V19pX0lzN2F3QWpib1Fhc2pyTlhpT3FPN29halBvSjVBT0hPZWp5OEJjc211NzVhdzFscVotOXU1X3lwanEtXy1KSklQcTBzQl9CY291dkVKYjA1dTM4QXhaT1Vr?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-09T18:08+08:00",
+      "published_at": "2026-12-10T13:53+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "中國電力(02380.HK)完成收購黑龍江新能源40.351%股權 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kUVVybnd1OXJnOXB1dVFsWkxXaTZ2cUt4MHJfM2cwOHVwdFpLdGxTMVQyNk1lbVJEd1pNbkJlU0xYcjlBRm5mM1YtbzVwVi14NmdpY18wTHdoLTFaQ1RScWdGUXpLOXo2dnZv?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-09T17:47+08:00",
+      "title": "【1210台股盤前】輝達財報遲交拖累費半、台股劇烈震盪逾644點！明日靜待FOMC決議，營收創高模範生鎖定【盟立】、【健鼎】、【松瑞藥】｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxPbzhzTnNBM0FEdy1SSjN6OXJIUE5lV0g5TjF6bnV0dG1taEhIWWctSW5yWGNpWi1pQVd0dE1OVkYyU2E5dmpoQURMN3dobzRwYXFoQ3JvNzBORFZVMUU3TUVkWjJqM1VZX2lnLURNQ2hhVUNZemloVmJVeEtIeUQ4cXpQa0VXT1BUOUVMcVpxend2ZmR2a0NWMVlNSDJ0X0JTWk1jZFlVRXNTWjRLei1lQ3Nfa043MDBoT3ljQ1hNSzI1ZlNtbTIyOHJNUWt5My1Xel9aVkJFOVV1ZnhZLWR6Ri1iYnlIYU1MR3RwNEczYW5fMjMyRm9QYUQ0SVg5d3c5NFZlUmxYeXZWNGtxQkRhUjJQbkJTQUNPTzhjeTgwb2wtb3JaM0V1YTlKU0lxWmJmN3E5RXROdG9aNjNFS0NnMVFMemZPODFVRGg3VVpjVEEyaF90bVFFV004Y2VOdFNsU1U4bTRPTGVQamNOU0o1QUIxcWhaMDNTT0NlYnJULVpuUHdIRGI4a1daTUQ3WWV3YTM2c09lZHRfUmNOUm5Pd0lqakxEQ3k3QllMb3ZyMnhEZVRZUUczelEwNC1ocF9mUFR2dC1YYkVUYk9tQ1VUUnZMUEFhc2NOdDVBdlhCR3A2T28xbjlubm5mTmNlR011d1FEUE51emRyNFFQSGVrbnE1V0xmZFFoMVVkVE9NVHJLU3Y0UGNoNzJYaW9GajlYOFZJaVNWYVlBbEFzWjJlZGl4SXhrVTFzUThjeHZ0blJvZi1yZU41dmk2aVdYSV9pUDhOU2duRUQtQVI0Tmw5YXRmQ1BlUlJtNVlvc2VVRVhqbjJyUVk0Tno0ekx3TzlBeTU5WjlDX3hDalF2LXBRMUpwU0stWFFoSm5TcjZQUW1jQVdhQXNTOE92Z0tIRU40YWc?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-10T13:46+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "張忠謀稱「台灣缺電」 經濟部：未聽聞台積電有水電問題 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBRN2NqX1NGNmQyZTZzRzcxd2FFVmt2SmpxcTRkQXltLXFsLTBJa3RBQUIzVG9XQTlYT0FSSURRZTFEX2FPQjFNZGlQZmtneThjTEJBQjEzdy0?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-10T13:16+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "張忠謀反對台積電\"矽盾\"說 指營運核心留台灣 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxNbVFaQ1k4S0dGLWRtMHMzc1FxVkVsejJZcEtFSklRQlFGQXlIcTJFVk80NWcxcC1ybEU4UWk1RVY4cFFhd25wc3pCc2VlMS1seVg1SHMxNjVfTjFselQ1V3RWY3RlanFTVmJJNm5ka0laOG1zaGRpdmlaVTdrXzdBOUhfdlkyaTR1VThCX1dKbm9HdXpJR0tZN0tyWnZ2d0xld0ZxcWc4NmprSVZYcUxBZlYxYndNclFjMU5yVGppRHA0YndmQ21zc3NlQWxOeHdRZVhMdFMzNk5fN0dKb1lXTW9neW4tR0NkbUstR1dxa3h1MXVxZzlyaHZ2R2pXeFQtOTRWdm1SSDRndGtRX2FjcGRiRUlKTmFMeDhHcWI5NzJONDEyZVRFUG1WazEweWVyekZIakhuYkJOT2NZSEtXT21ncw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-10T12:57+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -183,30 +183,24 @@
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1rc18zQ1N1eG5pdnJMYkctZlhjbEg5Wm8tTmYyUExVbWxyQTJRSnJjeXFQX3IyYTNhTXcwejJENDR2UmtHSVg4bHNSNDhGRzNUeHIwdXJnTXg0dXlpUWwwczQ5a1BOZUlTMFc5dGdSSUxBNHhNbkExY2tR?oc=5",
       "source": "Mitrade",
       "published_at": "2026-12-09T17:44+08:00"
-    },
-    {
-      "title": "〈能源盤後〉中東能源設施遭襲推升風險溢價 原油止步3連跌 收漲1% 唯明年供應過剩陰影未散 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFB3QmMxa0ZQNG1MOXo0blJ1MzV3cHFFODZaYXVZTmFHWGNiSkZ0SFVVM1FKREVvVlF0VnZWLW9zdzNKdmZYVVhDam10QUxEdjg?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-09T05:41+08:00"
     }
   ],
   "anue_headlines": [
     {
-      "title": "鉅亨速報 - Factset 最新調查：Snap公司(SNAP-US)EPS預估上修至-0.01元，預估目標價為6.50元",
-      "url": "https://news.cnyes.com/news/id/6687445",
+      "title": "工具機11月出口回溫年增16% 關鍵零組件年增2成",
+      "url": "https://news.cnyes.com/news/id/6688152",
       "source": "鉅亨網",
-      "published_at": "2026-12-10T00:19+08:00"
+      "published_at": "2026-12-10T14:45+08:00"
     },
     {
-      "title": "鉅亨速報 - Factset 最新調查：本田汽車(HMC-US)EPS預估下修至3.15元，預估目標價為35.70元",
-      "url": "https://news.cnyes.com/news/id/6687444",
+      "title": "全球資金爭奪戰加劇 武士債2026年發行規模創7年新高",
+      "url": "https://news.cnyes.com/news/id/6688047",
       "source": "鉅亨網",
-      "published_at": "2026-12-10T00:19+08:00"
+      "published_at": "2026-12-10T14:40+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-10T00:33:05+08:00",
-  "checked_at": "2026-12-10T00:33:05+08:00",
-  "news_updated_at": "2026-12-10T00:33:05+08:00"
+  "updated_at": "2026-12-10T14:50:24+08:00",
+  "checked_at": "2026-12-10T14:50:24+08:00",
+  "news_updated_at": "2026-12-10T14:50:24+08:00"
 }
