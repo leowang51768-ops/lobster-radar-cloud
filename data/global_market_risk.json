@@ -1,83 +1,86 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 5,
+  "risk_score": 11,
   "risk_reasons": [
+    "費半明顯下跌",
     "NASDAQ明顯下跌",
-    "出現重大風險新聞"
+    "日經明顯下跌",
+    "韓股明顯下跌",
+    "台股明顯下跌"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -1.6%｜NASDAQ -2.9%｜日經225 +0.0%｜KOSPI +1.7%｜台股加權 +0.6%｜恆生 -0.6%",
-    "⚠ 全球市場風險｜美債10Y 4.93%｜VIX 26.2｜WTI原油 81.12美元 -1.1%（高於常態，觀察）｜布蘭特原油 89.42美元 -0.3%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 -3.9%｜NASDAQ -3.0%｜日經225 -3.8%｜KOSPI -3.7%｜台股加權 -5.3%｜恆生 -1.0%",
+    "⚠ 全球市場風險｜美債10Y 4.88%｜VIX 25.7｜WTI原油 76.33美元 -6.8%（常態參考區）｜布蘭特原油 82.37美元 -8.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜WTI drops to over two-week low, below $80.50 as ample-supply concerns offset Mid",
     "⚠ 全球市場風險｜To what extent has the U.S. stock market priced in downward revisions to capital expenditure an",
-    "⚠ 全球市場風險｜Hong Kong Stocks Midday Review | The three major indices were mixed, with the tech index up 1.3",
-    "⚠ 全球市場風險｜Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」",
-    "⚠ 全球市場風險｜防川普投顧炒股？ 美眾院通過「禁止總統買股票」",
-    "⚠ 全球市場風險｜Nvidia Has Lost Nearly $1 Trillion in Market Cap Since Jensen Huang's Return",
-    "⚠ 全球市場風險｜China MCC (01618.HK) repurchased 3.22 million shares at a total cost of HKD 4.082 million on De",
-    "鉅亨網｜黃仁勳週四閉門聽證五大重點：為婚外情道歉、承認晶片轉運中國、提防走私新計畫",
-    "鉅亨網｜從比算力走向比減碳！COP31後台廠面臨新檢視 KPMG揭轉型3關鍵"
+    "⚠ 全球市場風險｜Why the Bull Market Is Likely to Survive the Fed's Latest Interest-rate Hike",
+    "⚠ 全球市場風險｜Is the memory market facing a major repricing? SemiAnalysis is bearish: a 90% gross margin is \"",
+    "⚠ 全球市場風險｜億達中國(03639.HK)11月合約銷售金額0.37億元",
+    "⚠ 全球市場風險｜買台積電、0050都曾賺錢！ 他「1原因」全賣了：不想再玩",
+    "鉅亨網｜盤中速報 - ApeCoin大跌8.3%，報0.0486美元",
+    "鉅亨網｜盤中速報 - 雪佛龍(CVX-US)大跌5.05%，報199.47美元"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 8794.945,
-      "change_pct": -1.6
+      "price": 8871.181,
+      "change_pct": -3.8
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 23334.34,
-      "change_pct": -2.8
+      "price": 23342.668,
+      "change_pct": -3.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7046.57,
-      "change_pct": -2.8
+      "price": 7039.17,
+      "change_pct": -3.0
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 49148.59,
+      "price": 49124.09,
       "change_pct": -3.2
     },
     "VIX": {
       "label": "VIX",
-      "price": 26.23,
-      "change_pct": 26.6
+      "price": 25.74,
+      "change_pct": -1.8
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 59814.04,
-      "change_pct": 0.0
+      "price": 57564.61,
+      "change_pct": -3.8
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5351.09,
-      "change_pct": 1.8
+      "price": 5064.32,
+      "change_pct": -3.8
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38880.12,
-      "change_pct": 0.6
+      "price": 36814.39,
+      "change_pct": -5.4
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22424.43,
-      "change_pct": -0.6
+      "price": 22227.41,
+      "change_pct": -1.0
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.929,
-      "change_pct": -0.2
+      "price": 4.883,
+      "change_pct": -1.0
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 81.12,
-      "change_pct": -1.0
+      "price": 76.33,
+      "change_pct": -6.8
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 89.42,
-      "change_pct": -0.4
+      "price": 82.37,
+      "change_pct": -8.6
     }
   },
   "active_news": [
@@ -90,111 +93,118 @@
       "risk_score": 4
     },
     {
-      "title": "Hong Kong Stocks Midday Review | The three major indices were mixed, with the tech index up 1.35%; AI hardware stocks rose, with Tianshu Zhixin surging over 12%, Biren Technology gaining nearly 9%, and Acbel Precision rising nearly 7%; MINIMAX climb - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPb19mREpBT1ZqNTQ4SFpOV1k3ZllhWDlwbDBWOE9uVXNSTE9wR1BrVGxxQ0xTX1ZXSU5jZHZMU1VqT1NMSkxrWjl5eWI0VTVBSnFJUkFGQlhkSG4zSVhoMUV0dHVWYlozT2RKSi1CdlBjR25ibGY5akpaUWhKdXcxbVlzR05JWnNjMDFUbjNaUGlpNXdpWmhvaG1aLTdUWk5DSGlhTQ?oc=5",
+      "title": "Why the Bull Market Is Likely to Survive the Fed's Latest Interest-rate Hike - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdXRvMXVrMGdTN2xkSy1jLVk0MnVxRVExRWFJX2t1NGZGd1NmWVZTWm9ITDJuZVQ0YkRpUkxrcnUxR2ZwMXREYkNIOEdneS0xTXhfdF8yVHVOMmdMdjlRRjF6VndsTUhhWUpkd3lvS0t4bFpyTWZKVlhCZ1ZYSHkydld5VXZGNm1UUlN0OFc4d3BSQkw1cXc?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-10T12:08+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "Fed升息1碼不夠將加碼！台股恐再探底？野村曝3大築底訊號 點名AI「新主角」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxPOTcyc0laR3RpRDY3M1BSQ0s1TmNfZ3Vpa19iZE92dW9GTkFmRW5WWmNibXhqSm1VdTZoUXdFMGtlSXF3dWJOZVZZa082dHR4aXVram53ZXFKd19ZdzNlU2c4WlRqMDh3QjIxTGFlU3ZTbFl4UFZjcWVVUXlGR0RlWmRiUWJpaFBNdUdsZEtEdkhlRnRSVnpNZkJMTW5qdnh3ZDJNeThvR29nejlnUEZfTllFM011X25LMmlfbXhPSFY1YUotRk5Zb09TX1U2YWxDVzdlZmcxWnJwTUZUY1hkaDlQMTNFSWFJZ2xoT0g0QkFocnI4X283bnlDV21tdktuaFo0enl5RjNDNUVTQnJMZE9yTXZvZm1pbHdlY0J2bVF1STl0dnpUTE82Mzh4T3hYT2wzak91R2JIbHoxQjQ2S19wWDRYMkVfVVRiQXhFSWNPa1JieWdIbmFhNnY0LWtzX3pSM0FvcUkxVGJHNk5LVUpqeDR2SkZLa2JEX3NPcHI0d3NNWi1vcmV3dlBqY1cwbjhnbGY3cjR6YUlkMHJCQ3dzaWE4TWdrelllczRn?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-10T20:36+08:00",
+      "published_at": "2026-12-11T02:05+08:00",
       "importance": 4,
       "risk_score": 2
     },
     {
-      "title": "防川普投顧炒股？ 美眾院通過「禁止總統買股票」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQNFlyaExjaHZoWDUyTy1qRkt6aWJ3WDFCN0xSNGE1bG9IdVFrY2tDVjd6ODVtNnNreEYya0k3bUlIZUJMWlA0Nk9rYldaWnE2SVk4WkpzRklaOENUQUIyRlpoeWJ4ejRZYjdmUzdQZEpuei01eHRTV1lzcEtUU3JRVXphb1dfRTIwNjN6WV9tVE1fMmRsbmk4bTRpelBlSTYtYjZMTXJUbjlvNmxnbVFGai1lQWhuUFFQeGI5M3k3N0twbDNrUkQ5aWhZTkszMGhibjVONE9DMERuTW5UX1lYSHJPUTZQdG0wYUdGTk5DcnNiQkZRcE1lWjRLaWtWUlFmckV2MUx1MmJ6dTZSUlItTHpVS0dqSjZhYURRLWRuN01VMjg2aDJWOHh3MnVRZmRiQl85MFlRZUQtWHBkRVNwQTB3?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-10T10:12+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "Nvidia Has Lost Nearly $1 Trillion in Market Cap Since Jensen Huang's Return - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQk1VSnpNUHJWU1hEamhTLXFoUnZSQWg0eGVUcjY1UV9LU3NZN3NKdU1Ca1duaTZBYmdPXzlabV9tcWlLdmJiMlY0VzgzT3VBZkJYcWJCYVVVb2pCSmgxSXROeXd2WjR5V1FKa3FBNWY3VUdkbEJDOGctRnVzcWphVGYyWnQ1b0VnMHZqMjV6SUpHdmptSkZoeHEwWmY?oc=5",
+      "title": "Is the memory market facing a major repricing? SemiAnalysis is bearish: a 90% gross margin is \"unsustainable,\" and customers are already cutting back on spending. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQLTA1dDRJWXNQTS02WW5yc0pua2pPdktMOE1XRXYtU0xFMXM1Ym5MY3FkMkswc3R5YnFpVWNUQ2hibFpPOFN5MVc2Uk43NlVhS2lwbUZsbWlId2xlNlVuRmlTT1BUb3FDNXlLUDhta0gtdTNUMTZkRUJjNzE1WGRhVDc1VmpWTWF5cTFDYzlGVEFRZ21MUEkxbjZ6a1RPdzlULVV6VjdEYw?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-11T07:15+08:00",
+      "published_at": "2026-12-11T20:35+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "China MCC (01618.HK) repurchased 3.22 million shares at a total cost of HKD 4.082 million on December 10. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVlBNUkpsNHNzek44N2h5aVhOeXNTS29jZzl4RHBOTzdfRUhGU0lwMmpxcWRkSkwzV282ZTZhUktzSUNuZEFXV2tiNVU1T05ubXd2RjE3NmR5cWVWbHlZM2d0S1FMNE5qSXB4cWRuQWlyOGNYNHdKSEFDNjUxTk9keUVKYjRXaUVHLU01YWlBUG9YS0RzenRibzFSdUk?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-11T04:06+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Stock market sell-off wipes $1 trillion off Wall Street as Nvidia slides and Anthropic jumps - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1yb3MzQjdocnltVGxHUUdnSHZKQ0hOeDJoVU1fcWp5cVB5TUJlcVAzUGE1OHRfaVNwS3RmU1diMldxMVMzWGpjd2c3RTEwWUVrY0xkUkFlcjE?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-11T02:28+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Taiwan Semiconductor Manufacturing Co Ltd(TSM)股票12月10日盤中下跌3.62%：真相來了 - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazcyNVA3OW5xR2F4ZFZyLUV3anFoYVVGSXhuZjJwdzJTMnJ5R3pEQmtEc1VqTzhKaW5RN0pWVkE5XzYzQW1ZX25UbGZYVDlwd0hLb3lWMWdDXzVSWkVMWEJ2VTRUSXlFeW1td2hsWVRNWVY3UWlhcE9CZHBsX3RlSU5CbXF3ZlFQcFBPNk1MYmdkOHZv?oc=5",
-      "source": "TradingKey",
-      "published_at": "2026-12-11T00:17+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "European stocks fall after Fed lifts rates - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9BZTl5Zk40Vm1Tel9Sekh2Wm5RY1NCQS1OcWFZQXdiSUlDdDhDQXFTaThuU1NvV2tmdlhmQnZSRlNqc3luY0ZmMU45QWVUTjlYT1lnLXpKVWtham4zcnduLXFzNTlzRjJVUnFRZDE2RE81S2JOaTJKYg?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-10T21:13+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "輝達恐遭重罰！坦承部分台灣晶片出貨可能違規 經部回應曝光 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQenhDcHhFdC14dkEwSXRVYTRaQmFETjM5cUtDa004YXBMb1JEOWlFZmFFV2hodFVTUGJ6S2kwX3c5MmRwXzFPMVVFU3h1VlJ0WGpUU3RnXy1vX2hlaUFKQllPVnp5ZHhNWFF2Wm9XeGg0UEtRS1JzaWtFQXRQZWk1andTSEhObkxNNkhIb09FemdsaWsyX2F3MzFKeVZqTGpBRXUwRW5heWY0VFJPU1Uza2dBU3dELXV5V3ZnRGExRldUb2xyNlhXbjJXWlBwTlFidWJCLTBDN2NtUWFsWHQtWGYyZnFtTGZnUDVqdHlJSm5OSGlacGVhcG02WEo2OHhpTEh2N2pvYWltUFFQclZGYzFXQkR3cUc3SG95S2NGelM2ZUJBRmh5dHZhY3I4amFZQ3ZONGNXeldOR295V001SWtxeUVteFNFRUVvV2NyTnRLRTFTTElXWEE4RTFTck1xcXEwZ1ZNY3ZOSGVVZ1JETlpxc1BHdUZRNmVyTm1rdnBVSjV3TXh1MlNBeDdNeVhtTzE4Rl9n?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-10T20:26+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國儒意(00136.HK)12月10日耗資202.45萬港元回購174萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zSkxYMm9pOTNFVEdyS05IMkhnWW8tRWdNWmZvV25MUG4yb1ZiRXNrSkxvcVhVeTlneTUtY2dPQWJFbmxtZmtZM3UzWEcwQ3JuUklvOHZpYUxGeDM4ckRJcWtRVnRJSE1LRDZZ?oc=5",
+      "title": "億達中國(03639.HK)11月合約銷售金額0.37億元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE11Ry0tNndoU1NZU0NleENqcHZoZ0tOdXU2bTVReERIYlJCQ0ZsdjctLTJMZThLdXNPYXJ0NlBIbExyU0hiVU1Bb2NlMjZiQ0UycGkzb2Q5amh3VXFPMXVYY0dNSXdvdVg0MUxN?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-10T19:14+08:00",
+      "published_at": "2026-12-11T19:34+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "China Hongqiao Group Stock Slides 1.6% in Hong Kong - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRGpvLWM5d1R0MVdJdmRqajBlcFljdnVRZ1JfWkVsclhiNVdZU0w4ajd3MlowbWFWUlBPRmRCeUw2XzBEVzNtRkUwa0V5WFpBRlIzdTZGZ29fbmNnQlBSV3ppM3E0dmUwNFJwcDNxVjd4TG5kVXY2Q3gydjVRcnNlVi16dnp1M0NzMnd1Yl9ZbGxpZVY0ci1wVg?oc=5",
+      "title": "買台積電、0050都曾賺錢！ 他「1原因」全賣了：不想再玩 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQaHhqa3V4djlsZldQaUtob181d1BTYUpHSndfYUF3WTYtSklLcmw2aGEzamJNTnpEdUlXVEI4dGlfTEczbHVTLTN1dXA0RWg1clVET2Zjam94b21uN2RNM0p1LUNjdEhmQUducGxIcTRONmdMblFRRjlHRVdRSkIzVHg0Umo0ZVYzVkFwMGpKRVJCX1N4NG5vNkhTaTFGUEs1SkRjS1dBX1U2bW1PYjBOc2hXVzh6eXBMRUcwTU9hT1k1ZE1fV1QxVzBIX3B2VVhWU3FqcjZyS1hpeEtPZjJRaVpQV0RDV2llbE1SeW11Ymp3VEFKR0JWQ0hLY1JBdkJmWllEMTM4NXVZX0ticlFj?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-11T18:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股會跌回32000點？ 他曝3大理由：安心待車上 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPZVdNTGx3Sk9OT0llaTNjQ2cxRkVYT1RWMmwyb2MyODBRbDM1cU5KSFNWRFVrY1VZam9ySkh4ME12WEdlZDJFa2ZlX1lZZ0hNZXpIel9hZGtDMU92clpOVGxSakRvSktNT0pMMmlDa0h5TVduUWZ1dU9WcVNVVUYwUTI4VzhlcElZNUlYaERyWHJ0T21HZjVodXNLR3Q3b0diVXdjNGlMUG9OSDE1OU9qSjJDVWR2ZDJnd3kwcGcwWVlzMEstUi1pLU5aVGtVQ1BOLWo3bzZ0dlZHTE9kcXRBSDFRalBQU1JxV0NibGdDcmJOMzBET1BGZUFsOXZjalJYUWs2NWVxa1RUSHhZYTR5dU1ybE5FVDl5dXM1cVlHTVljZmE0anc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-11T18:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國儒意(00136.HK)12月11日耗資944.66萬港元回購810.8萬股 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JV040Q3MtYmNlLUI2RXJMbzRhMWZEaXlRYnFHcnprb3N4YjUtUEp4WHVMNkpCX080dmw4ZUhvM20tMkxLS3dMOUNWMlVRdTJILW84VnVTb0FMQjE1bmtyRERWWkZHcGtSa3JB?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T18:29+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall as investors go risk-off amid AI, Fed worries - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBvMmxzU0o5U2Y0RGxFdXNrdFVISURDNkFpcFFKeXh3blppX2loVWd6TG82WDdvTm1oWWpHRU1YeTJWbHpoUXNDNjVEUnRwbllEWVZHWFhPelQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-11T17:28+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國澱粉(03838.HK)12月11日耗資54.44萬港元回購287萬股 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5HS3ZZcHI5ZWpkSHViUE9wX2R4clJMTUZWNVlkU3BjZmxmZWRXSm5xSTFnTzRYS0NBUEExNFE1ckZsNHJpbDJFVlhwbkIzWkptb2l6ZWZZRzFWeEN0b2J4R2RPNzhPSEZkU25n?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-11T17:15+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股跌破3萬7一周摔掉4149點！股王股后雙雙躺跌停、資安揪生技逆風撐紅傘｜Yahoo財經掃描 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimgRBVV95cUxON1ZtaEtmRFNfYVBkLVdvcGlEUVJKcGNCRFM3ejJNampVTmJaZUNxdjlkeVh6QlV1UmRTWHhrSVBwaVpPUlF6aThkMnhGbkJnNC1ienNEODdwcU96Umlhdm1aVkY5eFZJNzBicURUQnJWSHNaYVdKYXR0a3FhVlhzTXFJQVlfMmZwYlJoU2pRU09pbHRyempIMzFLclY4eldGdjQ3TmxNRS1aTGNzUFNQdVllTDhlWkctQl9zQ05FYjUxYWUyeGY1ME9RaFFmN3h5U2xxbnY4U1RPMXZpRFhuYm82NFlGc3dDM1hUQjNHbFllcVhxcVdyZE9QS1lPby1vbjZHcGV1eFFjdkJycjE1dlVGN19GUUlRY2NVX0Y3VjFKSF9PSGlST1hYTXJYaUlXYWFmU1pkOHEtTnRIbU95SVpfdEtYaHhMSkMyaldjSUtFbllOUzJyRHRCeVp5cTEwc2dmZTl3X2dMT1BlMHRLazJSamhvYTdYa3VQMVNNbzd5a1VMS2hlR3QxUjhrVzJuN0k2UlVqRmFya2V0Q2dyVHZjUHpGN2pnV2hEclg2Z3doR1ktc0h5X3BWeVVDUmlveXZFSENLS1ZMb1ZGZmhiQ19fSVdaREcyeDZXaXhELU80WUtXY1IwZXI5cTdfdk5HQnRDYnpIcnhhczZzR2QwN1JWbThYVU1aMmJ0RVhGQVdxQ3BiRXBHX21B?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-11T17:01+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Hong Kong Market Quick Read | The three major indices were mixed, with the Hang Seng Index down 0.88% and the Tech Index up 0.31%; most tech and auto stocks rose, with Nio up nearly 8% and Meituan up over 6%; MINIMAX surged over 22% - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMHZvcGtwejRlcmxNUFpVdHpMVHV6cjdtaDFNYmYtU3dpYVBlMTFJTkdmRlBIZGhCRno3NkNYSE1yRldFMm45d0Y5TDc1TnJwU21wUjVmam5sNWt6emR1SXBac0NwQUExczE5SEVTRFIteVc4ODZVU1p1SUZYd0J6c2ZnMk5rNjhLQ2IwLTYzc1UwbDlzeW1TVWdQU0ZZeHdP?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-10T19:11+08:00",
+      "published_at": "2026-12-11T16:27+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股大震盪不敢買？專家曝「最怕1情況」示警了 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNQnc4dmYzNl9GdEZJOUhKLUwyRWJkSGJKVFNRVnFGVWxQQnhLUDB5Uk5mcGlrMG1vY0FZWHpnaVF5dmdyZHcwMFFFRmFfLXlzVHFST3FpTUozUmJRRkxYOXBCb3ZhZUUxQ2Zud2VCR2U4X0R5em0wa3FYbDlJalRqZkNGR05YcUdQRndZUHk3cmowNFFxNFNBanlzTHdQSWhzU0Nqck85ZE5YR3FKRkd6ZDVoQkM0YUczUzV4aFdRdDVwWU5ILVlZb21TVjk2TUdvckxWTXNZUHo4R29hY2VxWlk0RUN1c1RTVW8ySTZCR2o4Smd2NkhjTC1BZFAtYkdhbkFScjJ3ZzQ3YzNsSEQ1bkZKZkdxRmJfTkxWekk1WS15LXNUT3VHYjgxREE0T1duaDYzSXFFR0w?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-11T16:03+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
-  "oil_watch": [],
+  "oil_watch": [
+    {
+      "title": "WTI drops to over two-week low, below $80.50 as ample-supply concerns offset Mideast risks - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQNEY4Tmc1ZnFlWGRFb1Nmd01tU1ZtR1hOWjFZbW1YWEZiaWdxVEE5UnBTZkw2VTdOV2JMTUJUYWMxdTExMWJkZDFYRGJ0TVlwVnhwTllwVm93cjJDaHFXRHZOX1V4VzU3TGUyV3hzb0RWdmxoclZBdU9PWUFvUFc0eFo4RWxpSnl1ZVFOMkdHeWVKRG1hY2pySTNNWEhONEMwdkt0bGJqWlNkT01ST2J3ODRZZ1RmZ1NzREU3YW9oTjZqYU5hMTluTEtEaXVPemhRLUtfY2cyX1ItVXNhV2ZVMkJBdEJrV0dMcjlkTWxEYw?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-11T10:15+08:00"
+    }
+  ],
   "anue_headlines": [
     {
-      "title": "黃仁勳週四閉門聽證五大重點：為婚外情道歉、承認晶片轉運中國、提防走私新計畫",
-      "url": "https://news.cnyes.com/news/id/6685547",
+      "title": "盤中速報 - ApeCoin大跌8.3%，報0.0486美元",
+      "url": "https://news.cnyes.com/news/id/6691230",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T07:33+08:00"
+      "published_at": "2026-12-11T22:50+08:00"
     },
     {
-      "title": "從比算力走向比減碳！COP31後台廠面臨新檢視 KPMG揭轉型3關鍵",
-      "url": "https://news.cnyes.com/news/id/6673972",
+      "title": "盤中速報 - 雪佛龍(CVX-US)大跌5.05%，報199.47美元",
+      "url": "https://news.cnyes.com/news/id/6691229",
       "source": "鉅亨網",
-      "published_at": "2026-12-11T07:20+08:00"
+      "published_at": "2026-12-11T22:48+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-11T08:05:17+08:00",
-  "checked_at": "2026-12-11T08:05:17+08:00",
-  "news_updated_at": "2026-12-11T08:05:17+08:00"
+  "updated_at": "2026-12-11T22:58:40+08:00",
+  "checked_at": "2026-12-11T22:58:40+08:00",
+  "news_updated_at": "2026-12-11T22:58:40+08:00"
 }
