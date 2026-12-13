@@ -1,23 +1,24 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 4,
+  "risk_score": 7,
   "risk_reasons": [
     "日經明顯下跌",
     "韓股明顯下跌",
-    "台股明顯下跌"
+    "台股明顯下跌",
+    "出現重大風險新聞"
   ],
   "ticker": [
     "⚠ 全球市場風險｜費半 -0.7%｜NASDAQ -2.0%｜日經225 -3.8%｜KOSPI -3.7%｜台股加權 -5.3%｜恆生 -1.0%",
     "⚠ 全球市場風險｜美債10Y 4.88%｜VIX 23.2｜WTI原油 77.20美元 -5.8%（常態參考區）｜布蘭特原油 83.04美元 -7.9%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉地緣政治溢價快速消退！原油重挫6%至8月低點 布油失守85美元",
-    "⚠ 全球市場風險｜Top U.S. Stock Performers This Week | Roblox surged more than 17% this week, driven by a reboun",
-    "⚠ 全球市場風險｜台股單週慘跌4149點、恐還有第二隻腳！分析師曝「520翻倍計畫」：等待時機逢低撿鑽石",
-    "⚠ 全球市場風險｜What were the key characteristics of U.S. equity markets during the first week of \"23x5\" tradin",
-    "⚠ 全球市場風險｜加權指數重挫 2,065.73 點，創歷史第 6 大跌點！股災潛在原因、盤面焦點與歷史紀錄一次看｜股市話題",
-    "⚠ 全球市場風險｜星期一大反彈？費半狂噴4.24% 台指期夜盤暴漲779點",
-    "鉅亨網｜景順2027展望：股市多頭續航 非AI、非美市場、固收接棒",
-    "鉅亨網｜聯準會轉鷹升息風再起？法人點名AI與息收股成台股雙引擎"
+    "⚠ 全球市場風險｜CITIC Securities: Maintain a Cautious Outlook on U.S. Tech Stocks; U.S. Semiconductor Hardware ",
+    "⚠ 全球市場風險｜美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮",
+    "⚠ 全球市場風險｜HPE, Dell, Bank of America, State Street, ASML, and More Stocks That Explain Today's Market -- ",
+    "⚠ 全球市場風險｜台股上週崩殺4149點！國家隊趁機補血00406A逾21.7萬張 再砸44.5億元狂掃0050",
+    "⚠ 全球市場風險｜台股週跌10.13％全球最慘！投信：震盪後市仍不悲觀",
+    "⚠ 全球市場風險｜台股西進》累計匯回收益2492億 鴻海西進正式回本",
+    "⚠ 全球市場風險｜回顧80年代蔣王論戰 學者重探台灣經濟轉型路徑",
+    "⚠ 全球市場風險｜波蘭學者結合AI辨識宇宙粒子 赴台灣發表研究獲研討會獎項"
   ],
   "markets": {
     "US_SOX": {
@@ -83,126 +84,106 @@
   },
   "active_news": [
     {
-      "title": "Top U.S. Stock Performers This Week | Roblox surged more than 17% this week, driven by a rebound in user engagement and AI-enhanced game creation; Applovin rose over 13%, buoyed by密集 bullish ratings from major banks; Copart gained nearly 13%, s - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOTJDTzNfSU9xOFJvamhyLTg4RkplTkRLcjhlQ0t3UG85V3Znel9hdE1GaDkzeDlDYnlMTjdybXM4YzFKUEdqVkFWYVBRUlIyUVliYlNfb0ZKeHJFbnQtWlBFOUhWMnNBQVE1YndwQi1GWlA4WWZueVdIZEtWbU1lcEpZSG5sbTR4SkJEalczRHBLNExkY2VXcU9TX01xTTRaUnc?oc=5",
+      "title": "CITIC Securities: Maintain a Cautious Outlook on U.S. Tech Stocks; U.S. Semiconductor Hardware May Remain in a Dilemma - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaWJsYmhWaDRxSkNWTjNWY1REeUQ2Um9kdWZMTDJpMkJOSkpBd0tvVUhRRk0xd2kwbWZRcFRnQ05kWUpoUHBPY3RZSUtYSXpwNmtkdldqdmEwYjJJbzhreWJOQmZ1OFFZc2dJNWVBTW9yZXFvdEtmOVo2Y3MtTUlzbm10aUZyU2dfWFR1alRPcmZXRzNaaEg5VG8yaW44X1hDVFZ1RFBudGI?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-11T18:04+08:00",
+      "published_at": "2026-12-12T16:13+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
+    {
+      "title": "美股估值飆155年罕見高點 聯準會升息重擊市場引發修正疑慮 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPbjVxU2RuUUNBNVJBRk1YelNlOU1VRzdfbFFDcUpaS2pNZnpOTms4clZ0R0E4MzEwVHhEYXJVd3huaG1zZU5OUi1vZTQxaGNRR2V0M01SbFBZQTJXd1hMYS1NcXo5OVVybWRyQjJFZ1JGRi1Iamd4d0phWXk2dUszWFNkM0w1dzVnX0dkMEdPelRYY0xCZjU0bFlPZ2NfZXl5RkpKNlVvcVd3UnUwcGpuQVNYbUdyZzYySWt2YVhtNFpKSVdjRm1ZZUc3QUN5WmdpajhESDdyaXlXd0dGdVpldmh4MERCOE5mM3NPTHZlX0cwRHZmdW9MMi1CNE9LeUNYZDF1WFVkSkQzT1BTVEkwWk1DdmtrQTJNY0p6Tm0tYkFFWG9IWlY5d3QtaktPX3RqZFRWWG1aNDlnR2VpRktQNVhyWEFYdW9jU2psTVhXbFdZYklBZ0JZQkVfT3VuODZmOVVlS2MybmhVcTk1dDJBNnlMd3VOU3hXWHNpQzVieVpSdnRpdmV4ZjVTVzM?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-13T02:18+08:00",
       "importance": 4,
       "risk_score": 2
     },
     {
-      "title": "台股單週慘跌4149點、恐還有第二隻腳！分析師曝「520翻倍計畫」：等待時機逢低撿鑽石 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3gNBVV95cUxQRjdsMjVPcF8wWlZNYnZZZDJ2Y2VXUTJUcDRiOFlZdWQwZ2cxOURSZUg5N0xMUG9nbV85TmZCUXl2Qk9yWS1Vc2tNZGdWWjhoOGhWTkdXQ3VTaFJ1UF9oLV9SWWZPb0xnMkVwRWI1Qm1iVjJESDZvSGxVZkRVTDBNNjFaeW9UY3N5Qlluc0ZwYjlLZnY4TjA5emlpelpNWHpxQ3RNSnFyYklCUTBicFFGRjIyTEo4dUx0dENWRC1TeUkxemtEQlVMamdIYm9lVFViU2hkTG0xb1hKYTJVdFU4enhDTG5INmhVMXk3OEJGeW9sSmRMd1A2T2dqSk5uQ09MbEtHSVNPX0JNSjNtcEVyZEVQUEtjVjRPeU5EZlBINm9rM2NDcUVDWXVPYkgzV1JXTUkxYzRHVmkwZmNsN1VEWmR1THNWblZxR0FUWlV4T1ZZVW5SVENiMVppXzUzem45ZThhUW1TVDNJU1loX3dUc2RzYU90WUV2TTZURjB6dnBxVFUyMHNnOHhqSkFRbTNpRnpUandDaV80ZlRYajUwQjVOeUo4YTFmY2pRQnI2NXUyMURQTjJKS0tvZFBPdEV0VEhBa1pfT1RPVi1YUkdNenU4elZLRFN2aVgybmtR?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-12T12:35+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "What were the key characteristics of U.S. equity markets during the first week of \"23x5\" trading? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcjdveHAyT0FscGppZUsyZGxYOVBEdDJKWmFvQ0t2dzNoQzBvUlZOR295OV84RXdmZ3lSMm8taVNCYXRzMERzMnJqVVJPVlR6VF9oVXFFZmQxanpyMDgyVXc5RE5Cc1FxSk51aWNVVlM4Mmk5SmFpUEFjZnB2NFk1UGpQcFhVNUJoZG1UTFJ4RmxCOUVjYTdHVjdMeG5XMzhBdTdzay10WQ?oc=5",
+      "title": "HPE, Dell, Bank of America, State Street, ASML, and More Stocks That Explain Today's Market -- Barrons.com - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPM0tfX0xRaEhuZkhmUGQyWUNmcEdkVTNFXzBDc2dMSF9mS05oSUVRdHFBcVoxOElyZ19Md19IRk9WdXhlU2JQMHYtM3ZleElQcndJazVMVHVsUHVEYzRhOXJuX3FKaVRhc2xJRDFuRzZqTDBYM1hnVjlmY2lLS1dKTTBJcm1jNFNONDVLak1xSFRyc21mNUZYZG5B?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-12T11:29+08:00",
-      "importance": 2,
-      "risk_score": 0
+      "published_at": "2026-12-12T13:47+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
-      "title": "加權指數重挫 2,065.73 點，創歷史第 6 大跌點！股災潛在原因、盤面焦點與歷史紀錄一次看｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiwwRBVV95cUxQc1V5WlF0N19BeXBZTjV1cUJ2ekhLcGNKMVFrTUFwTXQ0Njl3VmZES194RU43VGdJbXZJOXVuOXFiYTBqSUVlbWlXRzBWLXhNMmx6ZW1pbjF1bXVSWlIyOWFSTjhORWRKOEhBNUEwNjZlT0VXWnQ1QkFmaktvZGR1NXZmTURHc2hOd3FvVzVBYnk0VW9IdXZIUjVzazFWSk9sNmFTR29qVVRwdzNMY2RtSnJHUUw0dVRENXVDdWxjOEoyVnZRc1VLbTd2d3VnaHVQMUdXVzczcXZsTXJWbkVTYTZPVDRSZFE3bzZwUFA0b2ppd0RaUmJ1NDdKTFRVOHBJdS15Y2JiOWROZkEwQ2JLVXlVcHpDQWdOUGl1c2F0cVdnOEpWSE1ndXJiN3FWMzZIUURyUlhWVDVxZVZLSnNFb0lhNmYtNUJ2TlJiYUlqM2NRakVxT1hkVzRaY2Z5M05NOHBQeEowS1JvNzhKS01vcVVORWF2MGJWTk4tci00azc2M2NqWkUzdWd2OXMxWE9tZnlFTHBMZG9Qd3VKclI3cXlXNG5pdmFTNERhaVVDUmV4N1hoUS1NSU5Iel95V29HX24xVGg4TFJUVnJhcjdOTk43Nm91T0FvSlNEQnU2eGtFQzFiTGx0OUtMbmUzcVF4czFsdzBaTTJuUmZmSGF4STRNTWtYRks2VmpKODFTUFRSTGxBSXhjeGR4aDhUbGhzWEIxaTRfdUx5bC01YmpMSDcxODFKenpYSTBQSUkwby1SOU0?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-12T09:44+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "星期一大反彈？費半狂噴4.24% 台指期夜盤暴漲779點 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitAJBVV95cUxQenJKWV9ocVctbWhZa0NPaXg3R0J0TEJPeW85cmw3LTAxaXdIazFLZ2FiSTh1RGVfbTVKX0xnMVpxOXZHWFdCOGNpZGFHbG1WSFk1R3FPLXN5ZXZvR29YWVZEejZILTFHek1JUWE1OXpraUx6T0pSMUdubDVLcmhYNEJHeXhReDJrNTNHcDVLVlJuSndHWFktWXVxZklmLVFYNVZwbVlQdnp3WVhIcExiRl9aRUctcVJZXzBzM3dPOGpTQzNXYndUai1GZWdEbVQyWUxRd0Z0MGFObEFqOFgweDVrcWF5Z1pucmFBQ3R1UkVTTVN6TGhFWXc0YmJLUHhyNFBrbS1kbzIzbGFrbmFzS3N3V0NDeE5uSnVrOC1zZkx0TTFERVNvMldEakc3ZkF2cEJ3aQ?oc=5",
+      "title": "台股上週崩殺4149點！國家隊趁機補血00406A逾21.7萬張 再砸44.5億元狂掃0050 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxPQTR3THNHX0lzUE1Gck90NkJGQ0tfVm9KMVJEYkljNE16ZHlYZUVPYjloWjFuNHRDY01GNjI0SzBQT0tpb1JFM0xMR2VPQkpOejFTZWVudHQtQXUxLTNFby1xNWFNc3JDSEZxb05oVDAxQm5CdXJPczlreFhJa3V6V0Z0SjJORjFxVjdWZi16VHE4WlJmQWRQSFc4eVc5ZWNId0tOWWt5YTdrbElnamtCb2hlejJIS2tkRHkyTGdqbFNOUnBTWGZwWFA5ekhlZHpvQ3FLb0htUHdfUUozQTExYUNMOFl2amZobHRUTUJibDRYMjFWdVRRaVJFZlVhdml5eVBDWVFCeTNUUlhGWENiVzQzTWdUWXhDUUtTaGZfZ0MwN09jOTdUcWZSLXhDUm8wN0QwSEZ3U0lDZEw0TTB6aTh1cmZGNjhOUXcxd0dCX1R3cFgxN0xEV19DMmFQNDFSU21fenRQVllOdzEwWmNDamlOOFg5Vld0dUVHS2xGQUpVdllVMWN4YnVpazd3a2c?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-12T07:10+08:00",
+      "published_at": "2026-12-13T07:30+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Update: Nasdaq and S&P 500 rebound, but Wall Street records weekly losses - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNTHJSa2h0QzZMODNqX2p6blowd3h6VXgxVXZSbHpxTldER1o2YzRsMEtzdC1PRzc2NXAxdTVoZ1JJWmRIWEZSV3RrOFpySE9PWnlsSWJUUlduZjExVDhiajBYT3dYR3hJU2JNbTFNSGlza3FVVUFvcWdqTDhfekpfLU9LU2Z1cC1PU2ZOa2tsRHI1MW9nMEVF?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-12T06:16+08:00",
+      "title": "台股週跌10.13％全球最慘！投信：震盪後市仍不悲觀 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1GclFzNmNfT0QwOHE5LXFPcWk2dG5jZGFFVS1UakgtZklCRlp4VmpuYTktaWJ2aWdBMElaN1FJaEt0YVhzak5WenhYd1lMczljWnNaQnE5M04?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-13T06:47+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Nvidia Stock Plunges 5% as $175 Billion in Market Value Vanishes - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxON2hWTTZSUTFGZ3VoOWNFNFhYa1oxaXBsX3JQYWZYS25pUzZXXzJuSFRmX3FaTE1ya1ptMTFUYVBaNjMySEd2VkROMEphNHlWOGVteTEyWV9QV29uaWR6Wkd6b0h6dEhlWV9WLXlER0pUSWlJU0YyNlhvZl9UbzcxM1BaaUR6dlI4UHdzRGEyZGFqRFF4bjVKMzdqbmp4Z3dtcUtwcHREdzdpTzNuUUV0LXVtXzItYTVHZjNHWW9B?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-12T00:40+08:00",
+      "title": "台股西進》累計匯回收益2492億 鴻海西進正式回本 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Wb281a0RCYjZtWUJnZXFqYTlCLVFkaFowQTJpRDdfbkJUNi0xTndGNm40eHIyRVJZWnR4VGNBSUlZVGtqa0UxVDF3aW5iQmlPMlBxc3B0RnE?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-13T05:30+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
+      "title": "回顧80年代蔣王論戰 學者重探台灣經濟轉型路徑 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQT2VJckdBaGp6c0FVeDJSbHF6LXB0N0I3WEtCZWk3X2hWQzdCdDJTLUYxbHYyODdBMDc2ZEdmTkNNcDVCYWhFRGlRdzFDNDJWZENDb25taW1na1paQXhsTFQ4dTNGNWh3bXNMVHhkVkJaMWpldzlQN3FEVUVscnhqdlU3SWozX1hHR0V3ajV5THV6bnk0WkE5Z0Z1U3dOaDIzcEtnZXV1TThsN0lpbjQwb1FrT2JRXzl0VWdBX01iOF9WQjBpYXMxeUFtWlh4aVRPRmRlOF93MWxNYWRiTFJsSVduTlIwWTlnRGNvOTFYcFkyYk9LV2d3Ylo5U28zcGVjZGF2bDd2WWNwQllNSkVFdW5oZzdpZG5raktORHprdnY5RC1WUGZpTF9HcUJsN1YwQTBQREp5NEh6V0VBR2NSUnlDX0M2UElSN04wME1xdw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-13T04:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "波蘭學者結合AI辨識宇宙粒子 赴台灣發表研究獲研討會獎項 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOaERySDlSbF9nNmtJZHdzYTVYaW0wbUZxTlFMVVN2MWtVUFZGNGF5NjY3ZVpRUEZBNHBzMzZhaWxIb18zcl9kOUtpX29PUHZ6VWxoalpBc2VWMjNWQ3d4bkZjWWVSbFBMMWhUWk5DQjJQM3hNQXVjUDItNnRtZW9ocVlOUDN4N1F3YWkta05iQm94cG5vYjBMSnY4eTZKb3MyNUpPd0V6YWdnYlNBcGd1a3FXNU9scGZmNzhmdDJWVDl3TzVOWnBGVjItT0xnUVNhU0ZaQ0s3RG9sVEpfZnczTUFjNzRjTHV5M3lvRE1aUWdIYmd3c0tIdGhnalM5S0hJR2oxNXFOSl9Wdk1tNU9HY1puUTRvY0FQMUdMR3drZ2VqaHdyeTZOdFdoOUZVbDlQVUhmZDJiQ0dnMm9KUmhYSF83MUcwcXEwQ2psNVZRZHhyanpUR3NKa1g4VkRORnJSMlZDNHgzVlRoNW1nZDctVGhjbUk5aml1cm01akJxODBPelZSdG1RaEV2QQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-13T03:56+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股逼近5萬點後一路慘崩1.3萬點！他問「今年最後悔買哪支股票」 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxNWXp2Z1V6WC1GOG9tVlhDVzB4cWp5NVFVeDYxemIydXpwWFVtVHE2a1E3VE9jY0dEOGVfSUliZWNTaDNUbFBWVDZMdzNMelZ5RGtMTmNmelFIZDRJRmNsTk80ZTdLdm5CSldxTWxZbVEzcmN0eVpUZVVoNUZqSVB2aGJNLUliSHhRelB6UTdZNkxiTW8tQ3ZvZkhFMUh6WmQ3NWlSVjFleEVMOC1acXRuRzdEM0d0aGF2QUhqb3hON1B4VHk0b0FWMVhZdWNHeWdfZEY3OTBZVEM3Z00xaU1VeVpqaExhbkNJLUlTZmdKRzNraXlxSWNtUHl3NjRyZlpjVnc4ZjlaVUhWOTJnUW40M0N0MGpIaXZVbE51cWkwZXFMcWNKNFFWakhJenZmcTdrOENrdXRqUEhaSU5mTkYwdnQ3cVJDMXduaGU3cDlJcWdjcGJDQk0tZ0R5WTZVOUdTbTZmVm90U2pRV182SjVUS2RvaGFRUWZnbEZtaQ?oc=5",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-12T21:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電除息只有開心一天，隔天大跌100元害我又損失慘重！\n那麼，我有趁低點加碼台積電嗎？台股止跌了嗎？\n @頭號粉絲 - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMimwVBVV95cUxPaEFiTFFxdVJqY0NvVkZBVklfQ3hnZF9uU1lQU0lGdllvdlBicnhhUTgzSnJ6czlERzAxaVJCNVZLcmY3NjNHMk9ONVM5ZU9oYjh5N1BVSHJaSTI3cHBkMW9VQTlDcER5c25iYlFTbXpDMHBWNWQ5VnN3VkZ1UEdfVWRpaEFSZEhSazdnUUNEY2lKNnl2ZWhMcExnYnRjQXdSMkVNMzdOZF8xSDVLSWJHdEExVUpMTldfVVE5MUlOY0JOTTYxV2ZxYUh5TGYzcjRkdTRCNVZ0Vy1za1JPQXgxV2EtQzdfLTJfWWZiMTkxNnIzeDBVQ09yTnFXZWtiZHNSZXBCYzVvZWFGYmVjUHgxWE9NS1NzLVpwSG5HSHJGa3VrU0h3bXVpTXRjQS1JNDB3RjJRYkZHVFg3WS1RUXZuQk5vaExySDctOHFaSHVDa3FaZnZBel9CVVVuZUJJYlZCVzNibC1VUEk0dllLakdxVDIzUHZwRnNteC1OUVZva2V4QVRWX25Yc25MdkUzSW5XNzMyNWJpWnJobkpyYldpNFQza1dhb3p3YUtTcTNQY2IxRXpjRUVhZW8tMkkwbHFBSjcxWklpeEVVR2hhRHN5VVFvNGIxbWN5LU1CaE5iRTIydGJFV3d4UkZKMEhkdDZCUFdhN1ZjVTVfdmlqcWlRS3BZNDZ6RFVhYkZCa3VSaGFtTHR1X0dLUkxPaTM0UE95NEZqMlpSbDA1Qi1EZzVlSnRIWVQxbkxnWWQ4LUJkSXpwSE95WlBzVEdpc0YtcEJzc3lGSmd1VXlfbzNReUJKOTkzT0xwS0NKV1hQcUtiLXIwYmhQdmdVamtOOHN4ZHZYQkl1M1lJU29nSGdzTmdoY3ZCNmlOeGZ0ZWZJ?oc=5",
+      "source": "Facebook",
+      "published_at": "2026-12-12T21:51+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "ONON On - The 2 biggest threats to the stock market in 2027: Strategist - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQRlRQZU4xaWxMeXFfWHpYUllSOEI5WHYwZl9aNVFaOVJSdUJ3MEdIQ3dhRHZMMTV2T1Zhdy11MkdjWkxoZXV4Q2kwVVNObWdQbE1fMFhaQmU?oc=5",
       "source": "CMoney",
-      "published_at": "2026-12-11T23:34+08:00",
+      "published_at": "2026-12-12T20:58+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "輝達 10-Q 重查台灣出貨，台積電、鴻海、緯創 11 月營收卻逆勢創高！AI 伺服器 ODM 與電源供應鏈衝擊全解析｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMihwVBVV95cUxQTTllbXExZzg2UnNodW9SS0FhampPU0VZN0YxQ2xvVzlPOENCckM4dUJtSzl2RkRRdzBjbGc1azQ5aHlCX3JTUnZfTm9TdGNXNnJJcVVFRmJzbWJfSGV4T0w2Y09Sd0dTRXhrdEw0OTRHcTc3RWN5TDhRRXBpS2Vjakt4ZnJ2dlk0WmtMZ2pQd0JWUjViX1BPYWRuM0N5dWY0VE0xREliVUNoSTZQUzZ4ZnZ4Q1JWQjVydHdVNEQwRGhkQ25WQWhEY3VLSjdHRW1KOF9aSFc4dWlVTEloMTYxUnhBSXRfRFlodHJPcFF6Ukk2YUNOS2JjOU5uWDY0RGFGVlV0NXhlVkxvT3RXVmRYU19YM0lheTJwSmZuVjNLcDBrQmJNRlVxbHZ1a2NUNTI3TVR1cXM1REhkUHE4cFNHcmFVRFRqY29LTWdoZGkzeDFhdHRaMC11dkU5aUtSeXhzenpWN0loeW02RFVRYXFVSVY5SGpUbk1RSDViemYwOHRESXNrZGFZQW5nTVZlMWdTeFBiejR1MWx2dHAydjQ0MnNNYzhRWmdQZzA4OS1BeExsSWhJWmwta2toOG9YMjhtX1o1MW81WVNxVHRGOFF2MnBGbkRua1RFLWlIRTdaVTh2UU1RaGhLakJZSllwRWRva2ZUaW5fSzQ4T3REZmdjejhHNnZpTGFzbU9XOGZ3X2ZPc0JKQXM2b3ZLYnRqMXVXQmFIbV9mU0tfbWMzcG1MdVpReGVwOERzWkxHZkdtRTdVZ1ZETTRjd09YNEVSMVhVVThqLVpiRU1oOHltVExPaE0yU0lyWlFUUjQyeUxGdnp1eTFzTkdVc2tpOTBhZnpCZTR5QlNxcw?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-11T21:45+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國金典集團(08281.HK)：吳芳獲委任為獨立非執行董事 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4X3JUdGtOcFVpRV9kTUplVXBWcVRnZ3dfcDJrOGpzZmZ2TzhSdE1rNE04b2tidmtTRkJZVlNoclJtY2RkMXNiczhtR2h6NUIyUjYxRDI4SkpWdzUyalVUcGpRaVdTQjJXLVRN?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-11T21:14+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Henderson Land Development Stock Slides 2.6% in Hong Kong - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNbDFILWJVWmlxNzlGbDlnOFlCeVZ1eUszWG8yLURyc3hnSGRfejloamx5NjExYkRubUwySm1xcUY3bDdpYVdRTDBVQWNBWjBWalRaSUMtSERXbTdBMWdXR2lqTVNFU25naW1IQUVFUVBsNFBwS0tHSXpXOHNtdURiREc1YWpMek5aZEZuR05uSnNjU0tnYmFOWHlQWG1KVlR6?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-11T20:49+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股史上第6大跌點！散戶「持股全出清」掀兩派論戰 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxORkhtcVo3UXF6TWpTWHcyX2VWUklXMjVRYkJlLXFPVnZYLVE0bFI0U0h3MHBvSHdWa0VRYTN1VjNJZGNQd3dSTEoyWWIyNVVnd0xOVVZMbjBYQU1mcC16YXJmRmw4eUQyV2RFWS1BeXBHdFRHOG45LWpfVnd4eTROUzBmdVh3ZF9yMzkycjQyNkNQNVJBVmhJM0w5SWt0bmJ2T21QSFVpaDlGWUExVjUzRXY5WWdRSXNnb21lUWFTTnIyaUpDYnhmcG1YeXdjTXZzTFhQN2xEREtfeklOU0kxNTRMTVFWZ3FPckNhczNvUnR5QWx3ZXoyVl9LUGMzVGtyM3dLUlZvSUxtWVdoLVVVamlvQks2anVxbzZfQngtQ19zR0VvNXF5dlJuTXlDRVNjZHBVOGQtSE5XSzZfOXZMU09zek9SeU1RcTRuZ2RjWlI?oc=5",
+      "title": "台股重挫逾1成！這檔主動式ETF日均爆量84.3萬張 兩檔正2成交量突破50萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxQTTNPUDBLVlBkWFR0bjA0U0pKY0VNcDZLNE9Ra2ZxcGd1eVB5QkROTlpLTmppalAyVkZmWHhDdkNfVWc0cjd0dmpyYmluR2dFbVpDaU9VM1haOXNwWTFPQ1dXdkNJU0xiTzRLdHpoWGg1cmhDZmpudmZkTWl0WVVtVDV1bEJHOHlGb0YxV25wd243TFhVWGxrRUtyS0N2REVqT3BXNFBvUU9qazhoQWg1anlTcUhCeldaaldhd2ZZRWNrZlVyMTNpc1Jmc0Rsamh4NHdfZGdQNHg5RGcxY3pVYi1Kd2JuSmpDTDkteTFGV1BlUy0wc2FtM016OTdLS0J3MXRZcUdhT0c5Yk1TMmhtR2hVczB6bHAzeVl5Ml9uejhfdkhfa0dyRTZ6LVNURk4yM2RyblVidGpVYnlHR25kQU5MTkVpN2NBazdKd19jVU1fTnhOM0VjV2Y4MU1OemNHSFR4eEYtc1ZvaFdacktnUk4zWWRQWlBfNkFHLWFLU0IyTWFvQlUwUDJnOFA3Rm1qSjFvSTVLdnhWUDB0RDM0ajRwUHNoZFBUWENOSHNGanU?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-11T20:43+08:00",
+      "published_at": "2026-12-12T20:50+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
-  "oil_watch": [
-    {
-      "title": "〈能源盤後〉地緣政治溢價快速消退！原油重挫6%至8月低點 布油失守85美元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5kWUVKUmM5SE1uZTJOM3ZuQm55OVpCelFxd0RuMk43S0kwUjNueXN3c29ndU5PWUlQdkdVczJMUzY5TndnRXVSRnZCNS0xRDA?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-12T06:31+08:00"
-    }
-  ],
-  "anue_headlines": [
-    {
-      "title": "景順2027展望：股市多頭續航 非AI、非美市場、固收接棒",
-      "url": "https://news.cnyes.com/news/id/6691668",
-      "source": "鉅亨網",
-      "published_at": "2026-12-12T15:38+08:00"
-    },
-    {
-      "title": "聯準會轉鷹升息風再起？法人點名AI與息收股成台股雙引擎",
-      "url": "https://news.cnyes.com/news/id/6691620",
-      "source": "鉅亨網",
-      "published_at": "2026-12-12T15:06+08:00"
-    }
-  ],
+  "oil_watch": [],
+  "anue_headlines": [],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-12T15:41:53+08:00",
-  "checked_at": "2026-12-12T15:41:53+08:00",
-  "news_updated_at": "2026-12-12T15:41:53+08:00"
+  "updated_at": "2026-12-13T08:02:33+08:00",
+  "checked_at": "2026-12-13T08:02:33+08:00",
+  "news_updated_at": "2026-12-13T08:02:33+08:00"
 }
