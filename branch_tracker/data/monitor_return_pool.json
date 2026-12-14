@@ -1602,6 +1602,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-14T14:26:38+08:00",
       "reason": "manual_add"
+    },
+    "2413": {
+      "code": "2413",
+      "name": "環科",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:27:08+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
