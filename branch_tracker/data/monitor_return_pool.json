@@ -1618,6 +1618,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-14T14:27:43+08:00",
       "reason": "manual_add"
+    },
+    "4916": {
+      "code": "4916",
+      "name": "事欣科",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:28:27+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
