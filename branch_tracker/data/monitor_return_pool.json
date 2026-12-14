@@ -1642,6 +1642,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-14T14:29:37+08:00",
       "reason": "manual_add"
+    },
+    "5457": {
+      "code": "5457",
+      "name": "宣德",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:30:17+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
