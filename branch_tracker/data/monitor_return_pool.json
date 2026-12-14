@@ -19,7 +19,8 @@
       "last_signal_id": "2026-10-01|6488",
       "reason": "pattern_invalid",
       "permanent": true,
-      "continue_branch_tracking": true
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:39:41+08:00"
     },
     "3163": {
       "code": "3163",
