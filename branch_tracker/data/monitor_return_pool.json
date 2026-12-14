@@ -1594,6 +1594,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-14T14:24:43+08:00",
       "reason": "manual_add"
+    },
+    "7717": {
+      "code": "7717",
+      "name": "萊德光電",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:26:38+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
