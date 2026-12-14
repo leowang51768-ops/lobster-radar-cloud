@@ -1651,6 +1651,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-14T14:30:17+08:00",
       "reason": "manual_add"
+    },
+    "2379": {
+      "code": "2379",
+      "name": "瑞昱",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-14T14:40:29+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
