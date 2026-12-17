@@ -1707,6 +1707,14 @@
       "continue_branch_tracking": true,
       "manual_added_at": "2026-12-15T14:56:30+08:00",
       "reason": "manual_add"
+    },
+    "8088": {
+      "code": "8088",
+      "name": "品安",
+      "permanent": true,
+      "continue_branch_tracking": true,
+      "manual_added_at": "2026-12-17T10:46:17+08:00",
+      "reason": "manual_add"
     }
   },
   "version": 241,
