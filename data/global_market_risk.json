@@ -1,57 +1,57 @@
 {
   "schema": 1,
-  "risk_level": "red",
-  "risk_score": 3,
+  "risk_level": "green",
+  "risk_score": 2,
   "risk_reasons": [
-    "出現重大風險新聞"
+    "多則市場負面消息同時發酵"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +5.0%｜NASDAQ +0.7%｜日經225 -0.3%｜KOSPI -1.8%｜台股加權 +2.1%｜恆生 -1.7%",
-    "⚠ 全球市場風險｜美債10Y 4.89%｜VIX 23.8｜WTI原油 78.39美元 +3.0%（常態參考區）｜布蘭特原油 84.72美元 +1.9%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元",
-    "⚠ 全球市場風險｜油價觀察｜WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut pri",
-    "⚠ 全球市場風險｜台股跌跌不休！股民哀號「基本面不如一碗泡麵」 他翻金融海嘯歷史：現在要相信什麼？",
-    "⚠ 全球市場風險｜Is it time to buy the dip in U.S. stocks? Two top Wall Street analysts hold sharply divergent v",
-    "⚠ 全球市場風險｜AGTech Chairman and CEO Sun Ho Elected to the Board of Hong Kong Gold Exchange",
-    "⚠ 全球市場風險｜China COSCO (Hong Kong) Limited增持中遠海運港口(01199)108.8萬股每股作價約6.48港元作者智通財經 - Investing.com 香港",
-    "鉅亨網｜Jeep母公司傳延付貨款！至少4家供應商要等到明年 Stellantis股價挫跌9%",
-    "鉅亨網｜OpenAI估今年燒掉450億美元！上市前想提高信用額度 部分銀行卻步"
+    "全球市場正常｜費半 +5.5%｜NASDAQ +0.6%｜日經225 +1.5%｜KOSPI +2.4%｜台股加權 +2.1%｜恆生 -1.7%",
+    "全球市場正常｜美債10Y 4.89%｜VIX 23.8｜WTI原油 78.71美元 +3.5%（常態參考區）｜布蘭特原油 84.83美元 +2.0%（高於常態，觀察）",
+    "全球市場正常｜油價觀察｜WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut pri",
+    "全球市場正常｜Southbound Capital Tracker | Net Buying of Approximately HK$6.5 Billion: Increased Positions in",
+    "全球市場正常｜Is it time to buy the dip in U.S. stocks? Two top Wall Street analysts hold sharply divergent v",
+    "全球市場正常｜〈台股開盤〉美國PPI超預期升息疑慮升溫 台積電跌破2000元 大盤跌逾千點失守3萬5",
+    "全球市場正常｜AGTech Chairman and CEO Sun Ho Elected to the Board of Hong Kong Gold Exchange",
+    "全球市場正常｜CNN專題直擊台積電優勢 直言美國無法複製台灣晶片模式",
+    "鉅亨網｜輝達反彈3.4%！《大賣空》貝瑞出清買入看漲選擇權 但仍打算在「這價位」附近做空",
+    "鉅亨網｜中美需求雙弱 精品寒冬沒完！歐洲奢侈品股跌至4年低點 自高點回落近40%"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9327.38,
-      "change_pct": 5.0
+      "price": 9369.93,
+      "change_pct": 5.4
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 23464.363,
+      "price": 23448.498,
       "change_pct": 0.6
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 6976.61,
-      "change_pct": -0.2
+      "price": 6893.46,
+      "change_pct": -1.2
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 48003.4,
-      "change_pct": -1.0
+      "price": 47916.42,
+      "change_pct": -1.2
     },
     "VIX": {
       "label": "VIX",
-      "price": 23.81,
-      "change_pct": -6.2
+      "price": 23.77,
+      "change_pct": -6.4
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 58033.11,
-      "change_pct": -0.2
+      "price": 58915.46,
+      "change_pct": 1.6
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5039.69,
-      "change_pct": -1.8
+      "price": 5132.51,
+      "change_pct": 2.4
     },
     "TW_TAIEX": {
       "label": "台股加權",
@@ -65,34 +65,42 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.891,
-      "change_pct": 1.0
+      "price": 4.895,
+      "change_pct": 1.2
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 78.39,
-      "change_pct": 3.0
+      "price": 78.71,
+      "change_pct": 3.4
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 84.72,
-      "change_pct": 1.8
+      "price": 84.83,
+      "change_pct": 2.0
     }
   },
   "active_news": [
     {
-      "title": "台股跌跌不休！股民哀號「基本面不如一碗泡麵」 他翻金融海嘯歷史：現在要相信什麼？ - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimANBVV95cUxPTjhNWE5zOEVaQ1V2YTdzOGpBbVJTd2xQQUQ5UENLN2pZb2pxcjRDdDBYc0JSLVU2cXlJZGVOdEFEbS16RnVmUl81Z3ZvMFdpaXkyblhJaS11ZUVaNGdpMVlkdjdFM3RyVVo5QkRFQmprek15cTlYNEZDN2NrMnlSV0ZFRWxPcXdiU01rajhIaW9JZ25OMk12X28zRndtQWpseExDWUVJOEp3d2tIOEJsNmFSR3dRNnRBMDVXbDNpN3UwUXR5THdzOC1GWDZlWHIyV1hBemN1SjlYY09KMVNFdWNaS2NzaE1LRjFCRm53M0gwMUFsdGRBVmZrbmpYdW9md0FjUFVPVVhwSllQSk9vWXZmN09DbFJ4M2RrYlBIZUV0SzBDbHlMeDQ2VzRiMUZqYmg4aHJNRkZONWFBbzU4Vk1QSDJKSi1abjdyRzRVc1YySTNvV2QteDZ3TFViYS1nREctbUkxVVBMZkJUaktTazk0U0RVWFg4Y2VPWF93M2hUOWV6X2JPaFJSMzdjWkFmYjJ5VXZIMEE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-16T06:35+08:00",
-      "importance": 5,
-      "risk_score": 4
+      "title": "Southbound Capital Tracker | Net Buying of Approximately HK$6.5 Billion: Increased Positions in China Construction Bank and MINIMAX, Outflows from Alibaba - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPN05PZ05BbXdIQjFpaTlHSGJYUVVBcUxNTEwyVU1CR3hSaGpNN21LQkQ3OUJ4dHc2LVJxVERUNXZGTXFzTFRMWWVhTEgtV3hNUUNLQzJ1TllxQ2lzdEk0anh1dGpfM2EtU3lGUEFYUkIzVzdZNHdvbm1FcGNfQmwxSXFrQko5X3ktRUg5ejl2NE94c2lCM1dYMGNKSXNnMXE1Zlp2bGhQVQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-16T20:06+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
       "title": "Is it time to buy the dip in U.S. stocks? Two top Wall Street analysts hold sharply divergent views: Morgan Stanley's Wilson says \"buy,\" while Bank of America's Hartnett advises \"wait.\" - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMGc0Xy1raFVNOVFPek1vRndDU0tDOXZxVUhuNS12cDM5RjRsV3Z2UGctU1kzUzE3b3htbTJzaGd5THVLN3RZRkxwdHJLNVYyeVVzYVp3SkE3NzRMOUdxODRqU2R2ZGk0TGRhdzRqcjJrVTZOMDBJUHFEYWp5Y3Ezd1FVSWJubmVH?oc=5",
       "source": "富途牛牛",
       "published_at": "2026-12-16T14:11+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "〈台股開盤〉美國PPI超預期升息疑慮升溫 台積電跌破2000元 大盤跌逾千點失守3萬5 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0wNBVV95cUxNSi1iYWpTeHNVcW1hbXRpbzZycGVhaG1ZNENTZkJad2ZaajgxVEpaVF9yQXVmby01VkFJeGM0aWJkMF9xajBJTDY2M0xBVVdTVE1Jb0tmV1Y5R1c2dEpIYWJsMlJtOGdXTFVuaDY0UHVhdG9weTVWaVJSSUNtTHpqTXJTNDNrc05ZNmg2ZFUtdENYbGt5eEo4MHktOFNlWDduSy1IUDV0d2dhLVhNSXI4Nmd1R3psc1VBVmtyVlpVN3JmelFSTU16QnF3ZUdMQ3NFSEZwSVBIdllkd1BmSXlUcEdZVnUyeGI0bWUxMm1EUWktQXByZ0lDMi1LUERLMGIwNHRSS0pwemxHcndPZU5PUHJBRThBclRyVHVwWjUtZHZmTmV2WkRfdmdLd01rR25mWEloaHUxT2JYRzVsYmxRdDRCZndIZERXY19VVkUtQnU3U2VYYkktempmWWNDS1ltY09yakFjT2pWSXFaMEN0aHpwWWQzRVcyOXV5MnIzV2wzNUJjb1MtcHFyRm5LYU1OdkI2d25jdmRRaUZYRjJ1WVVZZHNCWU0yUWxsLUpIUnNJY3p5T2E4R19MMGZDeXR3MERaTF9EdTY4VFdDOFVTdlN3bw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-16T10:24+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -105,18 +113,18 @@
       "risk_score": 0
     },
     {
-      "title": "China COSCO (Hong Kong) Limited增持中遠海運港口(01199)108.8萬股每股作價約6.48港元作者智通財經 - Investing.com 香港 - 股市報價& 財經新聞",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yZ0VpVmhsOTlOT1pzTThrYjVuQVdSeno4cC04SVNScENKa3dnWmdTSjk2QVdMSm9ic1RIUmhoM0kwdTlrSmk0a3pydndLblEwQS1fUE9aUllXRHJIcGd0c0hvUUoycjNpY2U0TkFaakc?oc=5",
-      "source": "Investing.com 香港 - 股市報價& 財經新聞",
-      "published_at": "2026-12-17T01:44+08:00",
+      "title": "CNN專題直擊台積電優勢 直言美國無法複製台灣晶片模式 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxPZnNDdVJtX0dIcHVnXzFWVnNYQmsyaUhyU0RHcDBCR2xhMkVleTNERnlHdnVOVjRTc3lPY0oxVDkzUGI1ZVUwLWhhOTNqTWxjdVpOTWVBRjF3ckNvY0MzYWVnd2tORHlhWWxYWW9mZ3pJZDRyTGpzaHlnZWdCRWRMbGhObTZEcExrU0tucVJkQ01NQVptYTRmV2lWcXlfcGh6TkJXMzZCc2NZVnZuWFFKN3pmMjhjS3BqaGFDTTlUdjZBRndPTG1sbTZMaGRhMlZaMmVrWnZJX2VKZDBpQmI0dzdUVkxueXgxbUpoTHJYMzF2TTdCeS1lc3pHNVdCbGxxQ1lPaHY5YU1CeWN6aDMwbkh1UTVxb3ZrZWZHQnU0V3pkTS1RdWJTTkFhb3IyMk1QcXdoQ0dQamZLTXBFQV9ZQ1l1WUpxdkpCX2JMakNQNkx3VUNzcThNTUlxN1lENmg4X3BrdXNuZVpCbnVNQ1B2MndZY2c?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-17T05:44+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-16T23:49+08:00",
+      "title": "E-mini NASDAQ 100 Futures (MAR7) Price Trend Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxQOGt6NlVBZ3NjVjdMcnBfX2I1Tm1IbXFaLUZXSE9kbGd4U1h6TEcyckdhVDdOa2hMMmtPZE9xcHU2NjJxOElfUF8wRThyM2JXT1hUWFRpdWZoLVE0WHY3Sjd1ZmlBd0otUXEwRl8yUUo4WkpBOTlRTUdkQkdnSG5Lb0hSdUJkbUpiQkUxUWZac1lMSy12Z2M1T1BhMGloekVWVTZDaFdCT2dnS0lUSjBLWTlKUWlQQlFlUGpZcEZnS0owWjZLR2JpRFVEeS1ZUFF3cUNuMDJVeFRsWjY2bUVlVkkwMVplMnlrUngtWllQVXBBWHY3Z2ZJMEF2cnFGbzh4bTJoRHd4aDlEdVhZUVh1aDBIVGtlMUZPakpKZ21aNWhEUVRGODREMXk5aC1Pa2Vo?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-17T02:28+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -167,23 +175,9 @@
       "published_at": "2026-12-16T19:29+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "HK Stock Market Update | Lenovo Group (00992) surges over 4% in afternoon session - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUVEtN1ZNaU1scEZOeEUzZkVMMWhXTFdGNVFTVk92TTJjcDhSeHJFb3ljQllXNC1oQlhmOXd0STZiWGNSYTNlOUFvaXpka2otRXU4U0t1eVZPcXFsY1ZjQ1k0VkN3ZHdudUZsZmZ0OVhXclRWRmZ5c1hHekZldU9pLWs1WWJmUFF1NHhlUXJOWldHdlA1Xzd3U0QwZUNESEE?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-16T19:00+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [
-    {
-      "title": "〈能源盤後〉中國數據疲弱、供應過剩壓過航運攻擊 原油跌至8月低點 布油失守84美元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5zdFVHODdXZjVTX1M2V2lrWHVlRjQwQWFMajdfTDZRYVpnUmRLWGhnUDBnSjRIV19rNEIxMDJpUVJtRGdhbEZ3a1VDdmgweWM?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-16T05:21+08:00"
-    },
     {
       "title": "WTI rises above $76.00 as Strait of Hormuz flows improve, Gulf producers cut prices - tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQSXRYblRrZjJUbXMtZnVhZDZmQ25lSUFfVjFDR0RUUVhPODdhWUkzd2ZGZEU1Z2tYOEkzeExRdWdUUmFaVmE5SWV2Q2ViTkNzUEtwNUkza3VxdFA0M3BVUTc5cV9vbWdGRTQwcGprQjRkVzJ3R1FKNGVZQmdmU3NkZVVmNTM1RkNSc0hLdG5LQlhwZEh1ZFBDeGlTYWp0TEg0cFhBaEN0SkwxQTVVNGFSa1F2ZFo4dTU2SENuUVBwZ2o5eFp6aEN4aWZwUm5TRVgxZ2JvSHZqRnhmVldtVWhWczUxUjh1Zw?oc=5",
@@ -193,20 +187,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "Jeep母公司傳延付貨款！至少4家供應商要等到明年 Stellantis股價挫跌9%",
-      "url": "https://news.cnyes.com/news/id/6695515",
+      "title": "輝達反彈3.4%！《大賣空》貝瑞出清買入看漲選擇權 但仍打算在「這價位」附近做空",
+      "url": "https://news.cnyes.com/news/id/6696183",
       "source": "鉅亨網",
-      "published_at": "2026-12-17T02:40+08:00"
+      "published_at": "2026-12-17T08:51+08:00"
     },
     {
-      "title": "OpenAI估今年燒掉450億美元！上市前想提高信用額度 部分銀行卻步",
-      "url": "https://news.cnyes.com/news/id/6695915",
+      "title": "中美需求雙弱 精品寒冬沒完！歐洲奢侈品股跌至4年低點 自高點回落近40%",
+      "url": "https://news.cnyes.com/news/id/6696110",
       "source": "鉅亨網",
-      "published_at": "2026-12-17T02:20+08:00"
+      "published_at": "2026-12-17T08:40+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-17T02:55:09+08:00",
-  "checked_at": "2026-12-17T02:55:09+08:00",
-  "news_updated_at": "2026-12-17T02:55:09+08:00"
+  "updated_at": "2026-12-17T08:55:34+08:00",
+  "checked_at": "2026-12-17T08:55:34+08:00",
+  "news_updated_at": "2026-12-17T08:55:34+08:00"
 }
