@@ -6,42 +6,42 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +5.5%｜NASDAQ +0.6%｜日經225 +3.0%｜KOSPI +2.9%｜台股加權 +3.8%｜恆生 -1.1%",
-    "⚠ 全球市場風險｜美債10Y 4.95%｜VIX 22.1｜WTI原油 80.62美元 +2.9%（高於常態，觀察）｜布蘭特原油 87.12美元 +1.1%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 +14.1%｜NASDAQ +5.5%｜日經225 +3.0%｜KOSPI +2.9%｜台股加權 +3.8%｜恆生 -1.1%",
+    "⚠ 全球市場風險｜美債10Y 4.98%｜VIX 20.4｜WTI原油 80.75美元 +3.1%（高於常態，觀察）｜布蘭特原油 87.48美元 +1.5%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜多空博弈！原油價格從4個月低點反彈，未來走勢如何？",
     "⚠ 全球市場風險｜油價觀察｜WTI原油走勢：中東局勢再添不確定性，油價反攻80關口！",
     "⚠ 全球市場風險｜The \"anti-AI trade\" heats up global pharmaceutical stocks! With a $675 billion \"patent cliff\" a",
     "⚠ 全球市場風險｜Hong Kong Market Quick Look | All three major indices declined, with the Hang Seng Index down 0",
     "⚠ 全球市場風險｜Major test for the chip industry next year? Wall Street veteran warns: AI boom risks repeating ",
-    "⚠ 全球市場風險｜Hong Kong Stocks End Lower Amid US Ban on China Autos, Fed Outlook; Lenovo Shares Climb 5%",
-    "鉅亨網｜鉅亨速報 - Factset 最新調查：Applovin Corp - Class AAPP-US的目標價調升至485元，幅度約3.19%",
-    "鉅亨網｜鉅亨速報 - Factset 最新調查：奧克美斯ALKS-US的目標價調升至66元，幅度約3.13%"
+    "⚠ 全球市場風險｜央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
+    "鉅亨網｜外匯速報 - 美元/瑞典克朗(USDSEK) 大跌1.03%，報10.5495元",
+    "鉅亨網｜盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9369.93,
-      "change_pct": 5.4
+      "price": 10087.457,
+      "change_pct": 14.2
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 23448.498,
-      "change_pct": 0.6
+      "price": 24373.076,
+      "change_pct": 5.4
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 6974.08,
-      "change_pct": -0.2
+      "price": 7178.73,
+      "change_pct": 4.2
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 47916.42,
-      "change_pct": -1.2
+      "price": 48865.23,
+      "change_pct": 2.4
     },
     "VIX": {
       "label": "VIX",
-      "price": 22.08,
-      "change_pct": -7.2
+      "price": 20.43,
+      "change_pct": -14.0
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -65,18 +65,18 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.949,
-      "change_pct": 1.2
+      "price": 4.979,
+      "change_pct": 1.8
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.62,
+      "price": 80.75,
       "change_pct": 3.0
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.12,
-      "change_pct": 1.0
+      "price": 87.48,
+      "change_pct": 1.6
     }
   },
   "active_news": [
@@ -105,6 +105,22 @@
       "risk_score": 4
     },
     {
+      "title": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-18T01:57+08:00",
+      "importance": 5,
+      "risk_score": 2
+    },
+    {
+      "title": "Tech firms lift stock markets ahead of central bank calls - Macau Business",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNi1KYmRaSFgxTFJ3X3BIM1dtdlNXSGJNNEJ5N0JrdWRaNDNjanpHRnN6MXVfcVdxR2hWbGJTRnFEVVlRZkcwQzJWdkhJczNCMFJVZDlDRXhxa1duclN2UWtLSy1fQjZoSzRuSWVKaVpCMllrWjFDWTB3MjhVVGxpLWdLTGJnSW1QblZGTg?oc=5",
+      "source": "Macau Business",
+      "published_at": "2026-12-17T21:29+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
       "title": "Hong Kong Stocks End Lower Amid US Ban on China Autos, Fed Outlook; Lenovo Shares Climb 5% - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjhVQWYwajRiMnRQaEtzcURiMmZGckNBLUJxUTduWHRwYTB3ZEoxR0VHUUt5Sl9DSzRVSURHek0xMDNFb1JIRS13TnFjUUFVM0U3V2hnaW5GX3BPSGFBVnBOcmU0czNNWVNtR2g2TVE5WDJmb1E2aF9lYTBtejgyZ0ZpQWhHcmJmcDZBRzJFQ28yVjFO?oc=5",
       "source": "富途牛牛",
@@ -125,6 +141,14 @@
       "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-17T17:24+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "央行睽違3年升息半碼、終結連10凍！房市管制鬆綁 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeDl5alR2UnBUbHQycG1mRklLekRQUThnRjlRclNWSXM0cXFGTmtHbkVqdG9LVnd5akdja3lzZDNCVF9pbEpLY09qSTMwRkZvNlBrQkpmendFcV92R1lpYlhTdEhHV0Raa0ZCSlBUSUJVLTdFSUJHcUhaSktwRGpZaFotVy1GZy1XR253Q1Z0Q0RYS1NHS0pXOU9BclA4dTdpSWp3RnlNNXRPV0pNbWQ2dXMyRHFfYmsycjdSbWpJUDlxUlRvYXN6LWdDZ2pFOGswX201UjlsTGlXWUMxMHVJWFZBeHlicVd3ZzRlUV8tTmxyRGVibmRFUG95bkkxS3BzcU4tU19jbnkydDVGRENYRmU5U1hfektFcUFwU3VTenI0Y3FVVnZBZEcwNDlqcUhjSGVDYlliS0JtLVQ2NVI2U0RER1dYZ2p4NEJSSGwzNjhTeXNzM0owVG01RQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-17T16:53+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -151,30 +175,6 @@
       "published_at": "2026-12-17T08:58+08:00",
       "importance": 4,
       "risk_score": 2
-    },
-    {
-      "title": "AGTech Chairman and CEO Sun Ho Elected to the Board of Hong Kong Gold Exchange - 大公文匯網",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9scGhyM1hvazhtVFRMY1hLVWRBZTZvZ0FsZEttOTFKclRjQ2o4dXU3M3dYdkdxOFRUNHdCRFNnVW1QOVRrRXFlMGFmT2FkNFZ6Yl95VE5EUjJnSENRMS16aHU2RzVpQldlRWhmQ2dUclA?oc=5",
-      "source": "大公文匯網",
-      "published_at": "2026-12-17T19:32+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣未列美豁免名單！台積電晶背供電受衝擊？經部說話了 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxOT2VTV19ZR1F2VzZxSWUweHgxa2h3eWw3NXNiUzVkS190OVh1VlRNUnRXSXVtLVZQak9wQXNNQkJmUTBLU3U2OEZpdmZGbVAyWkllN2pWRWVaMHpLUFVkZXh2V01KRHBscURsZ1hSZnlyWldsMy1MZlAyQzRRdmIzTDVETkpULUJZV0FqalVGYkxHc0ZPNnNfVUJyNzlFUkE2V1NTNm50dnR1WkZXc250Y29WdGFHVTd0RzFFaU1zckpKQnhnVDYwMTgtbE1WUmdsZUVyQkxMMkFvY0VobWZyd3BlZldOWFZDaDZYTWg0UjFHaXQzSC00SkJRY240anNkS2NYR1pBODR6SFhOcDRxTmlJRUgtcERZd3BzVzBmRDIzbW43NXVqWFRFbF9URGk4b3MwWC0zcWt4WGF4ZmxkampxbkYtcTA2ZWNILU5LbHFRZzdOSVRXSFlfYVBIZ2xMdEV2QjFlNUNIamNvTl9RTHpEbThwaWhNbnVSMFB3?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-17T20:20+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Intel is stepping up its bet on AI computing power capacity bottlenecks! Teaming up with Japan's Toray to target Taiwan Semiconductor's advanced packaging stronghold. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeXc2ZVlMX1doenBVLWxmVElrNTZ2ZnpZc1A0SkJ1SVQ2MFJfSVNGMzR5SHNxaFBsMjl6aGxMYUxPSjlabHVIQ2p3eHR0YlVERFdrV216cUxzbW9qUTJWeUVJak1NQlg5Z216akk5QklxUFQ1OXdXVjRzU1VLQUZCdlJRSjV6YnFRcDNzd3YzZTlDbThzZU1BRA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-17T19:57+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [
@@ -193,20 +193,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "鉅亨速報 - Factset 最新調查：Applovin Corp - Class AAPP-US的目標價調升至485元，幅度約3.19%",
-      "url": "https://news.cnyes.com/news/id/6697298",
+      "title": "外匯速報 - 美元/瑞典克朗(USDSEK) 大跌1.03%，報10.5495元",
+      "url": "https://news.cnyes.com/news/id/6697521",
       "source": "鉅亨網",
-      "published_at": "2026-12-17T22:15+08:00"
+      "published_at": "2026-12-18T03:40+08:00"
     },
     {
-      "title": "鉅亨速報 - Factset 最新調查：奧克美斯ALKS-US的目標價調升至66元，幅度約3.13%",
-      "url": "https://news.cnyes.com/news/id/6697297",
+      "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元",
+      "url": "https://news.cnyes.com/news/id/6697520",
       "source": "鉅亨網",
-      "published_at": "2026-12-17T22:15+08:00"
+      "published_at": "2026-12-18T03:31+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-17T22:22:27+08:00",
-  "checked_at": "2026-12-17T22:22:27+08:00",
-  "news_updated_at": "2026-12-17T22:22:27+08:00"
+  "updated_at": "2026-12-18T03:43:19+08:00",
+  "checked_at": "2026-12-18T03:43:19+08:00",
+  "news_updated_at": "2026-12-18T03:43:19+08:00"
 }
