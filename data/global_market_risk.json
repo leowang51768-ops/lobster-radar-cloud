@@ -6,42 +6,42 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +14.1%｜NASDAQ +5.5%｜日經225 +3.0%｜KOSPI +2.9%｜台股加權 +3.8%｜恆生 -1.1%",
-    "⚠ 全球市場風險｜美債10Y 4.98%｜VIX 20.4｜WTI原油 80.75美元 +3.1%（高於常態，觀察）｜布蘭特原油 87.48美元 +1.5%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 +15.2%｜NASDAQ +5.7%｜日經225 +3.0%｜KOSPI +2.9%｜台股加權 +3.8%｜恆生 -1.1%",
+    "⚠ 全球市場風險｜美債10Y 4.97%｜VIX 20.4｜WTI原油 80.35美元 +2.6%（高於常態，觀察）｜布蘭特原油 87.19美元 +1.2%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜多空博弈！原油價格從4個月低點反彈，未來走勢如何？",
-    "⚠ 全球市場風險｜油價觀察｜WTI原油走勢：中東局勢再添不確定性，油價反攻80關口！",
+    "⚠ 全球市場風險｜油價觀察｜今日油價：富查伊拉和巴士拉附近油輪遇襲後 布蘭特報 88.83 美元",
     "⚠ 全球市場風險｜The \"anti-AI trade\" heats up global pharmaceutical stocks! With a $675 billion \"patent cliff\" a",
     "⚠ 全球市場風險｜Hong Kong Market Quick Look | All three major indices declined, with the Hang Seng Index down 0",
     "⚠ 全球市場風險｜Major test for the chip industry next year? Wall Street veteran warns: AI boom risks repeating ",
-    "⚠ 全球市場風險｜央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題",
-    "鉅亨網｜外匯速報 - 美元/瑞典克朗(USDSEK) 大跌1.03%，報10.5495元",
-    "鉅亨網｜盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元"
+    "⚠ 全球市場風險｜Time is running out for U.S. stocks to stage a counter-rally! The last time the market fell in ",
+    "鉅亨網｜輝達飆近12% 創黃仁勳回鍋執行長以來最大單日漲幅",
+    "鉅亨網｜Grok教賭博又給自殺步驟 危機提醒只放註腳 用戶家屬主張非正常死亡 怒告馬斯克"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 10087.457,
-      "change_pct": 14.2
+      "price": 10180.034,
+      "change_pct": 15.2
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24373.076,
-      "change_pct": 5.4
+      "price": 24420.176,
+      "change_pct": 5.6
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7178.73,
-      "change_pct": 4.2
+      "price": 7196.6,
+      "change_pct": 4.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 48865.23,
-      "change_pct": 2.4
+      "price": 48973.79,
+      "change_pct": 2.6
     },
     "VIX": {
       "label": "VIX",
-      "price": 20.43,
-      "change_pct": -14.0
+      "price": 20.38,
+      "change_pct": -14.2
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -65,18 +65,18 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.979,
-      "change_pct": 1.8
+      "price": 4.971,
+      "change_pct": 1.6
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.75,
-      "change_pct": 3.0
+      "price": 80.35,
+      "change_pct": 2.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.48,
-      "change_pct": 1.6
+      "price": 87.19,
+      "change_pct": 1.2
     }
   },
   "active_news": [
@@ -105,10 +105,18 @@
       "risk_score": 4
     },
     {
+      "title": "Time is running out for U.S. stocks to stage a counter-rally! The last time the market fell in each of the final four months of the year was during World War II. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbDZBbElyM3g2ZmRxVGp4R2N1bGx4WWQxZlVQaDR1TnY3TGdHQ3lfdlczYy1iYTBqMmJYZWtwOGNWdHY4RlNReUhtT1dpbXgyOGE0ZmFfd1dUZ1dBZVl0ZHFIeVdVSHBhUHlCcEJfNVYtYnJvdzRQWkk1OTZibWhuMXg5WGJLWEo0cXJTaVBTMUI?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-17T10:30+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
+    {
       "title": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題 - 永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
       "source": "永豐金證券",
-      "published_at": "2026-12-18T01:57+08:00",
+      "published_at": "2026-12-18T07:28+08:00",
       "importance": 5,
       "risk_score": 2
     },
@@ -125,6 +133,14 @@
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjhVQWYwajRiMnRQaEtzcURiMmZGckNBLUJxUTduWHRwYTB3ZEoxR0VHUUt5Sl9DSzRVSURHek0xMDNFb1JIRS13TnFjUUFVM0U3V2hnaW5GX3BPSGFBVnBOcmU0czNNWVNtR2g2TVE5WDJmb1E2aF9lYTBtejgyZ0ZpQWhHcmJmcDZBRzJFQ28yVjFO?oc=5",
       "source": "富途牛牛",
       "published_at": "2026-12-17T18:57+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "借不到房貸別怪銀行、升息不會衝擊台股！央行楊金龍13大QA一次看 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMisANBVV95cUxNeTVsVzVNN09xQVU1MTltYUQwanZEQ19GZjRZYVVIdnpKbjM0MVhMYkxQOVFYQzh0R0RXVlZ0Wnc4VHZzMENrTTdob2pSUmw1ekpFZjhOcE4xMkdJUm5JcVd6NkJtVnVPQWNyVDlQQnpQdzVaaTdsVnR6T3dtOVhfMTgzLS1jVGJzb1B1cHRBdno4czBGZ05tMC1MRzFBc1RPNzlGU3MzWEJqYndvMnFKNXh6LXNHZUZDaURUWkJSbHV5N2xyempvM05fMmw0M1A1Q2ZhVXRGU1FCSTR0YjdrRkdlTlpKNWoyLVk4Snh0R05zaFZnOTFPcFB4R2RsVHNfNk9sRG85am1yeGljNmZLTkxXakZKRkViNDVNUFJDcl9VcExPcFI2YkFEc2tHMmtaXzZZSFNyMldUZzlJZi1WZkZMQTY3SmNnU0Q2V0I2N0QySlpnVDlOV1F4OE5xbWhpQklrNlRNMFRfRWoxNHlzZE16SlB0YlpDYWt6QnVQMjhDekczd2EybGJCVlVmWDd0bVdHRE1JSXBidk1nNmFHV2IzNTFOd0Zwd2VrQTZDOUE?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-17T18:24+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -159,22 +175,6 @@
       "published_at": "2026-12-17T16:44+08:00",
       "importance": 4,
       "risk_score": 2
-    },
-    {
-      "title": "Micron Rally Boosts Japan, South Korea Stocks; Kospi Gains Nearly 2%, SK Hynix Jumps Over 5%, SoftBank Advances Nearly 5% - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOalZ4Wl9faWpRTU1RS2IwUEhTYVlOWUJSX1ZyaGhIVVExQ21Wb2ZWX0NSOEZubHNiRzctWXJHRmpIMXNMYVI4X3ltMGdhOEFudkRCNUtaNzJDdXhJRHMxSGVId0xFbkllMmpWNFZMYnVKYllzSU9iMVVvSV9MSFFzNk95S1k1VHR3bGs2d3hZR0VxMUZFSlBaN2ZfVHRfcTRod1NCZkpYSEFwNTlBYzZWRTJ5RXpfTk9HQ1VHQjdaZ1ExVVlLWU41WDhETGN0UDRvNTFRT19iQmVnOGlIdzJCU0JTRkFCdGhGMjNDSHpn?oc=5",
-      "source": "HK MoneyClub",
-      "published_at": "2026-12-17T10:58+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Global stock markets’ full-year gains are nearing zero. Investment banks comment that the market has begun to worry about growth, while the Federal Reserve continues to focus on inflation. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQUtiR291dHlPd095M21HaFpXdHgxZ2NGRFkzQ2lpaElOSVFqWDhlbXdPb1p4T1AxSXpOekMyaGVJaFBsN1JWell2QnFGbzdyNnhIdUhMM2ZyTHB1RE5iTnNPYUZkdjAxcXh0WVd5UHRMdTNqWWhacmJnODhqNjZScVBFXzJRcGVGM1ZFY2ZjTTZNSFU2WlZUMXo3Mk1ZS1dhWUNYN3l4QWIxMVE?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-17T08:58+08:00",
-      "importance": 4,
-      "risk_score": 2
     }
   ],
   "oil_watch": [
@@ -185,6 +185,12 @@
       "published_at": "2026-12-17T15:52+08:00"
     },
     {
+      "title": "今日油價：富查伊拉和巴士拉附近油輪遇襲後 布蘭特報 88.83 美元 - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTlCazloQUlFek5MVC1jZG1XeXFCT1dSY1RvUEdYcGZsWkIzemFPb1JYdk9Ud3FoWmNxQW5PU1lxX0VMSlZWR3B0Ung0MDhaZVI3SG1jRjJGcDNsM2FnWUd3ZXJXU0c5M2UxOVJCVGIwc0M5NnpLbnlkREZTX3ZmY3FR?oc=5",
+      "source": "FinanceFeeds",
+      "published_at": "2026-12-17T22:36+08:00"
+    },
+    {
       "title": "WTI原油走勢：中東局勢再添不確定性，油價反攻80關口！ - Mitrade",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBrVzd3UGltbFQ5V01rRTV6VmlRWlpYemh5VE1Pekxxem56T1V5Um1WU2hrZ3REQmR0eEowdFR1QjY4MVk1czJISWp2WnB6UC0zZEpidERxNmNkdWpNSmlBSHJNazRPSW5zREpzMzNCaGYtR0xTa0RlTWlR?oc=5",
       "source": "Mitrade",
@@ -193,20 +199,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "外匯速報 - 美元/瑞典克朗(USDSEK) 大跌1.03%，報10.5495元",
-      "url": "https://news.cnyes.com/news/id/6697521",
+      "title": "輝達飆近12% 創黃仁勳回鍋執行長以來最大單日漲幅",
+      "url": "https://news.cnyes.com/news/id/6697592",
       "source": "鉅亨網",
-      "published_at": "2026-12-18T03:40+08:00"
+      "published_at": "2026-12-18T07:30+08:00"
     },
     {
-      "title": "盤中速報 - Leverage Shares 1X Short Anthropic Daily ETF(ANSS-US)大跌5.04%，報9.04美元",
-      "url": "https://news.cnyes.com/news/id/6697520",
+      "title": "Grok教賭博又給自殺步驟 危機提醒只放註腳 用戶家屬主張非正常死亡 怒告馬斯克",
+      "url": "https://news.cnyes.com/news/id/6697579",
       "source": "鉅亨網",
-      "published_at": "2026-12-18T03:31+08:00"
+      "published_at": "2026-12-18T07:20+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-18T03:43:19+08:00",
-  "checked_at": "2026-12-18T03:43:19+08:00",
-  "news_updated_at": "2026-12-18T03:43:19+08:00"
+  "updated_at": "2026-12-18T07:36:46+08:00",
+  "checked_at": "2026-12-18T07:36:46+08:00",
+  "news_updated_at": "2026-12-18T07:36:46+08:00"
 }
