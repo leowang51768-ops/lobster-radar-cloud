@@ -6,16 +6,16 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +15.2%｜NASDAQ +5.7%｜日經225 +1.2%｜KOSPI +2.3%｜台股加權 +0.3%｜恆生 +0.4%",
-    "⚠ 全球市場風險｜美債10Y 4.97%｜VIX 20.4｜WTI原油 80.56美元 -1.2%（高於常態，觀察）｜布蘭特原油 87.45美元 -2.5%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜多空博弈！原油價格從4個月低點反彈，未來走勢如何？",
-    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉油輪單日8艘遇襲！原油大漲4% 連兩日強彈 布油站回89美元",
+    "⚠ 全球市場風險｜費半 +15.2%｜NASDAQ +5.7%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
+    "⚠ 全球市場風險｜美債10Y 4.97%｜VIX 20.9｜WTI原油 79.91美元 -2.0%（常態參考區）｜布蘭特原油 86.86美元 -3.1%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜今日油價：富查伊拉和巴士拉附近油輪遇襲後 布蘭特報 88.83 美元",
     "⚠ 全球市場風險｜Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such ",
-    "⚠ 全球市場風險｜The \"anti-AI trade\" heats up global pharmaceutical stocks! With a $675 billion \"patent cliff\" a",
-    "⚠ 全球市場風險｜Hong Kong Market Quick Look | All three major indices declined, with the Hang Seng Index down 0",
-    "⚠ 全球市場風險｜Major test for the chip industry next year? Wall Street veteran warns: AI boom risks repeating ",
-    "鉅亨網｜全球晶片競賽白熱化！AI巨頭集體自研晶片 為何紛紛與黃仁勳「為敵」？",
-    "鉅亨網｜當沖與飆股利多！櫃買中心處置新制今上路 3大核心變革一次看懂"
+    "⚠ 全球市場風險｜Goldman Sachs Reviews 2026: Earnings Surge 33%, Yet Stock Market Rises Only 4%—Investors No Lon",
+    "⚠ 全球市場風險｜Forthright Securities Named \"Emerging Brokerage of the Year\" at the 2026 Golden Central Awards,",
+    "⚠ 全球市場風險｜大行評級｜小摩：銀行AI網絡攻擊威脅升温，偏好內銀多於港銀",
+    "⚠ 全球市場風險｜美國升息是他家的事啊！跟我有什麼關係？\n其實影響比你想像的大，不只影響你的股票，也可能影響你房貸！",
+    "鉅亨網｜記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
+    "鉅亨網｜台灣高鐵車隊將汰舊換新 與JR東海簽MOU 2033年起交車"
   ],
   "markets": {
     "US_SOX": {
@@ -40,28 +40,28 @@
     },
     "VIX": {
       "label": "VIX",
-      "price": 20.38,
-      "change_pct": -14.2
+      "price": 20.88,
+      "change_pct": 2.4
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60462.72,
+      "price": 60482.35,
       "change_pct": 1.2
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5157.22,
-      "change_pct": 2.4
+      "price": 5150.48,
+      "change_pct": 2.2
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38393.77,
+      "price": 38437.38,
       "change_pct": 0.4
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22043.55,
-      "change_pct": 0.4
+      "price": 22006.64,
+      "change_pct": 0.2
     },
     "US10Y": {
       "label": "美債10年殖利率",
@@ -70,13 +70,13 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.56,
-      "change_pct": -1.2
+      "price": 79.91,
+      "change_pct": -2.0
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.45,
-      "change_pct": -2.4
+      "price": 86.86,
+      "change_pct": -3.2
     }
   },
   "active_news": [
@@ -89,76 +89,28 @@
       "risk_score": 4
     },
     {
-      "title": "The \"anti-AI trade\" heats up global pharmaceutical stocks! With a $675 billion \"patent cliff\" approaching, will the investment theme shift toward innovative drugs in 2027? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnJ4VFNRM2F1TDBRdzk2VEZCZ25JRkVfdTNrUTMweHBneFFEX21JVm1FMDFmYU5ERWdvQ05nNUFIczNkQzZhR25ucUVScmRXdVlhMWN0d24tVzg4TldUbzVwVWM4dVVzSmVjLUVlZ0I4Yk5YUEk1VFVWaFBZWkw4ajZtVlRhOTBnc0MtT3VoaWItdC1zRXE2aUZHbDl4ZHZ6UmdXb3NR?oc=5",
+      "title": "Goldman Sachs Reviews 2026: Earnings Surge 33%, Yet Stock Market Rises Only 4%—Investors No Longer Reward Profit Growth - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOHllSGhVekFSSGpFbnB6c3NlVjhFOHF2LTVXRnFZSHo5VnAxX3NKaFU5b3F5dEdCQkNDQTZNQVdyc2szbUhtQzRnWkVOZWtKdjR5dmFJQzB0dEZEVXZVOHJvR3ZfNDJCQUZoT1l2YThMNmFHMHc1cFRjNVFQZjFmX1dXdzM5dzNZWFVrYUJfSjFKTUdFVkFnOWJlQTZsNk1zSmw0Q1dIaw?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-17T20:09+08:00",
+      "published_at": "2026-12-18T14:07+08:00",
       "importance": 5,
       "risk_score": 4
     },
     {
-      "title": "Hong Kong Market Quick Look | All three major indices declined, with the Hang Seng Index down 0.38% and the Tech Index slightly lower at 0.08%; tech stocks weakened, with NetEase falling more than 2% and Xiaomi down nearly 2%; AI hardware, physical - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOV2tEQTJZaXFxc01tWFZYNlRveEJ5R3FfY2NlelVOS2FIUjhScEd4WWpEcE9CYVRfYzE3N1Z5YXZsRER4c2EtRlRsb0pUUDIzekFscjY3aExiQ3RBd1lOZjEyYWJneEJPdXhKbTdZbGhSY3dWc3NIVkZ6d2VIaldrUUVxci1kTGlsVXNpcjljRGhka2QxT0lEaE10d0xHbWp4VFNVMFNn?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-17T16:28+08:00",
-      "importance": 5,
+      "title": "Forthright Securities Named \"Emerging Brokerage of the Year\" at the 2026 Golden Central Awards, Advancing Towards Becoming a Next-Generation Internet Brokerage with \"AI + Advisory\" - Macau Business",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdk9QSGxwRGhHREJ4OUhhZHJoTEp4eE9XRHF2UjllWEN1SnU0bjRFa1FNME9jcDZiSmt0a0g4WFRYTHNDRjJDTzZlZHh6Z1o5Ym5VeG80b3ZpTkdNMzd0ajlnV3pFVnZpZlpJRldyS2xqX0NhOVNKdUdKcGNtUk9RVzd0cEFkR1dXbXVtS1NmVkpVSVRXVXpvVHdnTnNWSEMxWkxpU2E5bVlqY2UwaHVzOUk0bjB0c05NZkQ2bmdRQms2ZVk4NTZ4bXZKakl0YnUxbTBMYnluTUlYWXVGdlZ1TWNCYjdFdXVKYmRUWVVsZkJkMW8weGN1LVJlNWo3dFhpeDRaOEhXSDRxRjNGQlc4MGh1anM5ak1hc0dMSFB2QnZEOVNwdEhZ?oc=5",
+      "source": "Macau Business",
+      "published_at": "2026-12-18T11:43+08:00",
+      "importance": 3,
       "risk_score": 4
     },
     {
-      "title": "Major test for the chip industry next year? Wall Street veteran warns: AI boom risks repeating the dot-com bubble bust! - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQclFXeTNscEZUa3p5eTJDZElOSkVvTHI4M3YyR2ZPQW1tUG5jRElrcUJkZFVTSDNuQTd3OFpXUWZ2LXVyVmNRM1lBQ3VtTVNqb1R0aU1wWFd1eDJyS0dXVUZhc1AwZnpIUHFpQkpXdDFJS29zNHZlalRVNjBFUXgtV2hZS18zMGpvMWdMeWJYaGxTZVZrVzAzTURGT25nUQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-17T15:29+08:00",
-      "importance": 5,
+      "title": "大行評級｜小摩：銀行AI網絡攻擊威脅升温，偏好內銀多於港銀 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMFkyNnJJbTJkdU9ZRXNTYlpXeEFWQnM5SHBWUm1PbXN5ekkyTjY2bDFLRzduRml6TlF4MGk0QXJmNThZZDBQWVZweDdzcXdKWE1qdkM5SUh4R1F4ZENDTnFjZG9ZbGwxbGIw?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18T11:15+08:00",
+      "importance": 3,
       "risk_score": 4
-    },
-    {
-      "title": "央行宣布升息半碼、房市管制鬆綁！升息對於台股、金融股影響一次看，一表回顧台灣近10年升降息歷史｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiogVBVV95cUxPaUtHODhZa0I0ZHhGOE5wdUJaVU9vNUhiejhwel9rS3ZhcmdZamppVVZjYjRuRjVlbl94MFpwOXhaNDF4bEdtYVQwU0cyUmpDQzBOV2p5b3N6S25qRmxlWXZpekszV2RXQzZhd2stTHNsaVN5MDhyX2hxY2pXWVJyM0lIZzZKSWJkX1ZfVkE4WmczU3NybUdqeXVPRmVwWnZtUm9ldFZ3eWdHbTdWX2J1WFpXX2VhSTU4czd1WTVJc1R5WGlueFA4TWM0MGQ3ZmlXbVpNdmFmNVZra3NxUHlvcnZsdDlNZjRTdWNWODlkbUNXRGZLdEhRdE5nT210d0ZkYmtQczM3NWZLQ19wNTdFVXBPUjdvMG5tQjY4bExOX05GbllObnZCZkRWZnF2eURDQUVQakgwS3htLTdTNDV2MG1GWWhQWEJjaFBycER2cExUa3lVNFBJdXBWODlOS0pWM1ptMV9WSDJnT1F4Ylpxb2l1dURjT1o0RXg5RWJZRnZzdTFFak9kZWVUTHpRcUsyS2pVS1pCYWRIUXlIUTNyMXBtNi1XeFBBUzg4NlgyZkl4UXMtZ2JHYlRiM2Jybmo0cVJnLUNwcFhtMWlWbXA1YUNpTDVXajY4cjRUYjJIQ05jc2lnN3U4TzJpVEx2YmRkN2JjemFQalh0VW1KMDBGQ2NHaEdvNFl3Umc2eWFLd3F6Zl9XeWdNZVRrUk9aV2xRVERjUkx0eXFidjVHc29hTmF0T3phYU9GUlBTeGFmdHF2cThoQmlCeExocUdmdUEyWTNacW5yWFNtUTRsSTF5bFY0NWNiRFdNbXlMV1hyUG1aR3FTZGRZbTJaTENkZjhLUXhrRzVHdXBKNHZKbUdTbTEtV2VCRzNJVDRnQzVEZEdPQQ?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-18T10:58+08:00",
-      "importance": 5,
-      "risk_score": 2
-    },
-    {
-      "title": "Hong Kong Stocks End Lower Amid US Ban on China Autos, Fed Outlook; Lenovo Shares Climb 5% - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOWjhVQWYwajRiMnRQaEtzcURiMmZGckNBLUJxUTduWHRwYTB3ZEoxR0VHUUt5Sl9DSzRVSURHek0xMDNFb1JIRS13TnFjUUFVM0U3V2hnaW5GX3BPSGFBVnBOcmU0czNNWVNtR2g2TVE5WDJmb1E2aF9lYTBtejgyZ0ZpQWhHcmJmcDZBRzJFQ28yVjFO?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-17T18:57+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "央行升息、房市鬆綁！投顧董座看明日台股「中性偏正面」 緊盯美國2大變數 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6gNBVV95cUxPeGg0S2RfalNMbTgwSVhsdWxRS1gwdnA3YVpCWUF0REdWOExFRDlFQnFfY0ZLNFpKeWJWZjNIUWVoakppYW9MQWRDLWE2R0JmX21MTV9PMURoN3puZTl0aDJoQTEwcWhsUk9HcEJWM1hQc1QxaXJ3YVVidVJMYm5oQlNPN0VKbkcxVDk2UGJ5WEttdjVJdDg3NVpwY01LT1UwQkFDekI2c1MtT0x2LUFWenNyNHJRMTFnNFhLMnVUc0xmNXJtNFlCNG9odm03bVo3TVROQnpJbzFvSGNpODNKTW95UHdJZGpUT0FVeWFsRzAwMGpBWUt3UEt4eHZpdHVmSHhZbmxjdWpzMTdWejdWNmtyT2Vjb0Q4VWFoY3otanpqQ3NuWWV3bzVNM0xKcGU5QTFseW5Cc0xjWkprR2g1aFBuWlRRMzVLbWRtWXVNLXBmZlZNa2JIUjluSHZ3aGR4ZFg5ZWhCUWo5MTh3NGtYRUxOWnNCSVZDYkljY2IwRVBIRHBDWURyUFBISk93d0g5T2JBMHZScDdpbVI2aFRvUUwySzlwYUZleTV5M1h5WFBYWmY1M0lCRk5EdzkxTHlMcVpHRGRSY3NvMFFvMnJ2NVFaRlFqTmFzb1hQSG1XU0NEU1lobmk4LWFB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-17T17:49+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "央行升息半碼打破連10凍！台股強彈1400點重回3萬8 股王連飆兩根漲停、記憶體揪光通訊閃紅燈｜Yahoo財經掃描 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8gRBVV95cUxPdWZPcldqT1lsQ3ZsNU1tQm84Q2ZTai1QZEZ4M0dnVm53NEstVXJiOHRTQ21nanpyUGx3SGZkbVo4d05BRGpvdFQ1YzZScXlpdUF3MGNXZEhsVmRBQ1B6aF81VGZNQ19ELV91cjRNYUVYMlhtR0hnajJYVlRhN21Sck1kY0lXcVY2LUMyRWk0TjUyQ0xfak4zVy1uaVRWRUNTOXBzZU5wbXNRcU9jdGFjai01clhMRDBjMTVyc0tPc0w0TkhULUxpZWgwZ212c3RtVlY5Z21XelhLSldrYXlKeW1SSjZEbG1xRzdWZXY2cTB2ZlFRRTFtRnkxQzctdWw5WUlqNm5oVENFbTRHcG9kQWRPd1NyNWVIdUh4OHcyMzZCSzd0ai15YkpDUTh4QlFaVm14UWNlWmxvSVJ3YnJlcHVVQWhLM2lyeU5UNnllRGtXMWJZMWpxdzdPNVdBMlRBRWF6RW5IdEhuVmFTa1pfV0J0N0djc2VNbU5qcW5JNUttRm51OGNud3ZEbE1femVGdlVxYzBYOW1Hckp2RXJqcmhsTVZZZWhxOTVGZ2ZpM054SnZDeDNFeGR3S043Wi05dTZZT2xYT3VqcGllZ21BUnVOUVY2bXh2VldNZ2prb09zcEsyVnF3cXV3cW51WFBBdkl2Y0JEbTJGT0dVdjAxaGQwWkItWklEM3dWTEtPT3E4UVoxSEt2dU44b2U2TFM3UmI5MnJBcjV1M0JEdnJmYkE2aWVwS0xtNVpuQllEYjBCOW52RzVRamV4eUtYNXJhbVVvSUNtYmI3aU9oU0RhMmtGR082NFVtSm1hc2IzTUFQQQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-17T17:24+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "央行睽違3年升息半碼、終結連10凍！房市管制鬆綁 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxQeDl5alR2UnBUbHQycG1mRklLekRQUThnRjlRclNWSXM0cXFGTmtHbkVqdG9LVnd5akdja3lzZDNCVF9pbEpLY09qSTMwRkZvNlBrQkpmendFcV92R1lpYlhTdEhHV0Raa0ZCSlBUSUJVLTdFSUJHcUhaSktwRGpZaFotVy1GZy1XR253Q1Z0Q0RYS1NHS0pXOU9BclA4dTdpSWp3RnlNNXRPV0pNbWQ2dXMyRHFfYmsycjdSbWpJUDlxUlRvYXN6LWdDZ2pFOGswX201UjlsTGlXWUMxMHVJWFZBeHlicVd3ZzRlUV8tTmxyRGVibmRFUG95bkkxS3BzcU4tU19jbnkydDVGRENYRmU5U1hfektFcUFwU3VTenI0Y3FVVnZBZEcwNDlqcUhjSGVDYlliS0JtLVQ2NVI2U0RER1dYZ2p4NEJSSGwzNjhTeXNzM0owVG01RQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-17T16:53+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Japan, South Korea Stocks Rally; Kospi Rises 2.25%, Nikkei Gains Nearly 3% as SoftBank and Kioxia Surge Over 10% - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQNmtkODZsZ3JXbmxmM1JWaXFLNTJXUEs5b3oyZmVna2ZsWVRjMklBanpJRDJjeEtLMmVhZTVTY0x4SG1iWll4TUxOVnR0dTlna292bWcyWGpEVmhybkQzcHFCZ25hQlhja19NNktMZ1lyOUo0OHdRTExUNGtPQnc5d1hSbmJ5X3o2eDBjNm5CSjNFVjJVNzVJcWtIQ09zQmtCWmFYWnRpempWTTNhSl9CM0Mzd3BmeWduSDNsYjVDZ1hZd09TT0ItUTFzZ0hQbjNldGpqU3dZcUZzWTFBWWY4ZTJ0NA?oc=5",
-      "source": "HK MoneyClub",
-      "published_at": "2026-12-17T16:44+08:00",
-      "importance": 4,
-      "risk_score": 2
     },
     {
       "title": "美國升息是他家的事啊！跟我有什麼關係？\n其實影響比你想像的大，不只影響你的股票，也可能影響你房貸！ - Facebook",
@@ -169,27 +121,63 @@
       "risk_score": 2
     },
     {
-      "title": "美財長再喊台灣晶片產能搬美國！川普目標一次曝光 最高要移走50% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNVnMzMHlKd21YQU1Rd1ktYTJmcDdnZ0U2dWhWeHJlZ01vTVNpUlFpelpFc0kzX1FxWHJoczQwaG9KczhtYWdWZjJPVm5GdTJiNGNHdURNc0NaLWNfb2xhb2dBa243elN2MUI2QkJlamVSZ0k4OHp5R0F0djV3TlRoRHgyamdzM1Z1MVRtYTBZRkVwdnJPZjA3VW15NzNHQ2xRVnltRkFRbV9XMGFJWGVrb1Q0NmViRzZkc1hrbWFYU2lnN0paQVlIUXdFd216cHRMZlI0NVdhSk5VNzJUQ25IMnUyTnN0OGhrd2lSLWExVlhBRXlzaHFCYmdoNjUwa2xEblZJeTVmSFpIdXZ4aEptNElhdmlvX0NCazdIOXZtYU43V3BIQWlZaXV0Yl9TNkl1YzRvU19MNEdnRzJxSnlVVzlxSC1mTGNrT2FkbHR4WHlaV1dlV21IMFhWcmZ1b01QN2p4OG5wTjIxNnM2cElybmh3ZUVONEc2UHY1UkwyT3lpdVVXUGFrRWJ1X1B0LVRSMU9oSGxibGhnZw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-18T11:03+08:00",
+      "title": "Why Zions Bancorporation Is Welcoming the Rate Hikes Bank Investors Fear - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMmpzQy1aakduLTE5UDhxOElORzhISVp1Q2RIc3A4N1lqNmpRRm5mRFZ6NVBhWmkxanBGREhGa1ZSajRiQTFvekFvbmtrLTR0czlydjBlM2VweTZXMGFlaVpwQkNaYVdXRWtDakZKUnNPOWwzc1dHMXl4SC1rYjQzREQwSGpqMHVuSV96aEV6bTRrTkpJREdfVzZyNDdMTkRpXzRHWkV3ZmpWSm1hYUN0b3NoM2FRMTV5VzNGc0lLRkpEdHNMa09BbkRZX18?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18T05:00+08:00",
+      "importance": 2,
+      "risk_score": 2
+    },
+    {
+      "title": "Is the \"Fed Put\" still effective? Goldman Sachs: Rate cuts unlikely before spring 2027 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFI5YTNfZGpiSzNaejh4WjRKWElkSDN2cEZfTkJQU3dpSEJwRk9yeFpma3lQWVRwVmJsT1R6V3BpMWpBdTlCU0tQczFtdkgxOXZGdjFFd1l5ZzluZFk2dy1JQ2dnUS1YOGN0ZklVMXZxMWZ5N2xkUk4xa0JNb0hSVFBZT3VPVXVUX0U3b1I0LXhTSS05ajNVS3EyeGEyZw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-18T10:32+08:00",
       "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "AGTech Chairman and CEO Sun Ho Elected to the Board of Hong Kong Gold Exchange - 大公文匯網",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9scGhyM1hvazhtVFRMY1hLVWRBZTZvZ0FsZEttOTFKclRjQ2o4dXU3M3dYdkdxOFRUNHdCRFNnVW1QOVRrRXFlMGFmT2FkNFZ6Yl95VE5EUjJnSENRMS16aHU2RzVpQldlRWhmQ2dUclA?oc=5",
+      "source": "大公文匯網",
+      "published_at": "2026-12-17T19:32+08:00",
+      "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "0050迎新對手？台版VTI最快明年Q1登場！上市櫃股票一網打盡 股民卻喊：偏買一些拖油瓶 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijANBVV95cUxPdVRhMFJFMG1qbEdxTFAwOVNtQ1pTZzczV3ppMTNfMlZSM1NnNXlZQUlXbFBGaGhQV2tWdGUwalliQWFMYjR1bUhkZWxQbkFENERhY0tkOFBzWWJWVkhBYlJXOUk5WUFhNzhCVDlxanJwTzdQNjNLR2pWMlNhb0xXNFJ2TzRWMzVyZTRVR0JlMmVuWmswcEloeHlYQV9lcXV6LTFRRWgzbmRCaVZYMGpYenpMWFJydE5jZUZXY1p4dTdWZ291OS1oWnpldDY0LUdlcFcxXzlESXNFQXVOLVdWWnd1WVI0dWNpbW85TjRIdV9sdDRyZlhGSkdBY0tCZ05hdzlHVFduVDIyUXctcWdJZndEYXYyeDdEU2NXOHJ5Nm5EeElzeGo4YmQ4NWE5VEdmQVVyUkZvWEJoT2JRWllROUdHaWRJamtCR29ZNEtNMnlJdEp4SDllV29MZno0NnFXb2RrV0RPTEVWY0NWYkdVbFFKbTU5X1hjT0t5UGgzWE1RSDZrMWNIaU5lS0M?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-18T18:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Global Memory Chip Market Size Expected to Surpass $1 Trillion for the First Time This Year; Samsung Poised to Reclaim DRAM Crown - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYXZpTDZ6b1U4eGpaNlpWQmJGZTdIWnYySkNtNUFjVlJzMG1pYlE4dFJHV3RxQlliR19La01vLWZRODdWZktEOERwN2RJQXZmV2FOd0FwRHNNQVdmenRKODNGN1RVMWl6YjJRc3NFeHV5a0xHMklEcjZSLW15UDI4ZmE0dE5jREk0Ym9FZUFMM2Q2ZnlMeE9uQU5lUVh6QWxzN0N1UFkwWQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-18T16:56+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電2030年股價至少翻倍？外媒估算3種情境 樂觀目標上看914美元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilANBVV95cUxQeF9CY2ZJc0xaVi0tcTNWN1lhU21KTXlsek4zZGdWc1V1ZllYa2F1MkJRR1dJeDc5Rk5zZkFEVU9aZnpIUjlOMkdIazFFclN4Y2IwS01LVHNoWUtub291UDFkNTQwSnFVMDhxVEd3SzJnaktDR0dWaThpdGhwZm1uM2Fna2Y4WjhYRUxlWFExRzJOWDg5NGFKMHAyYm1hQm9tLTVTUEVNVmRmYXdyMW1DM2FWUktxVWFwd284VWluLW9EYVJLbEZXa2lndHZwcWtYaVJCZW10R0pZSHpxb3lvbWY3dHBYU2ZFdWVUQmR5S3Y1MDk2cWJ0RS1pMk00bVhkNDFoTFZpS2FCa1RDeGxBRlI0VVFpektLSjR1QnZCNFdnQnptbmdqcGZWSVFCNmwxeUVmenlsZlJvN25uMldpSm9teEY4S00zRVlpb3FZSkhvWXJZRnpVWlJHMU45eUpPc0xSTXhRR0xpRUlDR3hRVFlxYXJUSHg4dFRhUlB2THB0TGxPRmlLd2s4b3dFYXl1MVNJWQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-18T14:41+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股回彈「股票沒起色」？邱沁宜曝關鍵原因 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxQcXdOMVZfWUcyWjJ0Wk15dGZGNEtZcHNFbVFTV3N4UGNPbkN3cmF3N1B1b1FPOEtCZFRmMGx3NlFleEF4YmFFOFdRSEpmb0JFa3cyNGdZQnktblZ6V1M0RUpFOHN1TmxOY2g0c3c5SjUtREpQeURuNkZreS1nSkRRckhUNVB5enNYa1hEVHcyYnNRNUN1UjFDMVVoZHpKUnBhMWFlYkxEbXhvd2NnUGY3VnM2ekZqWlpha1Fsb05NMUo2NWM5ZFdHTXU3dTRYWGt5WDBoR3BKeU9wYjFlRFVYcWRMS3hrMWRKNlduYWJCS3hwRER3eC0yaTVfUUJxN25QQXVuT1hya1dFeXJEc0U3S1R6RE5MbGpkejRXS3U3MHcxVkNHdlNoQ2V3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-18T14:40+08:00",
+      "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [
-    {
-      "title": "多空博弈！原油價格從4個月低點反彈，未來走勢如何？ - Mitrade",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zRjFIclVGY3QwQWJYNmVVaFh6eWx4Sjd1MV9McFNkaXlFY0xRb1JwcHhsY3dVdDQ5c3I1VVFoaGtkNnVzZFc1YWVwSDdtdGk1UnZKZWx4M0NIZWJ4dmtlSlRRSUhLWW9JYnV0SEF5T0ZhQjVLbnJlUGtn?oc=5",
-      "source": "Mitrade",
-      "published_at": "2026-12-17T15:52+08:00"
-    },
-    {
-      "title": "〈能源盤後〉油輪單日8艘遇襲！原油大漲4% 連兩日強彈 布油站回89美元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE04THNoNHB0WmJQb04wQWZGUHdmODkzMUNuOTNhWUlEUFFyOUl4aEZfbmNiVFUyRXlWekwzY2tRWksyWGY2WnlXeVJ0dmRHcm8?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-18T05:31+08:00"
-    },
     {
       "title": "今日油價：富查伊拉和巴士拉附近油輪遇襲後 布蘭特報 88.83 美元 - FinanceFeeds",
       "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQWTlCazloQUlFek5MVC1jZG1XeXFCT1dSY1RvUEdYcGZsWkIzemFPb1JYdk9Ud3FoWmNxQW5PU1lxX0VMSlZWR3B0Ung0MDhaZVI3SG1jRjJGcDNsM2FnWUd3ZXJXU0c5M2UxOVJCVGIwc0M5NnpLbnlkREZTX3ZmY3FR?oc=5",
@@ -199,20 +187,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "全球晶片競賽白熱化！AI巨頭集體自研晶片 為何紛紛與黃仁勳「為敵」？",
-      "url": "https://news.cnyes.com/news/id/6697936",
+      "title": "記憶體缺到請客戶自備！華為明年AI晶片出貨拚破200萬顆 搶輝達中國市占",
+      "url": "https://news.cnyes.com/news/id/6698472",
       "source": "鉅亨網",
-      "published_at": "2026-12-18T13:10+08:00"
+      "published_at": "2026-12-18T19:11+08:00"
     },
     {
-      "title": "當沖與飆股利多！櫃買中心處置新制今上路 3大核心變革一次看懂",
-      "url": "https://news.cnyes.com/news/id/6697978",
+      "title": "台灣高鐵車隊將汰舊換新 與JR東海簽MOU 2033年起交車",
+      "url": "https://news.cnyes.com/news/id/6698473",
       "source": "鉅亨網",
-      "published_at": "2026-12-18T12:56+08:00"
+      "published_at": "2026-12-18T19:09+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-18T13:15:09+08:00",
-  "checked_at": "2026-12-18T13:15:09+08:00",
-  "news_updated_at": "2026-12-18T13:15:09+08:00"
+  "updated_at": "2026-12-18T19:20:09+08:00",
+  "checked_at": "2026-12-18T19:20:09+08:00",
+  "news_updated_at": "2026-12-18T19:20:09+08:00"
 }
