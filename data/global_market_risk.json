@@ -6,42 +6,42 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +8.2%｜NASDAQ +5.6%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
-    "⚠ 全球市場風險｜美債10Y 4.99%｜VIX 17.9｜WTI原油 81.11美元 -0.5%（高於常態，觀察）｜布蘭特原油 88.07美元 -1.8%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 +8.8%｜NASDAQ +6.1%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
+    "⚠ 全球市場風險｜美債10Y 4.98%｜VIX 17.4｜WTI原油 81.06美元 -0.6%（高於常態，觀察）｜布蘭特原油 88.29美元 -1.5%（高於常態，觀察）",
+    "⚠ 全球市場風險｜Reports indicate that some Wall Street figures lobbied Warsh to push for an early leadership ch",
     "⚠ 全球市場風險｜Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oi",
     "⚠ 全球市場風險｜Will the Federal Reserve intervene to support the market again? Goldman Sachs states that such ",
     "⚠ 全球市場風險｜Goldman Sachs Reviews 2026: Earnings Surge 33%, Yet Stock Market Rises Only 4%—Investors No Lon",
-    "⚠ 全球市場風險｜Forthright Securities Named \"Emerging Brokerage of the Year\" at the 2026 Golden Central Awards,",
     "⚠ 全球市場風險｜大行評級｜小摩：銀行AI網絡攻擊威脅升温，偏好內銀多於港銀",
-    "⚠ 全球市場風險｜Why Zions Bancorporation Is Welcoming the Rate Hikes Bank Investors Fear",
-    "鉅亨網｜價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了",
-    "鉅亨網｜民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統"
+    "⚠ 全球市場風險｜Is the \"Fed Put\" still effective? Goldman Sachs: Rate cuts unlikely before spring 2027",
+    "鉅亨網｜〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
+    "鉅亨網｜〈能源盤後〉伊朗單日襲擊8艘油輪！原油本周大漲逾5% 創2個月最大 布油站回90美元"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 10137.876,
-      "change_pct": 8.2
+      "price": 10194.412,
+      "change_pct": 8.8
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24756.568,
-      "change_pct": 5.6
+      "price": 24888.18,
+      "change_pct": 6.2
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7292.61,
+      "price": 7301.33,
       "change_pct": 4.6
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 49677.55,
-      "change_pct": 3.6
+      "price": 49574.63,
+      "change_pct": 3.4
     },
     "VIX": {
       "label": "VIX",
-      "price": 17.89,
-      "change_pct": -12.2
+      "price": 17.39,
+      "change_pct": -14.6
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -65,21 +65,29 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 4.987,
-      "change_pct": 0.4
+      "price": 4.979,
+      "change_pct": 0.2
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 81.11,
-      "change_pct": -0.4
+      "price": 81.06,
+      "change_pct": -0.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.07,
-      "change_pct": -1.8
+      "price": 88.29,
+      "change_pct": -1.6
     }
   },
   "active_news": [
+    {
+      "title": "Reports indicate that some Wall Street figures lobbied Warsh to push for an early leadership change at the Federal Reserve Bank of New York. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNWxNd2s5bG5JbkxQM2VTM3lXcU1NcVRwbGhyUVVtWC0ySF9BMkMtZnY1V24zT05SQTFBZkdLbmpjSy12VGZCWEdENVR4WXRCMkpSVHkyTzRlak1BS1luZUo5WDhmS2UtM0wtRnRmbWZ0ZGNMem9wcXB0MHhmandNSFRFS1hFbTVKUldKR1p1bXNkZlRna0FfVGlZZHJCUjRsWjdzWS1fOHVvQQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-18T22:05+08:00",
+      "importance": 7,
+      "risk_score": 6
+    },
     {
       "title": "Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oil tankers in the Middle East came under repeated attacks, with WTI crude oil futures briefly breaking above $80; the Bank of Japan raised interest rates by 25 basis p - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmVHS2xVSHliYzk2ZDktSEprTXpsamNTMmdEM2RrTEFjWDNsUkJlVFNtRDQtOWx4T0JVS3FLc1BZRm1YZExkeWZRVjdtMmxSWlhZYzZEYmpRVzF3RVllQndSU245OUdGX21jczJvSnNqMUFWSkx0Yk13OFg0U3lIZVNkN1YzRWJESHZDeHlYdW5GeDdrb1dfd2I2SGVzc0RldGlz?oc=5",
@@ -105,14 +113,6 @@
       "risk_score": 4
     },
     {
-      "title": "Forthright Securities Named \"Emerging Brokerage of the Year\" at the 2026 Golden Central Awards, Advancing Towards Becoming a Next-Generation Internet Brokerage with \"AI + Advisory\" - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOdk9QSGxwRGhHREJ4OUhhZHJoTEp4eE9XRHF2UjllWEN1SnU0bjRFa1FNME9jcDZiSmt0a0g4WFRYTHNDRjJDTzZlZHh6Z1o5Ym5VeG80b3ZpTkdNMzd0ajlnV3pFVnZpZlpJRldyS2xqX0NhOVNKdUdKcGNtUk9RVzd0cEFkR1dXbXVtS1NmVkpVSVRXVXpvVHdnTnNWSEMxWkxpU2E5bVlqY2UwaHVzOUk0bjB0c05NZkQ2bmdRQms2ZVk4NTZ4bXZKakl0YnUxbTBMYnluTUlYWXVGdlZ1TWNCYjdFdXVKYmRUWVVsZkJkMW8weGN1LVJlNWo3dFhpeDRaOEhXSDRxRjNGQlc4MGh1anM5ak1hc0dMSFB2QnZEOVNwdEhZ?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-18T11:43+08:00",
-      "importance": 3,
-      "risk_score": 4
-    },
-    {
       "title": "大行評級｜小摩：銀行AI網絡攻擊威脅升温，偏好內銀多於港銀 - TradingView",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1oMFkyNnJJbTJkdU9ZRXNTYlpXeEFWQnM5SHBWUm1PbXN5ekkyTjY2bDFLRzduRml6TlF4MGk0QXJmNThZZDBQWVZweDdzcXdKWE1qdkM5SUh4R1F4ZENDTnFjZG9ZbGwxbGIw?oc=5",
       "source": "TradingView",
@@ -121,19 +121,35 @@
       "risk_score": 4
     },
     {
-      "title": "Why Zions Bancorporation Is Welcoming the Rate Hikes Bank Investors Fear - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMmpzQy1aakduLTE5UDhxOElORzhISVp1Q2RIc3A4N1lqNmpRRm5mRFZ6NVBhWmkxanBGREhGa1ZSajRiQTFvekFvbmtrLTR0czlydjBlM2VweTZXMGFlaVpwQkNaYVdXRWtDakZKUnNPOWwzc1dHMXl4SC1rYjQzREQwSGpqMHVuSV96aEV6bTRrTkpJREdfVzZyNDdMTkRpXzRHWkV3ZmpWSm1hYUN0b3NoM2FRMTV5VzNGc0lLRkpEdHNMa09BbkRZX18?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-18T05:00+08:00",
-      "importance": 2,
-      "risk_score": 2
-    },
-    {
       "title": "Is the \"Fed Put\" still effective? Goldman Sachs: Rate cuts unlikely before spring 2027 - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRFI5YTNfZGpiSzNaejh4WjRKWElkSDN2cEZfTkJQU3dpSEJwRk9yeFpma3lQWVRwVmJsT1R6V3BpMWpBdTlCU0tQczFtdkgxOXZGdjFFd1l5ZzluZFk2dy1JQ2dnUS1YOGN0ZklVMXZxMWZ5N2xkUk4xa0JNb0hSVFBZT3VPVXVUX0U3b1I0LXhTSS05ajNVS3EyeGEyZw?oc=5",
       "source": "富途牛牛",
       "published_at": "2026-12-18T10:32+08:00",
       "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPWXRVbGM4aWRSdkZfX29WTGZwZ2MzQjhpUnpWU2RRWF9ZM2lCY2g3NUdEdnd1TlNPSFhOcm9YaGp1cldjTHB6cDhvSEljcHN6RUEwZ2NpY3BOQzVqMFRGWHNiU1FvdllPWTRaU0dBYVdtMlNwOFQ1ZGlvUFpTT2lPOGwzMTJVS1JxM3NrSDN2N1lBaGNEeTJsWTBhQzE3Q0tQOWZJVk9xeEJJc3EtcER6bUtRUTJoZ0I0bVJaWFcydjV3dDVFTVZxelMzWEhzVDRaTmxoc2VkbzZKWXBVTDN3RXN3dHlRaXk1ejJwNWJ0ME9PeER1ZEVRUk1qaGp1RE9NSDlrRUN3bm9ES1VTY3JqLVBERFhJalFGXzJ1U2Nickx4ZExma3A5T2tYSGpqVVJOWUtaeUt0QWFEempsZUwwancyYm9aem1ZMU9FVHpxc0I2dmRvVnp3MWktcVJnS1RmenNsT05tNzdsNldvaVVORFZ6WFRydlJGeko0RjZRZ0trRjVmNGhER1p3emtDbEFiRDloZl9qSWxnR2F2NTJyNDNmcnJ4b1hS?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T02:59+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "永豐台灣ESG(00888) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INGJGcllDRWdNdjBhaGhRZDRsR0hBZzdSWHh3a3B0a0JnZ1hEWFJKZ0lUNm9FSmNPZlpTbXhmQWxPOGJDV0JKTzFQWnFQLWE4bEtGY1lnZTQzU3hrN3BsTA?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-19T01:16+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "U.S. stock futures decline broadly; Micron earnings dampen market enthusiasm for semiconductor stocks - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0JjN3BxMnk0YjJKY2JGcm9SRGttX29KZjBDS1ZHcmJhTl9sXzFDLXVfd19seUwzOWdaTDRJbmJHc2otUl9MY09WRFpNOTFSd2gtaWpBejJHTXJNZ2RhREl6WGlGWVpXTjZrUkdkaS1yRlFoVzdRYVZ6ci1zS3ZPcDBCakI4TE5ta2FGUkYxWmJuMUxIMHMzUFVrSkItekt0Rm1xbkdDMUZKYlZZUS03ZHN2dkZrYWM?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-18T23:55+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
@@ -145,34 +161,18 @@
       "risk_score": 0
     },
     {
+      "title": "MU Stock Faces Wall Street Split After Q1 Beat – Wolfe Sees Long-Term Memory Deals With ‘Real Teeth’ Supporting Cash Flow - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPMVQ5bXlTUDRYUlZsSFBjLVZFeFczakxhSzNqeGVVa0hpM08tLWxWSU43dXBBR25TOHZHczR1cHRkZzVRUVFibE1hM3JaUnZJd3J2N2xnYVhjOUpReUN0QVlYTUxyNkJEc3hjYUlVbWJLZWpydnlMLWE2Q3FXMTR0bTFuYlpxbkxSUTFkaEViQ1lNVkRRWE55VmxVRXNjSVpkcEFoUEpRWXBzLWM3dUxxOHBWNTM1aUowUFZhZDNFV29pSFAzSjd4bXJPWl9QTDFoZmFlRzhsRm1CN0VYMHVXWGVmS1JkSkxFZFFFWHlkVXJTTzR2SVNKTUtpODBfdURsNHpPbGpxQUg?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18T21:18+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "Japan, South Korea Stocks Diverge at Close; Nikkei Closes Up 1.20%, Kospi Down 0.06%; Samsung, SK Hynix Fall - HK MoneyClub",
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNWjQ1Z2VOVEh1UDJQaEhjNmVxMThRNUtVNzNmb21JVlVsNUM3SnRORG5vNVM5UDVwVF9ZOHdkSDJIVVBXVTN3ZHl6Z1Zfa2hRYmhvem1yTDhWZ3A2ejhSQnVCUXhXVG5hRzA5RGZ3NEdiZmNkcnJQeTFLVElsX2N4ckVucXBWcS1SNTh1cnhIbE80WFVkck9UYWJxeGNabk93cU9rZ080YUhVcU4yaUlaRFFmejhpem0za0xJMXFBb3d2UTduN1gwbHIzRklqTWV5Rlc3c3FIWWU3MWVo?oc=5",
       "source": "HK MoneyClub",
       "published_at": "2026-12-18T21:13+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣如何避免AI算力布局陷阱？KPMG揭示2027風險與機會 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxPdURRY0xLRmNRYWFOekpJdHdxTDNNTk9nSXpnQnZjNkg3T1M2eFpVU1p4Z041SG16cUV4TlljY0RkMzl4ajlUaUQ5OUlIUWdlb3lockl3VEdEQmQ5d3ZvUHA2enp1VlVZaDdnT1R3RnpxVHNPYUU0TnJDZDYzSDl0eXNOSXNMM0d2OFNUNHRPVGhfNEx0SmdnTjgxSjgtOUpRVXF1MEJLa2NOUlZEeUJkejBkbnNTc0MzeURVVzRjR01BUGR0TkJTRUtENTkta3dhT1VGaVhxTTcwMmd0a1otdzBaeTFzYVhXaGpvX1I5NDl1WlZpMkZrQTZzVkVYQjVOSGkyRWo2Nk84SW5qMDFnYS0teE9kVGFiYjZoZUs5SXltTHBib19kRGVMYVJTNXJkWjN4bVZHa2xSMUVmT1BwdWxIczdlbkVRSWE1ZEtB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-18T21:12+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "永豐台灣ESG(00888) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1INGJGcllDRWdNdjBhaGhRZDRsR0hBZzdSWHh3a3B0a0JnZ1hEWFJKZ0lUNm9FSmNPZlpTbXhmQWxPOGJDV0JKTzFQWnFQLWE4bEtGY1lnZTQzU3hrN3BsTA?oc=5",
-      "source": "口袋證券",
-      "published_at": "2026-12-18T21:01+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-18T20:42+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -180,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "價值股拚寫26年最大勝仗！AI時代哪些股票算便宜？標普要改算法了",
-      "url": "https://news.cnyes.com/news/id/6698721",
+      "title": "〈美股盤後〉科技股領軍連3紅！道瓊飆逾600點 那指週漲5.5% 美光重摔逾6%",
+      "url": "https://news.cnyes.com/news/id/6698439",
       "source": "鉅亨網",
-      "published_at": "2026-12-19T01:00+08:00"
+      "published_at": "2026-12-19T05:48+08:00"
     },
     {
-      "title": "民調領先范斯仍猶豫！《彭博》：盧比歐傾向不選2028美國總統",
-      "url": "https://news.cnyes.com/news/id/6698631",
+      "title": "〈能源盤後〉伊朗單日襲擊8艘油輪！原油本周大漲逾5% 創2個月最大 布油站回90美元",
+      "url": "https://news.cnyes.com/news/id/6698947",
       "source": "鉅亨網",
-      "published_at": "2026-12-19T00:36+08:00"
+      "published_at": "2026-12-19T05:20+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-19T01:41:53+08:00",
-  "checked_at": "2026-12-19T01:41:53+08:00",
-  "news_updated_at": "2026-12-19T01:41:53+08:00"
+  "updated_at": "2026-12-19T05:55:31+08:00",
+  "checked_at": "2026-12-19T05:55:31+08:00",
+  "news_updated_at": "2026-12-19T05:55:31+08:00"
 }
