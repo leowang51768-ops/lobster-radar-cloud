@@ -9,13 +9,13 @@
     "⚠ 全球市場風險｜費半 +8.8%｜NASDAQ +6.1%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
     "⚠ 全球市場風險｜美債10Y 4.98%｜VIX 17.4｜WTI原油 80.69美元 -1.0%（高於常態，觀察）｜布蘭特原油 87.80美元 -2.1%（高於常態，觀察）",
     "⚠ 全球市場風險｜Reports indicate that some Wall Street figures lobbied Warsh to push for an early leadership ch",
-    "⚠ 全球市場風險｜Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oi",
+    "⚠ 全球市場風險｜Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Mixed After Howard Lutnick Faces Scrutiny ",
     "⚠ 全球市場風險｜美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列",
-    "⚠ 全球市場風險｜輝達晶片走私風波延燒！美封殺殺台灣12家企業、個人",
-    "⚠ 全球市場風險｜台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股",
-    "⚠ 全球市場風險｜〈台北金融科技展〉只剩今天！土銀加碼送數位券與台灣伴手禮 體驗「轉動台灣」有玩又有賺",
-    "鉅亨網｜上櫃德晉、優必達等12筆遭列美管制黑名單！經部坦承：部分已遭台檢方起訴",
-    "鉅亨網｜關稅之外還要談什麼？南韓貿易首長赴美 聚焦數位貿易規則"
+    "⚠ 全球市場風險｜美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查",
+    "⚠ 全球市場風險｜睽違半年重返台灣50！投信單週砸61.6億元掃進「它」10.5萬張 聯電、華邦電也進押寶名單",
+    "⚠ 全球市場風險｜假神佛之名吸金3億! 禪師騙投資水工廠股票稱價值超越台積電",
+    "鉅亨網｜遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+    "鉅亨網｜〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價"
   ],
   "markets": {
     "US_SOX": {
@@ -89,12 +89,12 @@
       "risk_score": 6
     },
     {
-      "title": "Futu Futures Daily Report | U.S. stock short covering sent the Nasdaq up 4% in a single day; oil tankers in the Middle East came under repeated attacks, with WTI crude oil futures briefly breaking above $80; the Bank of Japan raised interest rates by 25 basis p - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRmVHS2xVSHliYzk2ZDktSEprTXpsamNTMmdEM2RrTEFjWDNsUkJlVFNtRDQtOWx4T0JVS3FLc1BZRm1YZExkeWZRVjdtMmxSWlhZYzZEYmpRVzF3RVllQndSU245OUdGX21jczJvSnNqMUFWSkx0Yk13OFg0U3lIZVNkN1YzRWJESHZDeHlYdW5GeDdrb1dfd2I2SGVzc0RldGlz?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-18T17:07+08:00",
-      "importance": 7,
-      "risk_score": 6
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU, SKE, NVO in Focus (UPDATED) - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNVHBJLWlNbjBlOEoxMlQ1dHFGZ1dWeWtUSDh1MUJSYk1nZ09wLXVITzcxZjRxV3BTQzE5a29EdUVLenlRSDVzT1FtY3V5VWJoaFlyUEpidDJCckM4WUtDdkZodEJGNFNtSTAyYlh1OFp3ZV9qcVFGRnhfaUU2YVdUSjNXT1R3azFjNkd0RndvOUJHRTJxdmxMel8xb2dqdHpEWEhNWWRWSVR6VEdHMXNLYllsQlNlMUxjYjM4TXZEQ2JjN2N4a29ucUgzR1NlRUp0QnRvUE0yLXhUSUFpWWIwaUNBRGE3TWRPS1RxdlNPc2NqOGxmYzJHLWlnSHdJd0xfQ0M1TXdOSVc3VTIyLXhNZEw0MmJOa01jSkJqSlRWbG4?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-18T21:25+08:00",
+      "importance": 5,
+      "risk_score": 4
     },
     {
       "title": "美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列 - Yahoo股市",
@@ -105,74 +105,74 @@
       "risk_score": 2
     },
     {
+      "title": "美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQbjRLWmlWYUM5bEtXZDB1d01xVlZfd3RibVRqMEl2NHYzM3pXZVYtNzAwLW5EME1oNGZVSXBQRkxTRXRCMEdPYjZxRXFQclllTHdWdmgxZEdRWkk4QVU0YU9FZ0thbk9DTGxJcS1PX3ZfZGJPVzRHZkJIU3ZJTHRWLU9mZUxtcnlHUHc1SFgwQ0hiQzVVZEU3Mk1BOUsyZUt5M01FMzdCSTM0VnV6S0YzMDJDZXFEcDZlWHNQNHJybW1Vc2U1Q0ZtUHoxVmNsSXlCZjZleHZneGlaVVlKZ05QT0hXVFpYTU8wUlBsUUY1alQ4dHlaN29HWWhGZUw2TVh5dUl0Wnk3MnhTSXdSQlJkb2RnYmw3TU9xVzdLU3l1ZTIta1V2Um1CbElNLUJfNWlHaUlReVVUNXFfWVBNX2hoTkRzNWhGYzNhMlphZDNWM1VBTktFRHNjNndZV0lLQ0ltQVotLWtHdHpmSnY3dU1qdGRzV2VUN2E0eVBGOFM4dDN1aXpkaVVQZG9vOWQxVG5WR2xyZkpFVUVqUWFmWHNCYk1jVk84RnB6WndnOGU5elo1dVdFSDln?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T19:40+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "睽違半年重返台灣50！投信單週砸61.6億元掃進「它」10.5萬張 聯電、華邦電也進押寶名單 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNXAwXy01aFktMVVyU3BBbWhQUkx2ajAybl9KbU4wNDdWNzg0YnMyNzFXbDdrWVo5bE9YT2NDSmYzU1h4cTFBWDJjMThXNmQ5dU5IRlJCYXR5eFVOT2NiT0VsRWdCWHAyd1lsNk1sM3dZOV9WTXVwQTFlRXBJalN2ZXVZYU5kSnMydkJ4d3BfVzFnbG5mT25UVzRDa1NBa3dmTEV2cnBQaTNIa2xCU1lscHl1WEtLUFk2RXlOdVZmQ1Z3bVNGZW0wTXlBMlRDcXRaLUlHXzBINEloZHMwaGphbzI0TzI1MktIWnIwSDBKeVFJR0dUdlhCRnFlLXVNY0VzenBEaWlKWUZTaURVc3VDSGRwVkdoTHdERUhIU1BtdG40T3pVUTRKak5xMDdYNmpsMjJ2Y0ZQVVZOby1zMk1qUTl3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T19:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "假神佛之名吸金3億! 禪師騙投資水工廠股票稱價值超越台積電 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMijgNBVV95cUxPcXFiUlZfUUxuRkJTcFB5V2YtT2xRdkVxd0FhQTdzX2ptYTFTeGh4X2daRjExSzVNTHAtbHZfdkptajRTU09SemxVcVRqV0dpempkTWNLYWRrb3BoM0hUek41MUZwNHZuY01pNmNGclFnSmlLNnBOOVpXb1EyVVIyZDg0UFdpdEZyM05kY1ZUbWZGcUFwUTAzbjVSbkNJNDJkQlNVSUx1VzQ2aUE0UHFnZWZNTHItVTg1dHFpcjVDcmZ1ZDRXUTl1Tkh4c1NzeUdQbjN6bTRpdThIZTM0dWVDTGdDQUFlY1ZSRGJCYVR6VjlMSFBJYktEM2JWTUJtQ0hkUm1BTDZXSWNfQ1BfUExRLTVfd1BhOTZhMFg0Vlk0OFMzdDFBM0hMeEwzRXAwNnR6VW9uNTd5X2NsR0QwbWwydG5hZ25OZkgtWHlGZUotdVRLcTNtSzdPclBTbUZHNkdISUpKYXQwMkFDVnJoa1FSY3lXU0ZRVFQ5THpzajg5S0YyUzlnZktmRDFERENvUQ?oc=5",
+      "source": "Yahoo新聞",
+      "published_at": "2026-12-19T18:38+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-19T18:19+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股大幅修正仍照買？ 「這三檔」主動式股票ETF超夯！現在入手可以嗎？ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPMU9IWmRUQUpWeHRLLTA5by1JakJ6b2JYd3VDNEhGQmdBaGVoUjhkM2ExRWMzeWxtLVFHbVR6YktVUzYwNERBUldLWXNhZWdGeHoxTlJQbmhJbnFZajJwM1VBdHE4YkpUZnZ4Q1laamdWYnM5d1JQNXY1Tm5QQ0JkemRONHRabk1uZ1Ntc2xvb0VvZ1hQUDlnQUtzaW56Rnc1WUc3cnpKM29hZVROUXZLbkl4Y3k2b193alVkcUlwY2NJdGxWel94ZTFXdjNwUElTUXBjSmxUZ3pON3FwVmw1bVVHSnJldDJMbk56VHRFWkZwNWlYU1hmMGZOakl3N1A2UmVEUTkzN0x2UVRFUDJTUTBLeU53OUpERl93N0U5bV95ajdxU2pFbFhsYWIzeXZCaUMwZFo5ck82VUpRcmJfaHZ4THlmWkxSVG5NaUlkQ19GczN6ZzRBU2xZUWZ0VnJfeVYxT0lCekc1NkJTanB6U3laMkJiZHpDRGdaQXBSZERsaGRQMFZpYVItZVBNd21VdHpTVFd6TzZZWUk?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T14:09+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股4萬點不難！分析師曝「雙底型態還在」 封關前挑戰這目標、2027年3大新主流曝光 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3ANBVV95cUxQOGI0YTdxZGVZVWxGd2xKYjFyTW04bGRidlAyaGdNY0tnZmNMM0NwTTUzNDhVTGFXMzE0MUs1QzNaVmdNSGhCRkIwcTRyLUZiLUgyMFVfazF1RkswNU9vSHgtVHJfVTdyaHVLYXlRc0VSMC1IR1h5M3BrMmlLVVllM2dVUy1jWUpsTDlpZEh4S0N0VjIwUTNQVjNGVkowTktISXAzZmNyVFBNSjh6SXFpbmNLV1hib2lLMzhOcEFmYWViRTNtWHpsQW80YkpWRlBJdlZFN0Jna0psR3k1eTZTdXV0RmNoZ21HZGd4bFNCX18tRElyd28yTU5HTHF0dzFEZDZHNmJwWWtnWHFmcENLangwMGx2aE1WTURWb3NLcmpQNGw1cDk0UUNRUEF3M2dZcTh5NjFzT2ZmQ0htbl95ckRGNlNnbXdzOUdkMU0wMVVYZ3dxSFctcEpqMmNWUlR6ams0UDM2TWozT2NYdmsta0hPUEtWaXpSVFA1azBEZmg4bFJPSXNzS0hBNEhIdm0xczNWRFhFTTVVaWpLeWhxRFVvT0t1NjMzamNyZVhPZHN1Tnd6T1ZCTElzaTBhTFpIdS1TazJXOXJlNmxKbURGRF9Ral9uaUxtWmhSaA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T14:09+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "10家台企登美貿易黑名單！德晉遭點名急喊冤「前副總王凱平已免職」：擬提移出清單程序 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihgRBVV95cUxQZWZQZHI0Z05pRHVyRXV5cWtVNkVYRzdaVkFCY0szNy05Nl9XYW9mS2lSX1ZFdDNrZXZaY2N4Mi13Rmh0Zi1zUmhOdWhYNEdFTmJjdFEtZFRZcFlzQW9MZHVDTmZsT21CNURLMG5GLWI0VW9zb29IYkVBQjhFS1BjdGtTcFZXcUhiY3gzcld2STg3WXVDWTZGQVBEWlQ4VC1tV0tyeEh2WG5CeDYzS0pRaFRwaGJRQ2daemVWTmFZOUR4aUQwa0gwNUZxOUg3MG1TT3c3YnR1bHVZcEdMdTdBYUkyMDJWckdGSHVJTEZaUDhjd2xFQXVRdjJ5ci1SZ3pKdFJBTVk5b3FKeEplR3NsZTc3XzZ3Z0lqMzNHUDBQNHF2SmstTW1ablhCR3VyQzNvdVFKZjZxYl9COHJnMU9VZ2sxeVF5dmpZS3pjZVBBdDF6YzFYS0lLcllBUGZOVjNlb3Q2T2hJS3RzTzB2Nm9jT29Fd1pWUlRKWUFWX0tkT3VSck5DNnpRNHdrVkNvWEJ5ampzWDAwR3JXNTBlRkFUQ2RoZjdwdHFwQjQ2V015SG56V0szcGZ5Y25BWHZRTm5HTUFDSHpkaE1uVGtSWk02V1JDdXlSVk8tQ05tRklSWDVFb2phcFNjeGtOV0FtLWNIVnR2b0RWQjlRNEhVeUFfeXB2MVVTQQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-19T13:48+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "A rebound in technology stocks boosted market sentiment, with Nasdaq futures rising 1%. Anthropic’s U.S. shares climbed approximately 3.7% in after-hours trading, while the U.S. dollar strengthened and gold prices declined. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQb3dqSG82NkJxY0lRYklrNTZsRmpDa0RTWS1QSlNmYTBwQXpPaDJwNXY5MTROekpaa0dfMkxFR1lGYkFPT0dxS1JGRWZDLWlZVGR5WDdjaTJhR2VDSTJ0elNtM3k2TFVxam1DY0Y3SlZ0Z09Ga2pVRDR5V18zR2lkVDN4cmlTM0JMYnM4N25wdHRwSGxMMDNxaVR2V1JHTjZ6MDhZZmpWQ2hJRlVsT1VV?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-19T13:27+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "輝達晶片走私風波延燒！美封殺殺台灣12家企業、個人 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxQejNKblE2TUdoOGJVOXFJaEFqYk82RmZDck9qNkRpeE1hUnE1cElKb2QzeTRnMG1tUGkxbWQ0LVZGSFh5cmtaUDVSVFRfYTVsMjZqQ25pQl9kQlowQ1k5ZkwwbnVraE5mdkh4a21aNkFWT281NEowSjEtbmhBRzZOeTJqZUN5SDVXOWdZdTBER21ydFpsZ3RhX0Y2b2FJSmpQVC0tZmNFX3NXbXI5TENhX2pLNDRmMFdyVGw4SXZNOHhSdEJFQU9RV0JJTTQ0QjRQOUstam5uMjVmQmZtVl96dHAzWWV2RzhSWWtheG9wWjN0VWFoR1NfMUl2TTYyMnZ0cUV5YlNpNFpUMHVtZ0V5cTJlRDd3UFRsaHpfV05iSUlTc2RiTklIQnpMSlBaekdtOUFweV9kMlN5RjZTeDNlbnFGSkJTZ1V3dUVNSUVxbm1CamF1dXJfSll0emw?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-19T09:09+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股股災逼出「真金」股！光看在手訂單就知底氣超厚，卡位遭錯殺好股 - TechNews 科技新報",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMGljU3RjT0t5eDZabHVfYXIzeDJRSGlWNE1SdUVfVGctY3MwZmZJY1BsSHNnSlBtZ0xpNFpfTUJRZUJpcGlhOUFmdHFFY3dndzh3N0tNQkFfcDBvZGg3NGdMOGg5UnpUY0lqajAtU1c3V2NUVFc4V0IzdjFfUEVDdk5VQ3BTWkFEc3UtSFlJdF9IT0hSNHZpVFBCZw?oc=5",
-      "source": "TechNews 科技新報",
-      "published_at": "2026-12-19T08:04+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "〈台北金融科技展〉只剩今天！土銀加碼送數位券與台灣伴手禮 體驗「轉動台灣」有玩又有賺 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1ANBVV95cUxNZ1g2M3dQTHZoLVhmTVptTmJJckZ0SU5JalhaZXItLWk5d0dNZVhxN0tma3EyOGFTMm5lOHowVU1MZ0NBek93Z2tmbGF4eGh0TFNWa09vaVd2S0duTnhSNUQybVRBVE12LWVoME1zYjhTVEtOX2dLLWRLOU5vY2M1TVpHYWRseHh2WF8zVEtuME03Z0gxTnJvQU9xdzFNcmpTS3Z2VTRSRTAza2szdW03cmZVd0tMNXRZckE1ZWpYbDN6Smk0enFSZzhxWWZlRDVnTXZWRHpXclNhUldIRDVwaVA5dFlVakplN3lBMjBmVUJ5aVVhSWVzemFOQWd3VmdtMDJoTXlvOVFmX29QUmZzWE9yOF9oSHY1WFFaRENqVGo3SWFmR3d5c0paQWJuRWw3b1lGR3dUalgtVUIyNFBrQzZhRVVUV09sYVZDWDh2cldhOENMUUx6ZEY0cmg0YmhCOHVfckUwWDM5SzBqNVJvWFBRb2dRNkFjTHB6ekk0MEhFREU4Rk9yazE4MjAwYU9wOWJlU3FLSGRhem0tVENyQmFqZXBIbEo1aFo3Xzh5RzY2YTBTTTNoOWJRRUpkbWVVNmdsblR5cGFxbFdWU3pOTkJmejI?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T07:40+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台灣農漁產搶攻美國市場 小卷米粉單日熱銷破百包 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPOGNmQVo2ekNlWlJQNmRfNXRNanh5cnI4MU1wUmlHWmFFQzZpbk1JWFVvN08xSDdEMFB3ZkhqS2pCa2JfYzBMMEhWYjlNWHBQRUNNRWRIT1hodGVaVVlFRXlRWmR2UE1WN012aXp1WUZ4THJVUXMweDNfYTlmTVBDQldoWjJsMm1qbjF6NjBSWjdnVzF1ZTZWbGlEdXFfTkE3WERyekdxVjktYkYySFpQSWZ2c0xIR3JNOS05Y1F4NVA5dFFwNGRybDhkRG1yMmFrVF9sTHpKVHFTaGo4aXE2ZVd4SmNtOWk2QnZQV3R3ZGFROUZsVm1oQlBEV1NmR3hvWkwxVGdLR091UGVBS2FxU01BS1FoekxPSmh3ZkVVb3JRYm5NTDQ4SzBUOE5xQUdPY2hZU2d6WEVPcXh3ajBOX1UxNnFyS05BUV9sbWEwZHlhQXpsOG0tS1NSSXdScU8zbmVTWg?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T06:04+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美國出口黑名單新增47個實體 台灣占12筆！上櫃德晉、優必達台灣入列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqANBVV95cUxPWXRVbGM4aWRSdkZfX29WTGZwZ2MzQjhpUnpWU2RRWF9ZM2lCY2g3NUdEdnd1TlNPSFhOcm9YaGp1cldjTHB6cDhvSEljcHN6RUEwZ2NpY3BOQzVqMFRGWHNiU1FvdllPWTRaU0dBYVdtMlNwOFQ1ZGlvUFpTT2lPOGwzMTJVS1JxM3NrSDN2N1lBaGNEeTJsWTBhQzE3Q0tQOWZJVk9xeEJJc3EtcER6bUtRUTJoZ0I0bVJaWFcydjV3dDVFTVZxelMzWEhzVDRaTmxoc2VkbzZKWXBVTDN3RXN3dHlRaXk1ejJwNWJ0ME9PeER1ZEVRUk1qaGp1RE9NSDlrRUN3bm9ES1VTY3JqLVBERFhJalFGXzJ1U2Nickx4ZExma3A5T2tYSGpqVVJOWUtaeUt0QWFEempsZUwwancyYm9aem1ZMU9FVHpxc0I2dmRvVnp3MWktcVJnS1RmenNsT05tNzdsNldvaVVORFZ6WFRydlJGeko0RjZRZ0trRjVmNGhER1p3emtDbEFiRDloZl9qSWxnR2F2NTJyNDNmcnJ4b1hS?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T02:59+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Wells Fargo Sets $650 AMD Stock Target on AI Chip Growth - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNk0wMkpBOTloOVlVOHl0Zmw4QkZHbF9zb2VQOEpNSjgzUkZ2bE9acWhqRWFhNFY5WjA3ZEpaOXF3VTdjOW1TUEJlQWVrVk9fM3pxeFQyNE5fNHFpMlk3cHR4SzhzQVIyNzNyRWpPdWMwQTZIeG5HWlozNkZibkY1Vm1UQnRyemY5ZlFLS1NYV3g1YndLTDBtNEplai1iUGxkN2xQOFpXNHpSSkJoa0JZa0lMak0?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-19T01:03+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "U.S. stock futures decline broadly; Micron earnings dampen market enthusiasm for semiconductor stocks - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNY0JjN3BxMnk0YjJKY2JGcm9SRGttX29KZjBDS1ZHcmJhTl9sXzFDLXVfd19seUwzOWdaTDRJbmJHc2otUl9MY09WRFpNOTFSd2gtaWpBejJHTXJNZ2RhREl6WGlGWVpXTjZrUkdkaS1yRlFoVzdRYVZ6ci1zS3ZPcDBCakI4TE5ta2FGUkYxWmJuMUxIMHMzUFVrSkItekt0Rm1xbkdDMUZKYlZZUS03ZHN2dkZrYWM?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-18T23:55+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Solana Leads Tokenized Stock Market With 2.35 Million Holders - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZXZDNWRNX2NSSjlqRTJJUGl2ODByOGpwMHpfR3NQVUVidTE5TnphTW5yR3NBd0JrRDZxYks2WVRub25adVlsaTR6eFJVbi11Rk1GRzNrZ0cwOTBQNi05UkszSkFQdUg1eVJxWGNGbUJtUmgzN1o5Z0tqSkF3Unh4Y0JCLUtiTG9CMDZpY0hmc3E3RFlhWHdWMGJyWmVfWTJvWWNick1VSC1tdHFwZG5mRElwUjQtX1JrVkE?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-18T23:46+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "持續反攻有望？台指期夜盤上揚逾200點「在3.9萬點大關徘徊」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxObU1VMVludEYxTDBOd3R3TDBwQ3dUUFpfNUt0SGZxR2dNelRrQWJvZ3RkT19aR0RGSUhTNDlNRUFOd3pIV21sdkNncXFkaVlxZHQxWEMtZWpwNU5yd0dEY0ozUUZocEFCenFPR1lJRUZkSnd5WUlBVVpWZnFTZmRUc1FWSFYyM1ZrZUlxUzNUblZCZ0MxeHJuV3VaVDFXYl9iV0lHcmxxVndwOEN3a0dKLTJrNDB3X2l5Q1c5WFJtamwzSVAtRVVsb3lHWEtIRkVRQWVDcDNGMklnQl9MTDN6UllXVXE2MWQwRTcwQ3dfUHBURThtSm4yMkVNRURfbzdkTjJScWdoVWowZnRUYjVCc0dCX0g5NFdLZ0s3NGZDSU0yc0lSc0tSSVc1aXU4SmpsSF9UeVZjTWxmOERFLWVzR3NXSkhtLUF2NGVBNWJxOVNCRkNaWG9yNjU1anp0Nlp5TEg5bHlHWTA4S21PbVc3WXpyUEVXeWNyNDFnZ3c1aFlncnRsLWNYdFJVdTdCT2J3UUhIb21lellFV29NTnc?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-18T23:28+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -180,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "上櫃德晉、優必達等12筆遭列美管制黑名單！經部坦承：部分已遭台檢方起訴",
-      "url": "https://news.cnyes.com/news/id/6699209",
+      "title": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
+      "url": "https://news.cnyes.com/news/id/6699326",
       "source": "鉅亨網",
-      "published_at": "2026-12-19T14:05+08:00"
+      "published_at": "2026-12-19T19:05+08:00"
     },
     {
-      "title": "關稅之外還要談什麼？南韓貿易首長赴美 聚焦數位貿易規則",
-      "url": "https://news.cnyes.com/news/id/6699142",
+      "title": "〈熱門股〉研華營運看旺 法人買盤力挺 周漲近2成改寫新高價",
+      "url": "https://news.cnyes.com/news/id/6699239",
       "source": "鉅亨網",
-      "published_at": "2026-12-19T12:50+08:00"
+      "published_at": "2026-12-19T14:56+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-19T14:14:19+08:00",
-  "checked_at": "2026-12-19T14:14:19+08:00",
-  "news_updated_at": "2026-12-19T14:14:19+08:00"
+  "updated_at": "2026-12-19T20:05:13+08:00",
+  "checked_at": "2026-12-19T20:05:13+08:00",
+  "news_updated_at": "2026-12-19T20:05:13+08:00"
 }
