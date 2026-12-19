@@ -11,11 +11,11 @@
     "⚠ 全球市場風險｜The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to ",
     "⚠ 全球市場風險｜Chip stocks surge 15% in two days; BTIG warns against rushing to buy the dip, noting resemblanc",
     "⚠ 全球市場風險｜新ETF開募！中信台灣聚焦主押AI供應鏈ROE選股邏輯一次看00907永豐優息存股12月23日除息美國12月23日五大數據登場升息後PCE走向決定美股方向中油宣布汽柴油維持原價｜投資早知道",
-    "⚠ 全球市場風險｜全是一場烏龍！美出口管制風波驚見智邦英文名 公司晚間急發重訊澄清",
     "⚠ 全球市場風險｜美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列",
     "⚠ 全球市場風險｜賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力",
+    "⚠ 全球市場風險｜Wall Street's New 'Chipdollar' Theory - That AI Is Fueling the Dollar - Has One Fatal Flaw",
     "⚠ 全球市場風險｜央行利率連10凍告終還沒完！小摩估台灣明年上半年再升1碼 通膨恐達2.5％",
-    "鉅亨網｜遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來"
+    "⚠ 全球市場風險｜美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查"
   ],
   "markets": {
     "US_SOX": {
@@ -105,14 +105,6 @@
       "risk_score": 2
     },
     {
-      "title": "全是一場烏龍！美出口管制風波驚見智邦英文名 公司晚間急發重訊澄清 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPbGpQMFEyWUtaSlE0V3VJUW1ldnlIVC1fcGZCcHl2SnhGbV9wakZxRi1ENDg4dDdJV1ZRNW1zaGdCaFYyMUV6OWRENEFBUGhoaGNsUDhpRVBDRlJuZndla1pKZnFEWXMwaUgzdlVwcW10dmFfYmV3S3RBRW0wNXItaFpGamJpbmxuSTZPVUZZVGVFRnlXc2J3NVNZSkZBTU9fTGxSNGZXZzZtQ01MVE1QdnNORUJVZGtZOEU2YmFZVXFwNVNNVHZOc3JIcVozZzhFQ0Q3RjJlYVRBWW1LSG9sRVAtQmlkOEx4TmlFTWpaU1NZOTd3b2s0VEpoLU5yX0haMVNIbGFQamJmOWpZeHhIOVBJT1pXd1pJQ0duUXN4RE92NFJOanlPb2ozVExWcVlyZE1EV3hMWjJlVDFwbUN3ejVCeWl2Qm1FWmdYT3V2bnMzT1RMTTRlR1JHakRsbmE5NUxWSl9UT2poY1RmN1ZEUzN6bHB4Qy1fZ0ppdU5OU2N4UlVxZmdCQ243ek0xNHp2a1ZVa0JjZHhiOE4xUGpFNXVWS2I2MU9GR1NGSmxMcTB3NDg0YkdQMWJvaw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T19:30+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
       "title": "美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPR0pTRVJtQVQ2RllIRGNZQWJ4YkZCWTZPaXVZUHpqU05US1N2UTEtTGRpTklVWHNQVjBCR09PcUtMekJ5WktqeDh4LXpHWmhNRFNlaEU2elVrbFpFV0k2Mm1hMVZZTGE4VmJscllrUjFsUUExR3pjd0pUUVl2Z3Nsak53dHUtOHpzVURwWlZicWNrTkFHZ21QbGtGeUxWZldCblNvdWtpOXRsamc2eVVuSkFia2VPV1ZSM3JtWlRKd1Y4QlJqTjNGLWhMbE1kQ0tkTGFsdEdidnJfMW9RWDJpY2ZrSl9MUE0wVkxYNFdXRnN2UkEyVXZZZDE3eTJEQVhWZ3FQbGpubjlZSmdxUHEySk1pWC1MNDA0dkE5VXZSdzFMUlFYSmdBYnlid1FVR2Q2VUhWZlhsbm5mTWNUMGtCc2R2em1LNlVrTENmWmk0ZXZlTzdJN1hEZnlzazc1TXB6ODVHbUJYVWVDMVdzR3duVjlDZkVsTGlSa21VLTh0MV9JcV9FLW1SWWJ5WHo1T1lveGwzWkZtNlBHUG1VNmUzMWdRblNJUjZKMDl5Z3V4d2p1Y3dlY3U2WjZwbkw4YnVpb205NVNSeWlzdWs0aFE?oc=5",
       "source": "Yahoo股市",
@@ -125,6 +117,14 @@
       "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQ3FYZW5FSl9COXlKdURoMFUxQTA0enhrSW1sc1FkSm1GMzlfSHdGZ0UzRjVXTnhfdkdEcVNuakJXNC1Namd3ZEpPVXZZXzR6ZmpfTGNURDRYTVJGWWdrMUpGME1iUEhZX3Z6U0N1cllLY0RpamJhSks0b19pZ1U2aFB6RkhqZGpGQTQxWTFPQVFJdGhVdGR0RndfcUYxR0FfeDZFeW1ydFlSRU4zdndtdEhOTHMwSFkwWXJHUmZZSG1jY1lVZGdHd3VUam43dE95LVNGYzdlUXQxWHE4ZFpaTXdRUDk4Z2xzaV84RFcwZ1FlR21aRDJDSmc2dzNEUzgxOU5MMVd6bXIxVGhncVZhT2xFVGhBVURIS0d6Wko4TmJCOUlKUE1wNElhMVhkSFlDT2RrTVpFdS1HY0FaczNIQWRlc0RuaHRHSTZHRUxRNUlrRFktUlJmSVNDZk0teDlpMG1QRVpEb3c?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-19T22:46+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Wall Street's New 'Chipdollar' Theory - That AI Is Fueling the Dollar - Has One Fatal Flaw - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkIzSEl6UXQ4eEtWVlJrbldYT3RlcllrNEJfUmpnN3JUT3NOaGFkSlctQl9obnMzRTh2VFZmWjRwLWh5MmV2TFA2WV80VXdSVmh0aTRNOTNNenZvMjhZeXBNTjhVeUQtM3RWSEJiNS1EM1hLVVdaOGpfR1FqVzNpN3hFNVFTZnhpc1Q0bjdVMTFVWkVnTHdURk52LU80Zw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-19T22:07+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -178,16 +178,9 @@
     }
   ],
   "oil_watch": [],
-  "anue_headlines": [
-    {
-      "title": "遭美BIS黑名單波及 智邦澄清與華運無股權關係 即刻暫停所有業務往來",
-      "url": "https://news.cnyes.com/news/id/6699326",
-      "source": "鉅亨網",
-      "published_at": "2026-12-19T19:05+08:00"
-    }
-  ],
+  "anue_headlines": [],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-20T00:59:18+08:00",
-  "checked_at": "2026-12-20T00:59:18+08:00",
-  "news_updated_at": "2026-12-20T00:59:18+08:00"
+  "updated_at": "2026-12-20T04:14:46+08:00",
+  "checked_at": "2026-12-20T04:14:46+08:00",
+  "news_updated_at": "2026-12-20T04:14:46+08:00"
 }
