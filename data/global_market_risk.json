@@ -5,15 +5,15 @@
   "risk_reasons": [],
   "ticker": [
     "全球市場正常｜費半 +8.8%｜NASDAQ +6.1%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
-    "全球市場正常｜美債10Y 4.98%｜VIX 17.4｜WTI原油 80.69美元 -0.7%（高於常態，觀察）｜布蘭特原油 87.80美元 -2.5%（高於常態，觀察）",
+    "全球市場正常｜美債10Y 4.98%｜VIX 17.4｜WTI原油 81.04美元 -0.3%（高於常態，觀察）｜布蘭特原油 88.16美元 -2.1%（高於常態，觀察）",
     "全球市場正常｜If the AI bubble bursts, choose Cloud 9—Bank of America’s Hartnett selects U.S. equity \"defensi",
     "全球市場正常｜川普堅稱台灣晶片是「中國製造」 中國3學者解讀：美對台政策重要依據",
     "全球市場正常｜川普稱「台灣晶片在中國製造」恐暗示主權？學者揭背後真實盤算",
-    "全球市場正常｜【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正",
-    "全球市場正常｜〈台股風向球〉假期前外資心態趨於休息 來回拉鋸中拚築底",
-    "全球市場正常｜黃仁勳領導地位、中國市場成變數！外媒示警輝達5大危機 台灣供應恐面臨考驗",
-    "鉅亨網｜盤中速報 - DODO大漲8.81%，報0.05美元",
-    "鉅亨網｜盤中速報 - 阿拉貢大漲9.02%，報0.1124美元"
+    "全球市場正常｜台股愛坐大怒神？摩爾謝晨彥揭行情「關鍵密碼」",
+    "全球市場正常｜〈財經週報-投資觀點〉台股短空長多 企業獲利成長成支柱",
+    "全球市場正常｜台股確立短底 AI概念股續扮主流",
+    "鉅亨網｜巴塞爾協議Ⅲ上路倒數！美英11家大型銀行資產暴增2.2兆美元 新增資金流向何處？",
+    "鉅亨網｜5年→3年！OpenAI融資壓力加劇 債權人要求縮短晶片抵押貸款期限、加快本金回收"
   ],
   "markets": {
     "US_SOX": {
@@ -68,13 +68,13 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.69,
-      "change_pct": -0.6
+      "price": 81.04,
+      "change_pct": -0.2
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.8,
-      "change_pct": -2.4
+      "price": 88.16,
+      "change_pct": -2.0
     }
   },
   "active_news": [
@@ -103,6 +103,38 @@
       "risk_score": 0
     },
     {
+      "title": "台股愛坐大怒神？摩爾謝晨彥揭行情「關鍵密碼」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQTXpuQnV2d19ydS1lN1ZZQmZ4UlJUcEJsV2NwOV9KdlZTQnZxVWt3R2xHejBOVG56eEpJZlFDYl9JeFk1ZlBkVThCUHNhbndiU1lucF9xUEZGc2EzamduQ1lxclRXSnFXU1FUV0tySnpZLWRhVkxLV2o5LThZdEFGbzFzcXdDVTdTOUdzNXMweHpMRE5LUEotZFNRU2poN0VhM3NNTmlUbDU1dUcwZHlmX0RBckFsTXZ1VGg2Q2JRWjhVdEVBdEF5TnR1U2R0ekhvUk1PQkFNZ1AzdlZDcDltZWZHbjI5NnRXWmRkbWx5dV9HbkV4aXBEekdVRFNtMHE5RmFSN3V0blQ4LWwxQWtXRE03cmgxekVqMU0xVTByYU00ZGt0cHFmdFE3Q2NjcE5yMXEyWUhDWVZFM1RrM05wcGJ3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-21T06:05+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈財經週報-投資觀點〉台股短空長多 企業獲利成長成支柱 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9GbDQ3bDJTTlduTmVjYW94ME9GQWhENkVoQVZ4bHctYnROUjZ4NUI5bVdSUU5LTmZ0c1YtOFVsb01BTHpnSVY1MHZ0cG5GU0ZFeEp1dnhEU1I?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-21T05:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股確立短底 AI概念股續扮主流 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4tX19xUll3RGtEYURacmNzVGNNdkkteWl3bkZPdkNWX0VWTVY2dGkyLUJDNjJDZk8zMUJNaC1vV0YxQ0FkcDBtY3ZuakxjZmZZYWdLajRiaTA?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-21T05:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈台股盤前要聞〉緯創再砸逾223億元擴充AI與網通產品產能、華碩施崇棠：輝達伺服器租賃對台廠影響有限 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0gRBVV95cUxOVlM2WW1MRUlSRWVsLUE5VWtYMURyVmdTSVc5UmNJanBYbGJfYzhGckpJN1pBdG5SMUQyMzUtcDhLMHE5TnZxRFBwaURJN1hpdUZUNGFsSzEyNjNKeFJHRHpkNHZzaGo5Yk9kTTk1OVhGR3A3S2tCZTRTWWtKbENnWHExSzg2bjRlMFBqa1BGLWxjRURLZW5faDlPZWRoM0Npc3RabjJkSGVCeDA5Z2YtYXY3UXJZQ0R5SUlPR0hCNzdZLTJlVDNSYlpubTJMTjRfX2F2Uno2eU0xdUlVRHFLdldoenNzbDZSZmJGQ2VFVjF0eWw1ZUNId3pHanIxTWl4dGl6d3hFQUFKQjhXbUZFeTNmS1ltaUZTdkZMNmF4UEFTT3lUZ013TzNGNUJaMHh3VUxjOVY3V0NqbkZTNldzb2cxX0JJRDRPUWNjSDJtbm52bU9OQ3pQUmhlc2ExY0k3aU9vS0h1TnhBOUNwNl9mWFhhazhJT3o0d2NwNUxwTWlSQ2t0ejZYa2J4YXdSTTZhTnFpNnJRd3ptYjdvRXFrcE9UdnhWU1MyZ2JjR0hnbTM1MExIUjZpT0EyQ3AtR1g4YnRLd1JpNDlQWWVTZ3dWSEwtTWh6MkMyZlcydFR2VjRqR3pjWUd5enM0eVZreHE2MXI5RnNwbFJzZzljdGVMRlJONjBmVTBPamlNZ21Fbjl1TVlfSWV1Z3hnejdob2xfWFoyUEdGNldiM1RCYkdWM0RzdGdwZVI0RTZUX05wWWhpWTNzZm9SVWhrOHRoYjNZSHc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-21T05:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "【2026-12-21】《商傳媒｜美財經一週大事》高利率拆穿AI神話 美股反彈難掩估值修正 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdDlVOVFTbFBRWmUzMzlGdVZCSk1XUWNKNTYxM0VOOUhsMEprUGt1ZE93T2tGZnBBdE1kUndxRVNKd2Z3aURHd3ZXWE1oeXUtUHgycU1GdnZiV3hzTFIwaWcwcVFFUFdzVXBQN0Q1RGxYUWM5LVRDSjZER1NOa0pkV3lYeTFfUkkySDJrSUhOR1l4Q1h3eUJXaUgzb05xUWxkMXVqd3dJSnRqck53YzM5WkJvMA?oc=5",
       "source": "Yahoo股市",
@@ -127,22 +159,6 @@
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-20T20:58+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電砸226億美元德州設廠 外媒揭「最大隱憂」 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxONnl1OUN0clhMeWkzbEhkNUh6ZTVJeWw4dVFFdlA5T2hNd2FUSFE3UGN3dllaeTFJOGVUOGw3TFppWXRpeERST29jcDZHTFRLYlplUGdNU1ZBLUx2azlRdEFucHc1LWI3bjNhRDI4MWJLU0pCSThPQ3N6WnMtcGk3UkxJMGlaeEZaRk9kRWhkT0gtbUVERDJHSUY1LXVDb2RYR3gzSGhOUGNJZE1pbE1aUUhOdDh5S1RUdTBtaXl6S1YxTUlOLVk3RVZaSUtpWTZ6cFAyTVZGM3p3djFpdmgzLU1QSzFfbEZTUElIclpwVlNMbnZiRXJXdVJFNDhBa0dLWkRjMTNoUWNhbmhNNFdpcGdSWGVVWGt0bGFqT1M5N2Q4ellnMzhqYTVnT0w4OVdEQXlB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-20T20:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
       "title": "00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題 - 永豐金證券",
       "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMXVRLTkyclpOZ0FQaGxTOEtYNkhzLVpuZHE5T1V6ZExtWEczTWlwNnVTQ1FmVzlPV2RhNk1oNjV0RUNwZVNpOWZiVXM2RjNZVm5QSHAwVnpzYWl0QTVCWi1xbUJTdUVON2xGOTFjQTh4NUpZY1dLY0lMRE04T0dSZmdRRUhsdzJ2Um5DWVVaRnlvZ3Z5OG1zc19WaEM1RGExb3FKZWdPTGIwa09tWVpqSW93blVXSGZmV0RLZVRTR0VLQ1lURm5fTURFN0hXNlJFMThvV3c0b0JkVUpQUnRSNmZvZlRaTDAzUWU4UVFzaHhjbzJGVTdVR1dUNEhUallqeVRQejlUYUR2ajFrMkJMQ0k5Uk1DcjFvQ2lsREh1MWxEcFQ2U250R3M1ZlotMTE4X0llNkpkcjVjU29XbVZEb25iWW9NWk8xYl9IN3NLYnkzMXlhSlBWSjlOWlRFSFBSbThFdVdqVU9qVUtPRDhBUUc3N3RUeDZpMjJBZWlzeTB6OFZqemtBUWhBeFUtbEtreUhEaEg2YUFrN1pmSlNWVW1CY1JycVNBVkRzZFdZaHlHcjFpSDh3aWF3?oc=5",
       "source": "永豐金證券",
@@ -157,41 +173,25 @@
       "published_at": "2026-12-20T19:47+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "台積電在內！策略師點名看好3檔股票 「這幾類股」列減碼注意了 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvcm5sT1A3eWRlS1I1ODQyWEVGbGFKN0hhQjByYV9DYjVNeG1kUkQ1MkxaVklwN1BZTkpBSWdobkoyNTY0TmRsNUlMc3VvMVZFalBLdGlHMkNMTkdwMVo00gFkQVVfeXFMTkFVR25QZFlseTkyWmJiMkR2V3MtV0tOUG9CMEFCN0hvN05mMGNxY3JTVWJpTHlGLXBLTWlaeFhuSkpHMHAtRUF3dnhZRWI0UGZuMGJsby1uNWRGaGhUclFsSmFpbA?oc=5",
-      "source": "自由財經",
-      "published_at": "2026-12-20T18:19+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股三溫暖震撼教育！他12月急喊清倉「再也不碰股票」 阮慕驊籲：控制情緒才能走得長久 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMihwRBVV95cUxPZmhvNzFiMVVDcVFKSmFfNUxFV0FEckpCeTR0VmRPNm5MRmpzVDRSWmlQSHpJWHhRR3lINm5zZTd2eWw2Rm5YSUNKSmdFX1ljdmZYbFhmQ2ZnNnRXYmpDak9WWEtNN2lzZkRIZng0MTNmc3JUdUZZTGNzdGpSZU1oY1VBZTctemNSZjJfNlRvUjNfaTkzX0xHZ1F5ZndpQlQwRk43WWNPcXppLVF2bFotSFBwbW9nSXFsbFY0T0ZhM2ZqWk5OeU8tSGhDT3ZOWTRMTFJtM0lUVzFZLUdFX05zVW1sTEwwNWFSTzJNV2RuNmF3NjhGakxxSVNIeDQxQ1V1eXV3U0ZiSzhHN00zcGVCeGpIR0MzNEhKM0NuNzFUTEVsWkFXS1FKN3BreXVjcnFfQmh5YlNIRVhIZm92TkF6UUJldU1ETWFPMHJ2UEZfLWZmMFZEamRMb0JtTTE2ZkhMV0h4Y0VERUhpQmVoRXdaWDVQSUdHOE93WVdDbzZXR0JVQ3kwS2MyTnpKRDVwYkV0T2hMUWNLbWpUdzFsYmNLUHBKS0d2SGhISjR1dXZoWlZvZkVoM056anVKaVhxd0V2RmFWODV4RENkWkwycm54Z0ZTeEVwaEFENkxTRzB5U1gtVnQ4MFlPV0VUOElHRGpTRV9rWWNqV0dYZ0I4NHgwTjBmZWt6RE0?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-20T17:15+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "盤中速報 - DODO大漲8.81%，報0.05美元",
-      "url": "https://news.cnyes.com/news/id/6699873",
+      "title": "巴塞爾協議Ⅲ上路倒數！美英11家大型銀行資產暴增2.2兆美元 新增資金流向何處？",
+      "url": "https://news.cnyes.com/news/id/6699804",
       "source": "鉅亨網",
-      "published_at": "2026-12-21T02:50+08:00"
+      "published_at": "2026-12-21T07:20+08:00"
     },
     {
-      "title": "盤中速報 - 阿拉貢大漲9.02%，報0.1124美元",
-      "url": "https://news.cnyes.com/news/id/6699872",
+      "title": "5年→3年！OpenAI融資壓力加劇 債權人要求縮短晶片抵押貸款期限、加快本金回收",
+      "url": "https://news.cnyes.com/news/id/6699803",
       "source": "鉅亨網",
-      "published_at": "2026-12-21T01:50+08:00"
+      "published_at": "2026-12-21T06:20+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-21T03:18:44+08:00",
-  "checked_at": "2026-12-21T03:18:44+08:00",
-  "news_updated_at": "2026-12-21T03:18:44+08:00"
+  "updated_at": "2026-12-21T07:29:57+08:00",
+  "checked_at": "2026-12-21T07:29:57+08:00",
+  "news_updated_at": "2026-12-21T07:29:57+08:00"
 }
