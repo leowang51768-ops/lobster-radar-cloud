@@ -1,21 +1,19 @@
 {
   "schema": 1,
-  "risk_level": "red",
-  "risk_score": 3,
-  "risk_reasons": [
-    "出現重大風險新聞"
-  ],
+  "risk_level": "green",
+  "risk_score": 0,
+  "risk_reasons": [],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +8.8%｜NASDAQ +6.1%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
-    "⚠ 全球市場風險｜美債10Y 4.98%｜VIX 17.4｜WTI原油 80.69美元 -1.0%（高於常態，觀察）｜布蘭特原油 87.80美元 -2.1%（高於常態，觀察）",
-    "⚠ 全球市場風險｜The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to ",
-    "⚠ 全球市場風險｜新ETF開募！中信台灣聚焦主押AI供應鏈ROE選股邏輯一次看00907永豐優息存股12月23日除息美國12月23日五大數據登場升息後PCE走向決定美股方向中油宣布汽柴油維持原價｜投資早知道",
-    "⚠ 全球市場風險｜美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列",
-    "⚠ 全球市場風險｜陳建全:台股最壞時刻過去了｜財經週日趴 12/20 精華",
-    "⚠ 全球市場風險｜台股鬼故事變多時，指數就可能超跌！富邦投顧喊明年上 5 萬 5，怎麼選股一表看",
-    "⚠ 全球市場風險｜台股上週谷底大反攻！國家隊灑近14億搶進高股息「這檔」 反手再捲0050破2.4萬張",
-    "鉅亨網｜台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪",
-    "鉅亨網｜代理式AI引爆上行流量飆升 台網通廠啟碁、中磊、智易大咬北美電信與雲端商機"
+    "全球市場正常｜費半 +8.8%｜NASDAQ +6.1%｜日經225 +1.2%｜KOSPI +2.2%｜台股加權 +0.4%｜恆生 +0.2%",
+    "全球市場正常｜美債10Y 4.98%｜VIX 17.4｜WTI原油 80.69美元 -0.7%（高於常態，觀察）｜布蘭特原油 87.80美元 -2.5%（高於常態，觀察）",
+    "全球市場正常｜全是一場烏龍！美出口管制風波驚見智邦英文名 公司晚間急發重訊澄清",
+    "全球市場正常｜川普稱「台灣晶片在中國製造」恐暗示主權？學者揭背後真實盤算",
+    "全球市場正常｜「一槍未發送給共產黨！」川普喊晶片是中國、台灣製造連美記者都看不下去華府研究員：這是判台灣死刑",
+    "全球市場正常｜台股破底翻確立短底 AI概念股續扮主流",
+    "全球市場正常｜台積電德州設廠 股票該進場還是等等？外媒直言「最大隱憂」全說了",
+    "全球市場正常｜台股連三紅 主動式ETF發威漲幅逾8％",
+    "鉅亨網｜華誼兄弟股價跌破1元人民幣陷退市危機！市值剩24億、黎瑞剛接手能救昔日影視巨頭？",
+    "鉅亨網｜日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI"
   ],
   "markets": {
     "US_SOX": {
@@ -71,38 +69,62 @@
     "WTI_OIL": {
       "label": "WTI原油",
       "price": 80.69,
-      "change_pct": -1.0
+      "change_pct": -0.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
       "price": 87.8,
-      "change_pct": -2.0
+      "change_pct": -2.4
     }
   },
   "active_news": [
     {
-      "title": "The stronger the \"Santa Claus rally\" in U.S. stocks, the more likely the Federal Reserve is to raise rates in January? Goldman Sachs warns: four major pillars supporting the market surge will withdraw simultaneously in early January. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHpYaGZ2YzhwcUpRVlRmV0w4VjZTcnZ6SHZ0WVpnd1lPbE50aTdXZlNSeGNzYnI2WXlWME1XMVVpWllIbEJyMVZIcU9sM2JuYkhNV1k1OHIwT2RnNnJ6NGg1ME9zbmpQSzhlLWdzLUt2aEo2M0xVa044NzFMRzh4X3JDSWlyQmVYT1RqZS0tbUtYV1pLWGl2eGRB?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-19T14:18+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "新ETF開募！中信台灣聚焦主押AI供應鏈ROE選股邏輯一次看00907永豐優息存股12月23日除息美國12月23日五大數據登場升息後PCE走向決定美股方向中油宣布汽柴油維持原價｜投資早知道 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiygdBVV95cUxNWmpCQmhtdTdhOW5nT2psTmR1TW1RSHdFb0FaUHhwSi1qcjR3QVpjVVRLbEo0ekJUNF9BS3JrRmcya2QzcUozRDFMTTFXc3l1YTdyMENVcDhRZ08zXzFVZmFLR2RoRUpIUzl1OGlTRk4zVjJNQzBlc19XZmNBdGhxMVJWSjZrU2JKbXVuM2lpdHFPYjl3YjYxV3k4YXJ2d0VneDhkTlRNbFQzV2lkS2Zra3E4cG5QV0J0WXN4M2UtdU5vYmNjUmZYWV9CNm1rTmUyNV94TEhtemtrYlJUSXhYTmxWSjRzNTRHMHdScno5RDd4Nzl2X3ZJaGFsRzJjeWIyMkpWejNUYkgyd2xRcXhrN1drWmlxb3BpVUF4ZWtKb0VSNGxPdzV6V0swYlFiLUNmdG0wenBwZjRwbVN6anRRbUNlbU1FTEZXQVJ1djZZT0lvUEZsM2x1dUdtal9yeGNyWXBlQ0FvN2J6Sl92TGgzdjNuVTRfRUpOQTJ2MlhJRGNta0YyMXFMUzhRWUFrVmxNZmZIMG1ia3E5d1QxUVg3MzN4WUtYVUV3dFNucDFSdEs2Tl9scmwxbnZ3RWJfajJhZTZ4RVpqaVdRQlJKSGl2V21ldk5aSUJSbFZ5R0tmcnFReFhtWGp0N19tTm9WQ1U0N3hXR21XN3dYNVJxdFZNLVdyX2JEdnpDNFQ5cDZDdnBFVXdQX1BDdTdhdzdiWFVkd25tanFOV3Y0QkFzNW9ZSm5tQWgwMDZ4ekNIdE5WQmhrY21acGNlQmlWUUZVUHRTOXNVMUN6amdpbjVPMndrei1ZblNaWi12T0dPbUt1cVNVMEN6cVJGUEZNM3d6SzBMUWVHQjk1RFBtQWt2ZzZLbEdyOFhFbHVEczBRMjg2VHFoM0ZEVDVhem1TeXBmR2hMZWVXNmdBUHppNGZpd20yRDBTemxkRlRHQTNVVEYteEY3RFdrZTh2S2gzNlAtZGlDMDRPWHBKWUdSZ05rb3JrZjIwdzlWdGQyRWRMdjNUUjdGZ1BFdllZU3REMTdYWGZyU0I0aGZVdHdhMXdHb2x4eWN0NS1zbnFibzAxcV9wdHg1WWM2bTN4czJPWGcyMW5DOUJ4UmRyaFNxX2FwSWlXRWZPUC1RQkF5RHUtWmQ5d1NtOWNwY3ZsUDZnZHNPdHRiQmhneTFlczN6RmV5N1cwdGQ5dnRGa2swMm1kaHFKZlFXQTZiSTg3ZmNyV0JqR3g4a3FtbjFpXy1abi1qQzdYdlNtdlBjVDJtWG9CZ2J0NnhQUmRIWmRuY3lB?oc=5",
+      "title": "全是一場烏龍！美出口管制風波驚見智邦英文名 公司晚間急發重訊澄清 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiuwNBVV95cUxPbGpQMFEyWUtaSlE0V3VJUW1ldnlIVC1fcGZCcHl2SnhGbV9wakZxRi1ENDg4dDdJV1ZRNW1zaGdCaFYyMUV6OWRENEFBUGhoaGNsUDhpRVBDRlJuZndla1pKZnFEWXMwaUgzdlVwcW10dmFfYmV3S3RBRW0wNXItaFpGamJpbmxuSTZPVUZZVGVFRnlXc2J3NVNZSkZBTU9fTGxSNGZXZzZtQ01MVE1QdnNORUJVZGtZOEU2YmFZVXFwNVNNVHZOc3JIcVozZzhFQ0Q3RjJlYVRBWW1LSG9sRVAtQmlkOEx4TmlFTWpaU1NZOTd3b2s0VEpoLU5yX0haMVNIbGFQamJmOWpZeHhIOVBJT1pXd1pJQ0duUXN4RE92NFJOanlPb2ozVExWcVlyZE1EV3hMWjJlVDFwbUN3ejVCeWl2Qm1FWmdYT3V2bnMzT1RMTTRlR1JHakRsbmE5NUxWSl9UT2poY1RmN1ZEUzN6bHB4Qy1fZ0ppdU5OU2N4UlVxZmdCQ243ek0xNHp2a1ZVa0JjZHhiOE4xUGpFNXVWS2I2MU9GR1NGSmxMcTB3NDg0YkdQMWJvaw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-20T00:34+08:00",
+      "published_at": "2026-12-19T19:30+08:00",
       "importance": 4,
       "risk_score": 2
     },
     {
-      "title": "美商務部新增47個出口管制黑名單！台灣10企業、2個人上榜 Megaspeed印尼分部也入列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizgNBVV95cUxPR0pTRVJtQVQ2RllIRGNZQWJ4YkZCWTZPaXVZUHpqU05US1N2UTEtTGRpTklVWHNQVjBCR09PcUtMekJ5WktqeDh4LXpHWmhNRFNlaEU2elVrbFpFV0k2Mm1hMVZZTGE4VmJscllrUjFsUUExR3pjd0pUUVl2Z3Nsak53dHUtOHpzVURwWlZicWNrTkFHZ21QbGtGeUxWZldCblNvdWtpOXRsamc2eVVuSkFia2VPV1ZSM3JtWlRKd1Y4QlJqTjNGLWhMbE1kQ0tkTGFsdEdidnJfMW9RWDJpY2ZrSl9MUE0wVkxYNFdXRnN2UkEyVXZZZDE3eTJEQVhWZ3FQbGpubjlZSmdxUHEySk1pWC1MNDA0dkE5VXZSdzFMUlFYSmdBYnlid1FVR2Q2VUhWZlhsbm5mTWNUMGtCc2R2em1LNlVrTENmWmk0ZXZlTzdJN1hEZnlzazc1TXB6ODVHbUJYVWVDMVdzR3duVjlDZkVsTGlSa21VLTh0MV9JcV9FLW1SWWJ5WHo1T1lveGwzWkZtNlBHUG1VNmUzMWdRblNJUjZKMDl5Z3V4d2p1Y3dlY3U2WjZwbkw4YnVpb205NVNSeWlzdWs0aFE?oc=5",
+      "title": "川普稱「台灣晶片在中國製造」恐暗示主權？學者揭背後真實盤算 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxNV21YTzJ0QWNGMFJuTGtfbWV6bGowSFV1S1U3QXlXMXlZenhrcm9KVlBqVTBnOVpZSEU1WjI5bWN4SnozYnI5a2JzUS1UTUZRY3FhalFjWjFya1piRkxNd3NFQ2RNNllDQVVsZmxBQk00amtaWmdJeU00aVVXUWg5LWN0TkIwVmZ3YmE0aHVjNTNjQzZnOVJoZGt5LVZfWDdXaFpQMmRoOV9yRDFxRjhSNTY3Tlh2WElIOFJUX0xzNTlObGtJNlFNZFlhTEw0dThCRUV5UGpScVV6alZNZjZDMEk0N3Z6NGoyOFE2MGtjd2NMa3BwLW1SX0hacjRzQUdsUnZIdkItSGZrT3g2ZkxMcmRrRm1mRVJnVHFpX3NWV0dGOGY1VC1rVEdCamtkUHBTcnAyc2tvUGRXMzhVT2pqTjJ5V2EzTDNralF1eTBWNUdKZEdiVVFieTRGSlhJX0NvSTV5Wmg3aFFMYzA3UmhlelJZNXlGcEZ4aDVQYVZfTmw5MDItYzA2TjVJTTBRbW5oV2FvSGlkOA?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-19T10:43+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "published_at": "2026-12-20T10:34+08:00",
+      "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "「一槍未發送給共產黨！」川普喊晶片是中國、台灣製造連美記者都看不下去華府研究員：這是判台灣死刑 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizARBVV95cUxPeHp0cS1qYlp3dVVVUW80dTVjNldkekhERGRPcDVxUUpMdFdiUzN4V0JsdjVIVDJnWTM1MTR4SUl6OEQyVHlra1RpeGx6QW52encxc1hlaklXQmxPQjJ1Q19uNGZscVI4Tm92clBIbk9JcGl0NHN3X24xbXNTdnJ4c29oaFRPN3Y1OGdSNTY4UW5ZSERVZWF3NUFpS1piX2pnR1ZIMjRFcHUwT2VjS0IwdWZpYVFoeWNPRjI4aGF1LVRPZDZnZkFENFhzeURuX1dYMnNIS0R2WUlLQVNxbkJGbTlnYXItNngyMmx6M1hTSUdoR0VGbWNxeEppVGZCeXNOOE1heVZrbEhSbl9jYmNqM2NuZ2NMQ1cwNlQwTXNIZFVUbmN5VlJsRm9mMWVrV3hxT2xNaW0xXzJaLUIwN1E4ZVlySHp2b3JCYTdnQWxvTlVtUEVlR0ZqYm5ZWm9IUmd5MTI5VUd2b05wR0JPXzZSdU4wcHpPZktwUGFIUXU5aWJXdDJMSE9POTRrTkFaTTlCMXpqclQ4N1FTZUpUS3ZZcEdMX3JNZUlXcjZQMVo1UElkd3g0UzFVRW1wUmpxVTBHRmlRUHNtbzhWQ2xyLUlROWthQXJ2cnlrVjV2YjNKSE9PQWN6RExRSkhIdi1oc25QUTAxWXBJclJ4WU55emVYTHJyYzB1OGM1MV82S2I3b3pOM0RwMXBJRlZWdTF5RVRzeUNGWDJkcUxnOGFPTzNDYnFVLXJjZXUzWFIxYkpiQjAycEk5RHdXMmZYZ1A?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-20T09:30+08:00",
+      "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "台股破底翻確立短底 AI概念股續扮主流 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZVmt0c0FRdXpKTTl1NWZRMXlrUVFPc09fODk3NnFGbDE2TXNraUNLTHh3X0RJWm9jMXdsTFozTnZyWnlWT1BRMTlfeGc1THE1RDVHeDJRS08?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-20T15:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電德州設廠 股票該進場還是等等？外媒直言「最大隱憂」全說了 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyR0tPdENIMk1nZTFuTm9DYnN0b3ZwWTdXTmUtcnc0MUJBRlVQeUl1NnFmbUp5Nm9sRHdad294S1NtWEhrLTZRbTJVaVpzLVA3WXF3RE5udVUzZHVQdGpr0gFkQVVfeXFMTk5BSUdEMnJZTHFMdE8zaGZmNTdHU3EwUWxzbExKZVI3bWtWTlhwY3VxSUZuZDk0MlZ3aUJVS2ZZRWR1NVc0ZDBrVWVrTjEzWjc5b05fSEdjajZaTk5hWURLeEpTaQ?oc=5",
+      "source": "自由財經",
+      "published_at": "2026-12-20T13:15+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股連三紅 主動式ETF發威漲幅逾8％ - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KVHRDMjBGcnhsdWo1RkVSNlJDWEpZaHZlOFpEWUgxTWMwajd6Ny1JMEtRN0RqY2s3TjNITlpRNXdzU3VtcExwLTVxeC1JMmkwaHJ5X2dlQXg?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-20T12:22+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "陳建全:台股最壞時刻過去了｜財經週日趴 12/20 精華 - 民視新聞網",
@@ -121,10 +143,18 @@
       "risk_score": 0
     },
     {
-      "title": "台股上週谷底大反攻！國家隊灑近14億搶進高股息「這檔」 反手再捲0050破2.4萬張 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxOaF9FV3hwNHQ4eFhrSVZETHhvQnNIbWtQWHp4VUVwb0Q5WGRUR3JVWEM5dkV4RV9XdHBBSktjZlFKSUlrMUtqaTBaZERCVng4VzNReml1VjM3eG04b2hFblM2M1FGY3g2TDVOc1VxdkM3UzVqMVZrM0U5OWJUVXBONnRqUDA1WmloOFJZd3JfYmVOYmlPTmg5UWdXRExyX2hUV1dnQjJhNEdrVWFxV05tNVhUR0c1cGZ2Nnh2OHVCMmY3Nk5TdUtVNlJoWVFRM0hKV2VwWU1Fd2d2TktPRk13WFFOOC1ycExCdFI0aWVGVENvbVZyeWo3Q3ppMl94Ym1rclp6dU5jMVhWRWRWeFdRVjRXSVZpNFU3VTdWMFNzYmwtRk9LTXJ0emRYMWJseHFEbXdHMk9rQk84WWUzTHZVd29IY1JZS2J4bDNfSUtDUHUtVko0bWk4LURjVTc0WG5xWU1DZnpIVTI4Y0MxRUxyU1pGUFNuYzUtVHk4SFUwN18tTUlrOGw2ckpjNnlCSlJiTEhtLV9rd3BDMWZjU2dUSmhNTjhtSEVaeHBkaUk4SFZEV3V3MGF6QUtPb0lTc0VrLTRGR0s3UQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-20T07:00+08:00",
+      "title": "投顧：台股技術面易震盪 本週看3萬7至4萬點 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DQ2hISUYydlYxYUItaTFpUTc2NFRmX1N2bWloOEw0ZzAzMlRuVXRjS0xCRkpCZW1ZNzV1b0YwV3ZQTXhQTFNtSGFnVWpaaXZEeUZGMERROUxGZUd1MUY00gFkQVVfeXFMT2NITFM0UjlHYmV6N25YRW5iT0JYRkZsUkh1SVo1b1ZmV2FpZGhSeFBjUHNMSE5ybGo0a3VRWE1Xakl4dXA2aVdkYVcxdkRNc21JTEo0blE3cXdZT1VWN25tVEZoZg?oc=5",
+      "source": "自由財經",
+      "published_at": "2026-12-20T07:25+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股進入「嚴重超跌區」投信：現在逢低布局良機 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ieG45a3VaaGoxMnNaRHExUVlZb29NWGw2X0FpWjlFcVNESXNYdWNaZ3NqeDlGVzJCNTQwTmU5RTN6WDlSUU5tZmpES3p6SXhRbFJjWXA2d2ZVbGo3MTVj0gFkQVVfeXFMUGlKbk5RcEVzamNrVDBIa2pvd0ROWDFvQ25kekMySG5YS3cxdlpfVjAtXy1zWktaMHFYV2pZTmlSTUFEMU5EUVV5VWJVVERGaE9paEtrWEpnNzVoc2dlUllDYjNnZA?oc=5",
+      "source": "自由財經",
+      "published_at": "2026-12-20T07:25+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -143,57 +173,25 @@
       "published_at": "2026-12-19T22:46+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "台股狂跌動搖AI投資信心！外媒示警募資潮恐踩煞車 揭2027年三大隱憂 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiqgNBVV95cUxOZUtWNWQ0eTA0d2RybEg3M3FBZ2E1MHBwVVFfa1QyaU5ONWNXM0s3bzhQM1hzVFZmQVJxd202Yk9tYS1Qa0dhWjVBVDl6d29IQU04QkI3Y05kZ3RCdTI5V1ZGbThyaTFselpTLXlIUDJFd0ZWQkFMc0xjVUV4TEZlLWttU3FoQ2hyZUtiTF9MYWNxY3F5Q0ZCUUN0aXlhLXFDNzlfQy1hY2pSNWsyUE5ydTJ0T3M2S0EyT250XzktSU1rOVhyTjBzenJoWVNmMXFwSG9mRVAwbHIzWUY2Vmp2NHBUVk5hQVpOMG1BNEtQQ25ucmJoUE9ycC1ScHAwck9aam1OTkRfU0IzNW5ZZlAxQkFyeWYyVlQxYk9XMEltMUkzSTU0S2lIX0NFWW9PYjM2blNvTzZjejBxbWdENE95Ums1M0lwUkRKOHdFRjJfRDVGc3RCd0dnYzdTdHVrdTgxZ0hjSk1WTmtSUDVYaS1QcHVqcEdIVGdjcHlDTndjTjFtTXdScWtCOGpsVXpfLXltMzJCTEpUWDJzbE1mVVg1RTdQaVhYYkNCR2c?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T22:30+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Wall Street's New 'Chipdollar' Theory - That AI Is Fueling the Dollar - Has One Fatal Flaw - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRkIzSEl6UXQ4eEtWVlJrbldYT3RlcllrNEJfUmpnN3JUT3NOaGFkSlctQl9obnMzRTh2VFZmWjRwLWh5MmV2TFA2WV80VXdSVmh0aTRNOTNNenZvMjhZeXBNTjhVeUQtM3RWSEJiNS1EM1hLVVdaOGpfR1FqVzNpN3hFNVFTZnhpc1Q0bjdVMTFVWkVnTHdURk52LU80Zw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-19T22:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQbjRLWmlWYUM5bEtXZDB1d01xVlZfd3RibVRqMEl2NHYzM3pXZVYtNzAwLW5EME1oNGZVSXBQRkxTRXRCMEdPYjZxRXFQclllTHdWdmgxZEdRWkk4QVU0YU9FZ0thbk9DTGxJcS1PX3ZfZGJPVzRHZkJIU3ZJTHRWLU9mZUxtcnlHUHc1SFgwQ0hiQzVVZEU3Mk1BOUsyZUt5M01FMzdCSTM0VnV6S0YzMDJDZXFEcDZlWHNQNHJybW1Vc2U1Q0ZtUHoxVmNsSXlCZjZleHZneGlaVVlKZ05QT0hXVFpYTU8wUlBsUUY1alQ4dHlaN29HWWhGZUw2TVh5dUl0Wnk3MnhTSXdSQlJkb2RnYmw3TU9xVzdLU3l1ZTIta1V2Um1CbElNLUJfNWlHaUlReVVUNXFfWVBNX2hoTkRzNWhGYzNhMlphZDNWM1VBTktFRHNjNndZV0lLQ0ltQVotLWtHdHpmSnY3dU1qdGRzV2VUN2E0eVBGOFM4dDN1aXpkaVVQZG9vOWQxVG5WR2xyZkpFVUVqUWFmWHNCYk1jVk84RnB6WndnOGU5elo1dVdFSDln?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T19:40+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "睽違半年重返台灣50！投信單週砸61.6億元掃進「它」10.5萬張 聯電、華邦電也進押寶名單 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNNXAwXy01aFktMVVyU3BBbWhQUkx2ajAybl9KbU4wNDdWNzg0YnMyNzFXbDdrWVo5bE9YT2NDSmYzU1h4cTFBWDJjMThXNmQ5dU5IRlJCYXR5eFVOT2NiT0VsRWdCWHAyd1lsNk1sM3dZOV9WTXVwQTFlRXBJalN2ZXVZYU5kSnMydkJ4d3BfVzFnbG5mT25UVzRDa1NBa3dmTEV2cnBQaTNIa2xCU1lscHl1WEtLUFk2RXlOdVZmQ1Z3bVNGZW0wTXlBMlRDcXRaLUlHXzBINEloZHMwaGphbzI0TzI1MktIWnIwSDBKeVFJR0dUdlhCRnFlLXVNY0VzenBEaWlKWUZTaURVc3VDSGRwVkdoTHdERUhIU1BtdG40T3pVUTRKak5xMDdYNmpsMjJ2Y0ZQVVZOby1zMk1qUTl3?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-19T19:10+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "台股轉向基本面檢驗切忌追高 法人：鎖定一線科技股 農曆年前防震盪",
-      "url": "https://news.cnyes.com/news/id/6698803",
+      "title": "華誼兄弟股價跌破1元人民幣陷退市危機！市值剩24億、黎瑞剛接手能救昔日影視巨頭？",
+      "url": "https://news.cnyes.com/news/id/6699604",
       "source": "鉅亨網",
-      "published_at": "2026-12-20T09:10+08:00"
+      "published_at": "2026-12-20T15:10+08:00"
     },
     {
-      "title": "代理式AI引爆上行流量飆升 台網通廠啟碁、中磊、智易大咬北美電信與雲端商機",
-      "url": "https://news.cnyes.com/news/id/6698723",
+      "title": "日元貶、升息雙引擎！日本企業獲利大爆發 富達點名4大產業接棒AI",
+      "url": "https://news.cnyes.com/news/id/6699597",
       "source": "鉅亨網",
-      "published_at": "2026-12-20T08:30+08:00"
+      "published_at": "2026-12-20T12:32+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-20T09:53:46+08:00",
-  "checked_at": "2026-12-20T09:53:46+08:00",
-  "news_updated_at": "2026-12-20T09:53:46+08:00"
+  "updated_at": "2026-12-20T16:03:39+08:00",
+  "checked_at": "2026-12-20T16:03:39+08:00",
+  "news_updated_at": "2026-12-20T16:03:39+08:00"
 }
