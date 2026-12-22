@@ -1,21 +1,22 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 3,
+  "risk_score": 5,
   "risk_reasons": [
+    "台股明顯下跌",
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -0.5%｜NASDAQ +2.5%｜日經225 -0.0%｜KOSPI +1.0%｜台股加權 -0.9%｜恆生 +1.2%",
-    "⚠ 全球市場風險｜美債10Y 5.01%｜VIX 17.0｜WTI原油 81.23美元 -0.5%（高於常態，觀察）｜布蘭特原油 88.19美元 -0.5%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜WTI原油走勢：區域航運風險蔓延至紅海，油價終結連續七週下跌",
+    "⚠ 全球市場風險｜費半 -0.5%｜NASDAQ +2.5%｜日經225 -0.7%｜KOSPI +0.5%｜台股加權 -2.2%｜恆生 +1.0%",
+    "⚠ 全球市場風險｜美債10Y 5.01%｜VIX 17.7｜WTI原油 82.48美元 +0.7%（高於常態，觀察）｜布蘭特原油 89.50美元 -1.2%（高於常態，觀察）",
+    "⚠ 全球市場風險｜Hong Kong Stock Market Movers | Harbin Electric (01133) Surges Over 5% as National Nuclear Powe",
     "⚠ 全球市場風險｜SpaceX Starship Attempts Dual Catch with Single Tower; Kansas Declares Emergency Due to Cyberat",
-    "⚠ 全球市場風險｜Futu Futures Daily Report | The U.S. Dollar Index has risen for eight consecutive weeks, contin",
     "⚠ 全球市場風險｜\"The Software Apocalypse Storm\" May Be Back! AI Is Aggressively Eating Into Software Budgets, a",
     "⚠ 全球市場風險｜Is the global crude oil pricing logic changing? Goldman Sachs questions the 2027 \"oversupply gl",
-    "⚠ 全球市場風險｜Japan, South Korea Stocks Close Higher; Kospi Gains 2.72%, Nikkei Rises 1.58%, Samsung Jumps Ov",
-    "鉅亨網｜馬斯克點贊、李飛飛力薦必讀！矽谷大佬Elad Gil預言：2027年AI迎十倍加速 99%人類留在兩年前",
-    "鉅亨網｜兆元外貿來了！CRIF估2027年「百花齊放」出口飆近2成 曝4大傳產輪動關鍵"
+    "⚠ 全球市場風險｜Asian stocks slide as concerns about export restrictions on US chips hit tech shares",
+    "⚠ 全球市場風險｜The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America a",
+    "鉅亨網｜山太士預計1月轉上櫃 抗翹曲平衡膜明年放量、產能翻倍",
+    "鉅亨網｜輝達中國生意遇亂流！英特爾趁勢搶客 220億美元AI晶片商機浮現"
   ],
   "markets": {
     "US_SOX": {
@@ -40,28 +41,28 @@
     },
     "VIX": {
       "label": "VIX",
-      "price": 17.0,
-      "change_pct": -2.2
+      "price": 17.71,
+      "change_pct": 4.2
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 61427.36,
-      "change_pct": 0.0
+      "price": 61013.6,
+      "change_pct": -0.6
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5201.16,
-      "change_pct": 1.0
+      "price": 5173.41,
+      "change_pct": 0.4
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 39161.13,
-      "change_pct": -1.0
+      "price": 38667.49,
+      "change_pct": -2.2
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22282.13,
-      "change_pct": 1.2
+      "price": 22230.68,
+      "change_pct": 1.0
     },
     "US10Y": {
       "label": "美債10年殖利率",
@@ -70,29 +71,29 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 81.23,
-      "change_pct": -0.6
+      "price": 82.48,
+      "change_pct": 0.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.19,
-      "change_pct": -0.4
+      "price": 89.5,
+      "change_pct": -1.2
     }
   },
   "active_news": [
+    {
+      "title": "Hong Kong Stock Market Movers | Harbin Electric (01133) Surges Over 5% as National Nuclear Power Zero-Carbon Certificates to Be Issued Starting Next Year; Institutions Cite Excessive Recent Correction and Attractive Risk-Reward Profile - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPR2R2Wm8taWt2NGw2T1lyM2ItNlBfRFRLRk0yQ090bEwtbFhaOTctcl9ZRGcwZHFVUjdXU0RCalVIR1htTFhCVVZsdXNrZTZmQkJieW94eWpNRGo4TEE5anNNVy02MjlEeTB0SmptZDd6S0UxQUJhNDFMQVdieHVjaWFBM3dmdWFwSjhZNERBNHc0WXM1NFBBeUZYV0p3TlhwUkJ0LWhYU3RDQQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-22T13:46+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
     {
       "title": "SpaceX Starship Attempts Dual Catch with Single Tower; Kansas Declares Emergency Due to Cyberattack | Global Markets - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWVhtN09wUFVTUUJicFhDZHRDZG1PY1M4SHdyQ0pwekljZ3NlZzRpN2JJOU12ekFDcWQzR0kyajl4dG83RGFCcWZKTzNPMTJQRHRpR2JGS3lmc0tsOVU0QjJBdFl6ekgxWF9aenVRb3R6V1p5YldNUjdyWjAxS1VxZTUyUVVnQ1RMeTZPSlNkejB1am4yYjA4bU9qcG9uaDlPaTlRMUdGVTh5bDRtTFVGS0VB?oc=5",
       "source": "富途牛牛",
       "published_at": "2026-12-22T07:22+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "Futu Futures Daily Report | The U.S. Dollar Index has risen for eight consecutive weeks, continuing to weigh on gold; the aftermath of the attack on Middle Eastern tankers is unfolding, with Brent crude up over 6% last week; AI chips are rallying, and the main c - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQZDhRbHR5VVFOeWZZQjhCNHRLRkQxM0tHaWZYakdNMzM1M1FuT3F1dl9DRW9vLVZLSTVGZVkxVFctRDJ5Z3YwQk0xTV9iTEJwOVJwMGd6ZkkzMDJzdHlCbzQ2QmlxYkU2dVJTNU5WQm1yNm9GR0NmRHJicl9rZHBsRDVqX3N2bnpBLU5xdUx1ZEs2NnZwN2c1QldEeld3UzA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-21T17:15+08:00",
       "importance": 5,
       "risk_score": 4
     },
@@ -113,6 +114,38 @@
       "risk_score": 4
     },
     {
+      "title": "Asian stocks slide as concerns about export restrictions on US chips hit tech shares - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOOHJFektUVmlNU01NbDg2V3cyU3VSS3RvanNlOFF4Q2phYW0xLWlaT2FYbjdLNWl4WmEyVWF1NFdpVDBKcGkwQUI4dFoycE1lcFdtUktQSkFpZWRfUG8yTXNERFUxWHhQeVdHRldjSEhiNGVNbEJmZHNTQ2x3ZzFzMlNjU2dtVmZMZHlvTUJ6dEZaMHVsZExycGRqMHJQUjNzS2FMM0tuVnFNTEFsM1dOY3pKT2hUbmtZTW5xZkhTUjVCeHF3U2k5Z0dGQS1mcndpWF8tdUZfd0hvSFRNNkcyWTdDTkNaOF9iNlhr?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-22T14:32+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "The Federal Reserve has handed Wall Street a big Christmas gift! JPMorgan and Bank of America are exempted from adding nearly $20 billion in capital buffers, expanding their room for share buybacks and dividends. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHBrUFh1ZnU1S1hoLXcxVVZyeXVLam02Y0tFNjY5aVRnb2Flb1I1djgwT2V0eTNrbnU3eHJldVB5WUw2aHl0d2JXci1JOThZNlFjdWxnSG4zWm1mNzhPRmhpRENaWGI1dnduX1phaVZIaW02Sk9xSVUxUWNBM0Fjc0tRVW56czM4ekZ6MDU5WGdWeHpKb1J4V2k3MG15a3hLYWRJ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-22T08:40+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "The total market value of deposited shares for E-House (China) Enterprise Holdings Limited (02048) amounted to HK$97.5422 million, as shareholders deposited 2.637 billion shares with The Hongkong and Shanghai Banking Corporation Limited. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2VpbUJxWGJXbjREVU0xdkYtTXRjWk9FWDR6eW9HSFJFaGtkNHJYRXJlMkFKZmtGZ2NxckJUVGx3UVdtSkdKLXFlTWtsbEhBeWVXckxFTHRuRGRHLVZUNElPb3ZlYnB0LUs4SGs3R2N4Snp0NUlMMGpsVW5CYi04SGNKTVM3NVI5V3NyM3dqdzZTQ2ZRejVmNGVvN3Bmdw?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-22T08:15+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "World Gold Council: Gold prices fell for the third consecutive month in November; demand from the People's Bank of China for gold purchases remained robust. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbGhORHM2a3VCNFVJcW5aMDFaODhjTlZrOHJmSFJJR0JLejVMQ2Q5SzcxdUlSOFlJb0VvRWZuc293WEM2UEswVGtZcXo0ZDFGVUxMVmNBNHVHOWlmQmkxRV9yZWtLSzB5aGlGamlUbHFyUU5yV2daYWVBRmxxT1dFV080LTVEanV5aHFWNWpyTTVQOTJOWVl6ZTBNZFlMejB5U3dJRXMyUQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-22T01:20+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
       "title": "Japan, South Korea Stocks Close Higher; Kospi Gains 2.72%, Nikkei Rises 1.58%, Samsung Jumps Over 4%, SoftBank Surges Nearly 7% - HK MoneyClub",
       "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQnZxN0JiMlY2R3ZWY3g5cW8tRjJ0WmF0cnhsb2ZpaF9LUGdzWTV3RUMxQ1d2ZE5rckJTdVF3WGhHd0Z3THVTai1yUUo2TjRidEg2OEE0RUU3U0JmOXBHZElYbHlZOUhiem9kN2QwSlgyaDFMQllnellMLTJYcmItOVlteUVnand0MTlDRVFPcFhEZFBhRXFWLXNQcjVUd3lHSXlVVExTQWRYUVUwVUpHakdiblBUdTdQMzVvbjlZY0dMMUg3M3p4MEY4RkV2OEFDbG9sZHpCQjFSUDFFNVlLU3pYYzBvNkJFVmlGMkZaWXYwX0U?oc=5",
       "source": "HK MoneyClub",
@@ -129,78 +162,39 @@
       "risk_score": 2
     },
     {
-      "title": "Capital Flows | Southbound capital bought HK$1.351 billion worth of Hong Kong stocks, increasing holdings in China Construction Bank and reducing stakes in Tencent - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME4zMjY1NGp4SWtXc3UxRmIwWFA0SUYtTDVBRjN2MGlrQnpNT0dDa01iV0RTbWVZdzNHcjkyN1dEZmFVWXFDdzlKa0laQ0ZjNTdMRGNXcDZVU0tqOENLZ3k1V1Awdjk3T29rMEdiYWlHdnJaNTR0U0xRb0w5dC1xSGpYcWgxQXJ2bVloQ1FYdF9HaFVfeG1adnhwV3YyOFFqOVBzLURPaFA?oc=5",
+      "title": "Bank of America: Whether or not the AI boom lasts, cybersecurity will be a winner. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVNyMVdlSVdQRkVKODNRYUtlMlR1NC04NFZ4ZEFZbXdpdXk3UGFiOW40TlEwRHVlWnVwaHNpSmJSUkR2LVJxTFgxTVlRSlczT2huSWRWWEtGd25aTWFuR3drcWhTZFZoajdWUnFfR2xfRUlUeGc1eUVvVEk5SGkyUjA0TERoczVybE1ocmZsZ1VHUVdJbW51XzEyLUtzTzdGaERYY0V6YVQ4T1dmQmNz?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-21T18:34+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Japan, South Korea Stocks Open Higher; Nikkei Rises Over 1%, Kospi Gains Nearly 1%, SoftBank Jumps Over 4% - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOUWRlM0xpWnVkcHZNME8xMzVERnh0cEVQSWRMdzhsMVVhdHFUQVh3eXJGaFpZbEw3MU9NaHlhajhCRXdId0o1cnNVME9YTVZ0WFNQQjh5c1ZMVGMtNFVHc2g2amFIcmRjWDFlLWhaN2F5ODNjTDY1VmxqUjZEQ281ZDZrVzBXRjhtdmhEbFhpdjRTOFAtSmR4YXIzLTd4UEt5cnphMkx5TTlfS2VybG1oVXFIanJNZWRQS083RXFwWWxqNUlKbEdIYzBEMVNNMWhzUzJld2RpVXpNQQ?oc=5",
-      "source": "HK MoneyClub",
-      "published_at": "2026-12-21T13:03+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Stock Market Today: Dow Jones, S&P 500 Futures Rise After Trump Calls for 3-Point Fed Rate Cut — NVDA, ANT, SPCX in Focus - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQdVVOX05Cd0Q0dVN0X29lR1dHSDlZUlQ5OGVYTFhTYV85UGE5V2poX0p5bWVHQUtZZVBIYXhtYWR3Qnk2QVpWZEdyYk02bjNrc3dMb0pOVnJBWWt2WFpMd3I3eVM4OTNaMmZYVDktY19meUV6WlBmSjZiQV9QU2N3UFN1UUxVakExX2tmeS1YeXd1engwa25xb3hHeDg3S1k5dmNYVm5kNVByaWNvcFlJQlV0YTNaclJjOXlQTHVyUTUwOWRvWjdIWm1DbE5KbHRKNzRHR0hBM3dEOTMtZEdpSlVKaHhyTy1OcWcwX3k0Y3dtcHZqZzJZM2RpWDI0SDNVT1ZJ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-21T18:02+08:00",
-      "importance": 4,
-      "risk_score": 0
-    },
-    {
-      "title": "川普一句「晶片台灣、中國製造」掀波瀾！台積電遭捲地緣政治疑慮仍奪成交王「這檔」Q3營收躋身全球IC設計前5受矚 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPTnBWTXRzc2kyZ0N4OTl5cmwxTVR6MzR3NlFSU3lDY25ma0pDaldYSkZHYTdrRko4cUpDQ2RoSDAzX21hb3I0ZU1IMWgycW9VeGxaVEU2MURzTktTdnJMdXE2UTg2QlZxcm4wZEZYTE5FT1B3UkFaV1FSZVd4ZDNkM3lfYVpZVkRzRlljcW9yTXlwd0FXS1hDNmtqVUt4dW5kU0Y4dDlabFRjcmJPcmJ4Z0pSTm42SlhHNlBRbXp1Rktra242czFlMC1pcXk4Qm1yLTQ0WEZ3enNpZ3F5X09JVTE3MVJlbnpsM1BFSkVnMTNhSk1STkxzb1hTa1ZXXzBRR1BQbUhHaEY?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-21T11:55+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "〈台股開盤〉受晶片法案通過影響 台股開盤重挫520點一度失守39K - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-wJBVV95cUxQcUxON2VVT1hNRmtXR3ljRjYxYzhMOHVGQlpzNFRMZ0dsTXFON1pZSjEzVTFzQmdLZHc1ajNJTlp0LVZkTVNiRm1rMkhtZTUzUUI1SDhrY2VhVDctNnJwLUJjb1kybkV0bzFlaXBkR3JhLXZObnZxVVlGbEJPR2xYMUFyUk4zeTBWTWZMVTFYcXNRUHNTQ05kYXU1cmFaUDFSblQtWU9jdnpMbnRQdWRadjlrOFhmTURiOFRONGlGa2tWZjQwVV81amZhYV9XakVGellrOGNmalBjc3FyTFotaWg2ekRYTjZyajNzdXoyUE1LRm92VkFIblIwZE5TZkZ6bmN6ZzNsTUllc2w2bEswNTJMeTBDeEpLajFBMUZWa3dncGYzdHlUc1VFNlltblE0blhKNlNNYmlVak1hbDVDakZ5SWZMYmFOcE0xTFZtWHVlY1JRSGxSUWJ4V1p4UExhM3YzSVZnX25GUFB6N1BoWFI5NFV4ZnE3c3dn?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-22T11:07+08:00",
+      "published_at": "2026-12-22T16:01+08:00",
       "importance": 2,
-      "risk_score": 0
+      "risk_score": 2
     },
     {
-      "title": "港股重型機械股走強，中國重汽(03808.HK)漲5.41%，三一國際(00631.HK) - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQU1JkeG0wcnUwaUhUdUZpRkx5YUhvVThCdzdsYi1INmM5RzVaOGp1TXUxb1JNcEpxM3hSZVRjT0h6UTVpN3hEUDQ5bmZRc3ZLM1FJRExTNGRmbFV2OXQ0OWFMZnhESngybFB6Wmt1WGZhZ0VvNmhDc3o4enR5OE5reWdjSWFuSnNPdkxqT04ybmk4TGsyNjFoYXU3bWUxSWE0Ml9jcTBiZWg0dw?oc=5",
+      "title": "Optical communications stocks fall collectively in pre-market trading; Lumentum and Marvell drop more than 5% - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQVXJ3ZXo2SW4zQ3ZxUFhvUkVlWVI5VmdlbTI0ZDE0aERWU1cxU082MnkwMHdSZlJtc2lXODFIV1pLZFJWZHcyRG5HcGFZeTFoOWR5WWpZUURydjFYYlRja0xiWjV3UU9UdTFXWF95QThtYzVydF8xRjFvZTBlSEZqUXA2ZXlkRlFpc0NXMXdjNTVINmFGa2U5bzllXzFaQTNJMFY0enRyMzRvSF9JMTlXbHZON05hWWkxMS1j?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-22T10:37+08:00",
+      "published_at": "2026-12-22T18:04+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
-  "oil_watch": [
-    {
-      "title": "WTI原油走勢：區域航運風險蔓延至紅海，油價終結連續七週下跌 - Mitrade",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE42UndoWVMtOXRrenREcjdaWkhKaDEyc19Ock0zTXFpZlczQnBuNGdSa1hHRDExQmgwNEhSTXgzcW0zZG9TUnl1TDZuSDJ4bFNuYklfX1lXRXcxYjBmVXlNSmxLWXFOc3FIbFlBQXV6OExOZXk2S3I0UEZR?oc=5",
-      "source": "Mitrade",
-      "published_at": "2026-12-21T18:05+08:00"
-    }
-  ],
+  "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "馬斯克點贊、李飛飛力薦必讀！矽谷大佬Elad Gil預言：2027年AI迎十倍加速 99%人類留在兩年前",
-      "url": "https://news.cnyes.com/news/id/6701139",
+      "title": "山太士預計1月轉上櫃 抗翹曲平衡膜明年放量、產能翻倍",
+      "url": "https://news.cnyes.com/news/id/6701711",
       "source": "鉅亨網",
-      "published_at": "2026-12-22T11:50+08:00"
+      "published_at": "2026-12-22T19:20+08:00"
     },
     {
-      "title": "兆元外貿來了！CRIF估2027年「百花齊放」出口飆近2成 曝4大傳產輪動關鍵",
-      "url": "https://news.cnyes.com/news/id/6701364",
+      "title": "輝達中國生意遇亂流！英特爾趁勢搶客 220億美元AI晶片商機浮現",
+      "url": "https://news.cnyes.com/news/id/6701725",
       "source": "鉅亨網",
-      "published_at": "2026-12-22T11:47+08:00"
+      "published_at": "2026-12-22T19:13+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-22T11:54:12+08:00",
-  "checked_at": "2026-12-22T11:54:12+08:00",
-  "news_updated_at": "2026-12-22T11:54:12+08:00"
+  "updated_at": "2026-12-22T19:30:21+08:00",
+  "checked_at": "2026-12-22T19:30:21+08:00",
+  "news_updated_at": "2026-12-22T19:30:21+08:00"
 }
