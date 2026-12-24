@@ -8,52 +8,52 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -5.2%｜NASDAQ -0.6%｜日經225 -1.3%｜KOSPI -1.4%｜台股加權 -3.0%｜恆生 +2.0%",
-    "⚠ 全球市場風險｜美債10Y 5.01%｜VIX 17.4｜WTI原油 83.78美元 -0.7%（高於常態，觀察）｜布蘭特原油 90.57美元 -3.5%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜WTI Price Forecast: Eases from three-week top; trades above $83.50 as bullish bi",
-    "⚠ 全球市場風險｜油價觀察｜UKMTO confirms report of tanker attack near Iraq’s Basra Oil Terminal",
-    "⚠ 全球市場風險｜Hong Kong Market Brief | The three major indices were mixed, with the Hang Seng Index edging up",
+    "⚠ 全球市場風險｜費半 -2.9%｜NASDAQ +0.1%｜日經225 +0.9%｜KOSPI +1.0%｜台股加權 -3.0%｜恆生 +1.7%",
+    "⚠ 全球市場風險｜美債10Y 5.03%｜VIX 15.7｜WTI原油 81.25美元 -3.7%（高於常態，觀察）｜布蘭特原油 88.39美元 -5.9%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜中東局勢升溫助推油價反彈，WTI原油重回85美元！未來走勢如何？",
+    "⚠ 全球市場風險｜油價觀察｜布蘭特原油價格 上漲3.6%至93.90美元",
+    "⚠ 全球市場風險｜Hong Kong Stock Market Watch: TCL Electronics (01070) rises nearly 6% in afternoon session; com",
+    "⚠ 全球市場風險｜Cybersecurity: The Next AI Frontier? Wall Street's No. 1 Concern for 2027: AI-Driven Cyberattac",
+    "⚠ 全球市場風險｜IXIC: Nasdaq Slips 1.1% as Fresh Chip Export Restrictions Threaten Christmas Rally",
     "⚠ 全球市場風險｜美國祭半導體設備禁令！對中出口再收緊、連維修都要管 2027年台灣設備股誰受惠、誰遭殃？",
-    "⚠ 全球市場風險｜Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks",
-    "⚠ 全球市場風險｜U.S. Stock Market Moves | Tighter U.S. export restrictions may impact the semiconductor industr",
-    "鉅亨網｜普發1萬進度拍板！財部證實1月26日首批入帳 1300萬人年前領現",
-    "鉅亨網｜美國強推AI晶片域外管制： 歐日盟友罕見同聲抗議 川普面臨簽署難題"
+    "鉅亨網｜別家為AI停買庫藏股 蘋果每花1美元資本支出就砸10美元買自家股票",
+    "鉅亨網｜反壟斷時鐘怎麼算？邁威爾併Lumentum遭FTC要求補件 股東投票過了也未必能交割"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9662.635,
-      "change_pct": -5.2
+      "price": 9831.265,
+      "change_pct": -3.0
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24745.98,
-      "change_pct": -0.6
+      "price": 25028.963,
+      "change_pct": 0.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7318.07,
-      "change_pct": 0.2
+      "price": 7378.44,
+      "change_pct": 0.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 49781.23,
-      "change_pct": 0.4
+      "price": 50106.46,
+      "change_pct": 0.6
     },
     "VIX": {
       "label": "VIX",
-      "price": 17.35,
-      "change_pct": 2.0
+      "price": 15.68,
+      "change_pct": -9.6
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60219.41,
-      "change_pct": -1.2
+      "price": 60744.07,
+      "change_pct": 1.0
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5213.49,
-      "change_pct": -1.4
+      "price": 5223.44,
+      "change_pct": 1.0
     },
     "TW_TAIEX": {
       "label": "台股加權",
@@ -62,33 +62,49 @@
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22653.33,
-      "change_pct": 2.0
+      "price": 22593.49,
+      "change_pct": 1.6
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.011,
-      "change_pct": 0.0
+      "price": 5.028,
+      "change_pct": 0.4
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 83.78,
-      "change_pct": -0.6
+      "price": 81.25,
+      "change_pct": -3.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 90.57,
-      "change_pct": -3.6
+      "price": 88.39,
+      "change_pct": -5.8
     }
   },
   "active_news": [
     {
-      "title": "Hong Kong Market Brief | The three major indices were mixed, with the Hang Seng Index edging up and the ChiNext Index down 2.66%; tech stocks declined, with Kuaishou falling more than 5%; AI hardware stocks weakened, with Yangtze Optical Fibre and C - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPV28zcFNwRmI5XzI4UTVFaWZ3MlhqTUhmZnpOTkZGVHpDYU1ud3lJd0JUdFZrRHFWbUpIMmtHUDI1bXI4c1Q4dVdVREl3TXhCeEtrcjlpRDc5alhTV2NRU295aDRuQUxEUDdQZHNnMmVyM2tCMmREOVJ5SllqOGxiWmpmVGJfRWtnRWZJNE12V0tOQWc5bm85blIzYk1PTEZQdkE?oc=5",
+      "title": "Hong Kong Stock Market Watch: TCL Electronics (01070) rises nearly 6% in afternoon session; company advances toward becoming a global leader in smart terminals, with upstream price cuts expected to support performance. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPanEwVTVSMmcyX3B6eC1QeTZNamZuOHVneUJZN3V5dll6ak10eDZyY0xrb0duS1FNVm1sUGlFZEdmSEtuamhWT1lJY3VZazVELWdDR09wdTd0NmU0M1dJWU9XemNac3ZMSmU0OXRMSTdrRjg0eFUxZGVkWjFxcC1RRTlJX1BrVnl0OC1ZbGd5YWNEbVNaSEhtSmFydThwQ2VWTHJNbjlXVnRiUQ?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-22T16:22+08:00",
+      "published_at": "2026-12-23T16:41+08:00",
       "importance": 5,
       "risk_score": 4
+    },
+    {
+      "title": "Cybersecurity: The Next AI Frontier? Wall Street's No. 1 Concern for 2027: AI-Driven Cyberattacks - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNeDRpWkVjSC1tQ2VBRTZocE5YU015bm95VFVpRG15Tkw1SkpxVTdXU0JxRE0yZ3VCSWRnOGJGeTc2VU55d3pEWklERHRha1BVU1lOc21tbmxTVEFWR29DX3JZRGNBZmpTYUU3SGpwZ3NneWtZbGx2dmdKdF9vUjF6OWtiRHh0M0IyTjRCeTBVSWMwcGlFZUFHVEJMTXY?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-23T09:35+08:00",
+      "importance": 3,
+      "risk_score": 4
+    },
+    {
+      "title": "IXIC: Nasdaq Slips 1.1% as Fresh Chip Export Restrictions Threaten Christmas Rally - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPWENtVEpzNnhOR3dVVlFWS1dYZlNQZjNVOXFldXhjcnBjTmM3OUNZTEpRSFEwaV9DUmN3b25hWDlxU0F1LU05ZEFEOEdXVjM1UVBBUHZIQWlCb3l3TGxrWHVjSDZ0Mi1nVjdNSlVleGNwZUNVWEpOZzZqS19lVEowbnFKV3I2UGNkQS1oWVVZRmJPVzVDbkxfYk1LMVQzSi1ta1BSdWRzQWJaNHZKZ2tlTVBib2V3SFB6WlZLOEl0WkJCSmdVMmV3eXVJU3VTak5vWVQxTTRvRTU?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-23T16:01+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
       "title": "美國祭半導體設備禁令！對中出口再收緊、連維修都要管 2027年台灣設備股誰受惠、誰遭殃？ - 理財周刊",
@@ -99,66 +115,34 @@
       "risk_score": 2
     },
     {
-      "title": "Nasdaq closes lower as US chip export controls hit Nvidia and AI stocks - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNHZTajJEV0NSN0QyRlU2SnlQQzBSTWdhOFRNQVFVbm95NW9yVk5EeXlwaHY4Z3dOY3ItMHJSWUh6M3BobXdjODYyOGJNM1dsQVFaMDc1ZFhWTFV2TVZ4V1Exc3JncERfWjJYN2daTW5uSDZSakl3NjdTdmdBcGlnN28yOWNRRmxsTS0yY2ZNQnd5ejdfZkkwd2hOb1FMUUtFVmxiSlRkR3p2Z3laVHlDRDctbzY4eG9VcFpUeVFiTUc3ZVBsTEE?oc=5",
+      "title": "BOJ minutes back gradual rate hikes, faster ETF sales starting January 2027 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQ3ltT3NlN056TExEa2pVMk5JWGUyTFpxbzlKX2cyZEU0UE51RGcxNjUwN2VueW14ZWdHMGhtZVZfbUtEM0NPd3ZjN21Ob004ZVJ3UGJOUDh5RVlDNjJUbU9lZzdaWW5iUGhtTm5POG13b0FLZmxHcWZuUFB5bHRXSmJXak9DdWx5WElkWTRlS1dYT09ZYTZJUzlOMlFQWVRELVlCZ2ZzX29DR2lBSmc2eTFnUlRzMldlZUhuY3V5UU4xWlRwVzdtZG9ISWxQUDkzakE?oc=5",
       "source": "TradingView",
-      "published_at": "2026-12-23T05:27+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "U.S. Stock Market Moves | Tighter U.S. export restrictions may impact the semiconductor industry - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQOE1ZVTZqcm9nZTRkMUZBTkUxdzVIMEVxcTdzWW41RUhMVWNSeWFoNS0tX3VKZm1TRTk1MGVqZXFfcUF6a1VwRS15VXNpTGpHVE1ELXl5RFRtU2dWWlBMSGNaMmRLa0NsWE96NkdfU0tLOTJ3UjhIdVlOMXFsWWpFbzhtaC1OckRFcER1Z0tvZnZKb2I2V1JxMGpQeS1ETHVSWjRrd0c3ajFIUQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-22T23:09+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "China Merchants Bank (03968.HK) saw an increase of 4.644 million H-shares held by Ping An Life Insurance Company of China, Ltd. and its related parties, valued at approximately HK$238 million. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNU2JtbXlLRWdVYThnOUFLOXpuMnpkZk5GdHdiMS1pa0wzLTlSaF8tMFhGazZjeHZJQjNyeGhkd3Axb21pRzVva3RIczFhdnEzZzdLcjRWWWthQ3BjOVdIWXpmdXJ4SV9nTEZJTXdWVFExRGs1LS1ud2FkellWUHJBcUI3eElFQ2ZCYWdlZVpmbmZXSWxjd09qZA?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-22T17:10+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Bank of America: Whether or not the AI boom lasts, cybersecurity will be a winner. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUVNyMVdlSVdQRkVKODNRYUtlMlR1NC04NFZ4ZEFZbXdpdXk3UGFiOW40TlEwRHVlWnVwaHNpSmJSUkR2LVJxTFgxTVlRSlczT2huSWRWWEtGd25aTWFuR3drcWhTZFZoajdWUnFfR2xfRUlUeGc1eUVvVEk5SGkyUjA0TERoczVybE1ocmZsZ1VHUVdJbW51XzEyLUtzTzdGaERYY0V6YVQ4T1dmQmNz?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-22T16:01+08:00",
+      "published_at": "2026-12-23T15:25+08:00",
       "importance": 2,
       "risk_score": 2
     },
     {
-      "title": "Asian markets split as Trump weighs chip bill veto - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQOGpsUHlIODZ2bEtTMm1wcHc4REtXcnFaZW05UXQwNlB6WEx4V0g0cHVPbXFXMm9VOUNJS09zUUViVkhfbHVON0FMQlNRRVVneTFydXFGT2NBYUVpcU5weElRT0xweVE2RWU1bzA3MjlJNkZ3azlBN0xVS1lrU19pWlFqRQ?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-23T12:24+08:00",
-      "importance": 3,
+      "title": "Nasdaq outruns the rest of Wall Street as Nvidia bounces back - tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQTWdyU0x3TlBXdTJ4dFJjUVlCcnVsRkFKRnh1VTdJUUFFUGxqR0hHbFd2T1RBRDJCbEdhd0p0cDhSX2hHQ1Z6aGVDVmVDQTVGbFdobzZObU1YWmlmTFVNTWFPYlRlZEJWNGtydmprbWpKRXJ1LUt4ZUZTcHNMX3diOFZWZmxxZVk4UzRvRDBidFRQN0ZHOVVaRWQ3MHBKNi12cWkzVnA4WDlKS25rVGpIVWI3SnRlVjJ6RXFOWUppaDZjalhmbzJIajJGSWU?oc=5",
+      "source": "tmgm.com",
+      "published_at": "2026-12-24T06:15+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股又跌回3萬8！中午突殺853點、CPO族群翻黑 他猜「這原因」惹禍：難道是怕川普 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPWENlU2RjV0FNaHdQUFJMREtIQXZaOGNPTmhpTXdFU1g3WW1zRU42OTF4blJabHNnX1dnaE1USUw5WVM5bFVuakgzZVE0Z3BMVDZna3RPZ2x5S1hzaXhmT01QRWFKQnFGN2Y1VkR5dHpuN3pZMGxJU0lmS2tlSTY0dC1jV09wVk5vc3hsd0R6YWxVMWNxVmh0MUhjWm5lY192SjZ2OXdQV0lya281QWlDTDNjSWVGc21PVlh1VTBTbUtYbW1RZ2RiRXJXYk9tZklNaDFqMmNqVmM3dzBkWWVNVGdxSXc4Q2ZMS2N3NjZONE9jeVhXSEhFSC1qN2xXTHlqTkE2TVpxMkpiWEdiVE5yNnA0VEJ2c3NaUVBMRFJ1QS1pTU9BSmRYdVc2encyVW9QcnpnMW1EV1BJMU5pWkl2cG01U2tWU0dqbi10MzVjY3pGNl9WaTBFeE5TNA?oc=5",
+      "title": "台灣25大品牌價值衝上170億美元 華碩蟬聯榜首台達電增幅奪冠 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMijwNBVV95cUxQUG9uZkJUdkVMU1pvQ2h2bVZMaWxzbk12Y2hVSEpYUE9URmx6TVdrOXNJNWwxNHRfMGc3d2gyMVl2ajM2Z3M3WDctS3JpZ2VnQWF2WFBYYUdiSjdGakl0SmNJdEIzeE1BV2w2Qjd2dXpXQ0V4dlFsaHo1WTZ2WUJkeUdINUc4S1plMWs0Qmk2Z0N6LTQtZlY0UnVfTV9VSjB0THR5OVVoUm85ZzJ5T2FGTGdyblFlQnVmclIySEl0YjdzVHRfVFB2V2xrS0pwdVp6WU8xZElwVmN1RXVpZFEwZ2hsRmNYSlR0SGQxem80Ym5fQjQ1aVh2Y2MzMWsyS3RkZS01cG9DRm9oWER1elpsdENSS2t3d0hnb2lhaDNXTy1fekpOUGhJcEpzXzFCXzh0NDAtUERBTWVxTTNPNDZWZ2ZaN2lqd3F3MjBGaVlqMHNRX0JqUlMzZHJabnpfeXRoME4yMmY0bmIwZ21TaklIRlJaUzM1OWJzemI0eWNybWRubXYxQ29CaWFrWTJ1bUE?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-22T17:35+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "Hong Kong Stock Midday Review | The three major indices delivered strong performance, all rising more than 2% - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPLUstejBFYXdlc2ZKOFZkSmhka1M1d0I5UGlScVpORm1BU2tjMlpJXzdFSXAxZEJSLWo4VERCSjUtVjVqYVBOWmw3UEtEZ0hiNWxRUHVRQU82TVRpQVdWQ3FfcUZMekQyeGdUT2F1RVRzUlFTQmlKZkFaLWwtMDVtSWNGeHBxRUJlc2FsWEdCeTFQNHNINWRYOU8xanNjNlZhNGhRemZmaHY0Zw?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-23T12:14+08:00",
+      "published_at": "2026-12-24T05:52+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Who Will Reap the Biggest \"Dreame Dividend\"? Roborock Takes Over CES Booth to Capture European Market Share, While JD.com’s Bailout Intervention Shifts the Game - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HNW8tMzZQLWlCaTdMTXl0dTJGRzN0aGtDQVNXUl9nenl3MVVaTkZMMmRIM1B2dlFYdWFhSGtvR3BPWVNYODJRM2JfcjlFVjB1SzRnUHRJQ01qbmJDMUtOVkFhb21lUDk5cDc4WThyRkczaTQ?oc=5",
-      "source": "mashdigi.com",
-      "published_at": "2026-12-23T12:00+08:00",
+      "title": "主動施羅德AI台股 - 基本 - ETF - MoneyDJ理財網",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
+      "source": "MoneyDJ理財網",
+      "published_at": "2026-12-24T02:53+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -166,55 +150,71 @@
       "title": "Samsung Electronics Taiwan Announces Leadership Changes: Chun-Won Yang Promoted to Southwest Asia Head, Hyerin Park Takes Over as Managing Director - mashdigi.com",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9mb0NYLXptSnpMa3ZhZmU4NUFDREliWTcxX0hyT3lRYllmVS1GYTlQc1k3eVdLRmowclMxWjU2WjZVd21ldEZjSDFQNm1RMzVEMDdXd0xTX3FaYUt4TlBCVElRTm45bHlySENTVkdXX0t5UWdSSWVjdzMyNEp5T3M?oc=5",
       "source": "mashdigi.com",
-      "published_at": "2026-12-23T11:00+08:00",
+      "published_at": "2026-12-24T01:40+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "郭哲榮神預言台股走勢？大漲千點、櫃買翻紅下一步「明年上看6萬點」 點飆股5虎將：現在都是撿便宜 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimgNBVV95cUxNLVo3VGk2Rk1Mem9qZkc1MDRBYjI1OVFZQVZHOUdFaDhIVFFGRUswSkNBQlFHaHBYbmJtT1dSX194VUJTSldyRUFYYzFWRXNKcllMck0tdmpXS1E5bG14U0ZiWkZCa0trMG9ZekFSM2IwYWlnX2tWYlMza3lrOEFqdndZUDBMMHJ5YnBNbU5pX29yNkx1bnVWOGNyYzJLSjE3Y3hmNU90Nm5NQWRpTzRWQzRBU3pxMWRYcm9CeDZySjdYdS1PUmloNl92ZUVfWHJZUHlBS21NZWcza3p3NlhkSEc3UTBRTkxEVTc4Q2JyUHRTeDA3aTZrbUN2VWNWaGtGd2ctSW5QNnJ1SF9xWEd2RmQ1ODA1cmp1NWQ5WGNRdTZybXJNemF6RW4zRlJveVJMR0NGcHMwRTdBUTcwV0xPNHhEcGhVMmd4alhubXpHQ2pXM0E0ckN4aUY2OHNLWmpwRU5TVmFsd1JpZU9Kb2tRU0lTcndnZ0ZLM3h1eWI5MjhKUFlUMXhpbzZqQ3d3LUE1RWR1S0lUX0lldw?oc=5",
+      "title": "Who Will Reap the Biggest \"Dreame Dividend\"? Roborock Takes Over CES Booth to Capture European Market Share, While JD.com’s Bailout Intervention Shifts the Game - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HNW8tMzZQLWlCaTdMTXl0dTJGRzN0aGtDQVNXUl9nenl3MVVaTkZMMmRIM1B2dlFYdWFhSGtvR3BPWVNYODJRM2JfcjlFVjB1SzRnUHRJQ01qbmJDMUtOVkFhb21lUDk5cDc4WThyRkczaTQ?oc=5",
+      "source": "mashdigi.com",
+      "published_at": "2026-12-24T01:38+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "老墨欲將伺服器順差算台灣頭上 經濟部打槍：不符原產地 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNNGM4VEdKTGg5dGl4NFhZbzg3djZmbzVFSFZqWmxVY1EtaXBSSHdlam15Y0ZmRVlfNzJ6cEpSSDQ4S1JXcWVzNkJiZkY0VXZTUVc0THVrRWYzSnI3TndnQVJPT1V3NWRRLTdwMjhTU2pfRlZLU29lR0lObkVJd1pSY01IVjNiZm03MEZLZlVLNUpRWE9DZ013VmhVNnU5MVhKdzN5SkpNSTl4LVZsSjJwZ1pldGJwVkdXLW80cldNQWQ1YzE3ZW1KbG41N2FaSV9RZDl0dEV0WUVTTkRKeXl2NDZnMVk4RldDOWZaRmxNejh5M1NhYmdCem1PVUJTYkZ1bHBDLV9vTmt3YkhyVk11Y2J4Qm5VOGI4cHNKZHVtS1kyOUJPREdfNGhrb21ickFvRWN2blVBMmxpby0zZXpxSHBfVnh5aGdhRC1RdFdrY3JHWE9ma05zZmZ0QjFCVTFsZkdRaGEzVzZkUDM0b213RjRpWU1Nam84SEh5LUFB?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-23T10:01+08:00",
+      "published_at": "2026-12-23T21:08+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Japan, South Korea Stocks Diverge as Kospi Rallies Late to Close Up Nearly 1%, Nikkei 225 Barely Holds 60,000 - HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPY1puM0JIdkc5X0FtTXAxTWZPYlFLRkY3aG1rcUJ1c1VyMTB6V29Vb2JPaEZwLWxZN2dSU09oUTctR1VUNnhRS3RQbE1KRXd6Y0VCU2swTkd2OFUtcks3VjhRam8yMEVvdEdDRnJqam9HRkxMQzVuNUNkeTNfaVp1aU5EUm9fRDd2eWVpdlduZTFrOUxOV1VmY0l5b1FlVm1Hb2ZSM2JobU5hbk4yNGlTWTROcThQc0s2SXFHNWdhVXlEb0VJeDEzTzZzM3JVTXlEQVl1M3ZRMmlJTXNfWWxtU0tn?oc=5",
+      "source": "HK MoneyClub",
+      "published_at": "2026-12-23T21:05+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [
     {
+      "title": "中東局勢升溫助推油價反彈，WTI原油重回85美元！未來走勢如何？ - Mitrade",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBjc19VOVJRZDF2M196VnRCWFNDdW9mSzdPbnVvQ3k2c3FOVy1RMkZzMUpQMF9iWUNybUdaVVAwR1JtSnlVMnpVQ2Y4Y0xrMHJYeHcwQkd1WmE0dnBCQVduMTY2OUQ5Wks3U1E5YVRiRTNQanRqQVRLbWhR?oc=5",
+      "source": "Mitrade",
+      "published_at": "2026-12-23T14:49+08:00"
+    },
+    {
+      "title": "布蘭特原油價格 上漲3.6%至93.90美元 - FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE42LVc0Q1lQZ0h4aXc5OGlJS2NOZHhNZ01ldXBIeEloZDZaTWhCU2VxN1g5Tlc5eFVkV2gxeDRLd0wwM0JTZ1UxaE1Kamc3VFVJZFZFZzlVT0J3c3d3UC0yV3lWXzdhUlVxWnVJZWhoNEdUOFV4cXUwUkdlbw?oc=5",
+      "source": "FinanceFeeds",
+      "published_at": "2026-12-24T00:40+08:00"
+    },
+    {
       "title": "WTI Price Forecast: Eases from three-week top; trades above $83.50 as bullish bias holds - tmgm.com",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQVHlkSWd6MW9ldXluYndNTWh0SlVQRjBnUTVBaFl4OExVcGZ3NzhaU212UmVZbUlDUTVuZVhTWVZBeEhQdTlxMHNBZk1jSDkzMHpXMjlGZjJCU3lCZGVjanI1MW56WWx5N0lBUEh2R3cwWDJTQTlCeUZxdEJ4TGM1b0pXSkNPSHd3R3hyNVA1LUtXTWtFOEh0Q21WRnhtZHYyeUlDVFlyT29RRWNISW5ZcXJPeEpvTEp4R29lMGNheW9Iam9ma3FGd1pnZU9YSGxBejZXaTcwa1dFa1dKdDZlaE9BX3otYmZsYm5N?oc=5",
       "source": "tmgm.com",
       "published_at": "2026-12-23T12:41+08:00"
-    },
-    {
-      "title": "UKMTO confirms report of tanker attack near Iraq’s Basra Oil Terminal - tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOc2dTZG1mQjNiR2lxcFVfYTNfSVk2TWxESU9FdW5OeGJsRTNfOG45NDNWVnJaYmZqN2ZVOUhwa2REem5MVy1VMjM0MGhmb1RnSkVMZHoxeDF1amR0X3docUNKZW9xcVMzd1g0cWhpcktpT2Vsb0ZyY1ZuR0RSOTAyQzlCZkd0a1lYejI4ZkZiaDl5SzY1Y21odXN0YVVONVFzd2VPQXdyMmctRHNfLXNNcWVlUjM1Mk12OVpzbmdKNGNJTDcxYlJGWU9HQXZHQUdhbEFBRFRR?oc=5",
-      "source": "tmgm.com",
-      "published_at": "2026-12-23T07:58+08:00"
-    },
-    {
-      "title": "WTI holds losses near $84.00 as traders assess rising Saudi exports, escalating Middle East attacks - tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOa3BTSjRRTHpGWHhDN0U1YXNQaDV5c2RndEVPZ0h1cFdYZXdlVWpEODdOQ1FJM2FVVzhKbGNoY3NmLVAwaF9BZGRVcFpWYXczWDhOSXJxSHVvRG00N3J0eTdCU3lPSVdadmxLNERJTExRUDNzRTRhMlIycUFyeWNybUpEM1JNbEY5aDQyd2J3SlVqV2wwelF1d0hjaVFqT1B0Qjg0dmg3a29SSWoxU1VKeV9SYUNaRmVQLThJRTRJMTREdkdENXJ1SjUza2FIeDItZ0NWazVwWjZrbEJUeEtlQlJkX255YkY2N3dNcFYwdHd5YUV6d3ZBNE1Ndw?oc=5",
-      "source": "tmgm.com",
-      "published_at": "2026-12-23T09:05+08:00"
     }
   ],
   "anue_headlines": [
     {
-      "title": "普發1萬進度拍板！財部證實1月26日首批入帳 1300萬人年前領現",
-      "url": "https://news.cnyes.com/news/id/6702567",
+      "title": "別家為AI停買庫藏股 蘋果每花1美元資本支出就砸10美元買自家股票",
+      "url": "https://news.cnyes.com/news/id/6703416",
       "source": "鉅亨網",
-      "published_at": "2026-12-23T13:52+08:00"
+      "published_at": "2026-12-24T08:10+08:00"
     },
     {
-      "title": "美國強推AI晶片域外管制： 歐日盟友罕見同聲抗議 川普面臨簽署難題",
-      "url": "https://news.cnyes.com/news/id/6702524",
+      "title": "反壟斷時鐘怎麼算？邁威爾併Lumentum遭FTC要求補件 股東投票過了也未必能交割",
+      "url": "https://news.cnyes.com/news/id/6703414",
       "source": "鉅亨網",
-      "published_at": "2026-12-23T13:40+08:00"
+      "published_at": "2026-12-24T07:50+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-23T13:55:38+08:00",
-  "checked_at": "2026-12-23T13:55:38+08:00",
-  "news_updated_at": "2026-12-23T13:55:38+08:00"
+  "updated_at": "2026-12-24T08:17:28+08:00",
+  "checked_at": "2026-12-24T08:17:28+08:00",
+  "news_updated_at": "2026-12-24T08:17:28+08:00"
 }
