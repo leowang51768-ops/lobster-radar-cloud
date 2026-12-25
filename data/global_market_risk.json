@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "risk_level": "green",
-  "risk_score": 0,
-  "risk_reasons": [],
+  "risk_score": 2,
+  "risk_reasons": [
+    "多則市場負面消息同時發酵"
+  ],
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
     "全球市場正常｜油價觀察｜原油接下來怎麼看｜12.24",
+    "全球市場正常｜關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+    "全球市場正常｜Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed",
     "全球市場正常｜美股週線收紅 通膨升溫與美中貿易變數牽動市場神經",
     "全球市場正常｜Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,00",
-    "全球市場正常｜川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊",
-    "全球市場正常｜港龍中國地產(06968.HK)：呂進亮獲委任為提名委員會主席",
-    "全球市場正常｜退休身家近百億！台積電前財務長「手握4644張股票」 驚人近況曝光",
-    "鉅亨網｜盤中速報 - ZIL大跌8.63%，報0.00102美元",
-    "鉅亨網｜盤中速報 - SuperVerse大漲29.94%，報0.11美元"
+    "全球市場正常｜台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+    "全球市場正常｜手握「4644張股票」身價近百億！台積電前財務長私下近況曝",
+    "鉅亨網｜台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上"
   ],
   "markets": {
     "US_SOX": {
@@ -79,6 +81,22 @@
   },
   "active_news": [
     {
+      "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-25T19:23+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed - HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXZpemRHTkdWT1JPYjVRa2diXzdwNHhUc1EzMWZWUUZaN3RjdjU2WHhhWDNBWERiYWZ0YTNoUTF5Q2lGUFQ1NFQxa1lWdldYUl9YcUM2U052NU0zVU5WTFZrNFJsYzBEUjUwRkR2WVR1LWRDNzRpb2NrSHZBdWNUUm8wVk95alIycVJuNUVGN3NOYU13Vm5Kb1VRT3NzSDdPNEVpU1Z2NE5sbEFxMjgyNlcxVU1kaGdWVXhONjVR?oc=5",
+      "source": "HK MoneyClub",
+      "published_at": "2026-12-25T16:36+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
       "title": "美股週線收紅 通膨升溫與美中貿易變數牽動市場神經 - LIFE 生活網",
       "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZVcwSWlIVkswTVVUQU1aQUpZV1Z5UVlFWklub3lfVzlxOG9uS1ZVbFk0R3JyZFFCUXNqMkFva3U1NFF4eVVUdjRybHJfVGRwNmxBamtVYnVLd3dJY0xSRy0wam9kTDZVMjR5ZnhvMTZ1dkhwcEdxdG15bFZQczZhNV9VNTJJSXNDTE1rUW40V2ZOdXdYSDFRdG1uMk8tTWh0R2RXWW91TE01Q01sZi1pSmE1cVRJNlZzdGhkTUxZVUMxT09xUk9TeWZCYXNGeDJDd0JIMmVMbUtuSmtBNGR5MDFSUnNzYXRqaVlJa2Q2czJNYjVnRkZOUHFNYmVDWENoenpSUUR6Y3Y5WUVKblNhaDItQWZUdGkzTC1YamNXZTE5N0JBUEZCY0M0elFvdXJFYmdzRTdvRWVUeVE4SzJRV251QWlVMmdUc3hqWUhua2lERUdTTy0zQnN0ZmQ?oc=5",
       "source": "LIFE 生活網",
@@ -95,82 +113,66 @@
       "risk_score": 0
     },
     {
-      "title": "川普送聖誕大禮包！點頭簽署晶片管制法案 達人憂中國祭反制：台灣供應鏈恐受衝擊 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMigwRBVV95cUxQTno5X0tYSU9RNEpQa05HQ28wQzdBTXN3cVdqWVJRZUhXNU8zYktuZ2NFbEt3elhTUTFKeG4wMy00V21sYjN0NE1WVWxJSjJiTm9FR1BDY2pLUGJaVnlRQTlHZ0Z0VVFTMk4yUjF1V1BzanpYSEdhblZMNHZld2NuQWZYWVdZR05scnhOdXZoa2k1NklyTFhqZUh6MFZ2RTJRT2VyUFIzSzd2S2hvQkV0d25TZVZXREdVMndtSGNYWVRmdjFLdVUzX1JGanFUaV9hY0ZBU21zV2NaSVY2WjBJcFVOcm14M1hZTlZta0paTXF2aml2MUE2dkIyOE9GZ1h1N0dIUUlLWDV3dTdxVkRTZDZ1RU42YWlpTnRWbU9Jem5tRm5HSzJIenk4Y1FiN1RqQUJXNmhsZkViSjhaeWVaY2FRb1lUdzJsQmJiMW9Tck1MY2lyVGlJQ3U1dTFpbTFGc0ZTLTliaUlLTVRBS1BuX3JDZERmSjRwSl9OZDBOU1ZOb0NkMjJLWnZzTTk4Vk5RbnBocGVmRUZZQTVHMWRkVWg4empBTG9xRUYzdTk1UkNxbXpUNk01ajBDa1BnQUtISmtQSENyS3VVOFhfV0lhRDc3T3Z5SmJ1XzZsM0RiY2x1YUFMZDRldzVpd081dnZENk9sUTRyamEtQUdhcTM4TEZjTQ?oc=5",
+      "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPV3NBWGRzUXY1MWkwYlBISmFOdmNrSlJUT3h1ZjBXUmlISmY4aTBObXNhZUoxOG14SWVodnRZUS1wbkhVcGIwajc5LVBQTUd1clAzbzJWbE91RHVfRTRJdFVMVTRTNTQ2dFM5Q1o1eElUc0JkQXVwM1ZyNk05Sk1WbWhMU3pBQzFfcFJIUjhJVl96VEU3TlpVUUROaXRoRTlmTmRaZURDVVdWRV9YdDdWWklxVjl0eEtKRExnRjdEV1M2bDc2cVNDeWZJNlNsT1NPZW9tSU04RmtqVWN0OElnMGhqOEthdVpkWUV2cG9MblYydFpRWmxWeUEwT0tBcF81dW83Mi1Hb1FLOGxZWjlDcFJZdTBkRkNIYmE3SkhWQXlRb1k1OWs0czUya205YWtMNjhpYzVnTGU3WHpjcmhqRFlYcko0TWE4M0MwVjRpR0d0WXJwdE1udW9YdjNCa1FNSm9aall5VjU3X2M5S3dOYm11SXFFWHlWT2NCZkxoNG1ycmdmR3paN2k3UFVnOWc5NUVVd1hZdEY5dzlKY1o3VDBwWFYwRXBmUHZfWVlpdTdhc1lUU3Z4ei1jQ2Z2eEEyN3FyWm1RWGdYcWhhd2JPZzBZZ1pBOWM2M1ZMVjh4SXo?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-25T09:12+08:00",
-      "importance": 3,
+      "published_at": "2026-12-25T21:35+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "港龍中國地產(06968.HK)：呂進亮獲委任為提名委員會主席 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1wWkJkeDZYczl4UWx1eWFTWjNieklyVVg0TmFJZ1h1bEhsVWJvNV9pay1mOUh4U1BKY09KeU9TOUNjSmtfc0loV3dWdW95MFpkRUZnOUFQci1oc3FFREdIR0tUa013U3RrNnJZ?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-24T20:02+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "退休身家近百億！台積電前財務長「手握4644張股票」 驚人近況曝光 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMiiANBVV95cUxPZkNoZ1JPa0J4UjRGYnk3RFFOVlpmRVdwaHFTY0E1bUVMZm1nQUxVd2tET28wcUhWdElmUEZIQTBISDFKRTNXVG9NRnllX0tEWkxWS3NHZlprcC1Sakp1cENteUgydTJoQjdqb3BKaDQ2anpqZGFkbDN5NXlZOUNLR0pvOU9Wb095Ti0tMC10Mkp2Vy1QcmlPZWo0Zm8wOG5sTWlqLUpuLTgtc3czN2JrTkVBMkRVcWhweHNKUTd1c3M1UGpMUi1DbGdubXVwY1dFdFR0WDNhRm55b0NQQV9fSk1rMlc1NFNOc2ZKbXZyck9PSk94V1ZFR1diQlBfbjQ0RHhZVzFIZlZPS1Jjdm5uenBTc21XQzBoMS1zR096NTJKOV9rQjVuUmoxSTY2UjlDaDl6OENEdFNkb3paQ0t1czdEZ1NPUHpia1JDd0VzcFprYjJXcV90TWlYcmhpN3ZHcW9mUkhac25UNVNXbWpsVFhndmYxZG5QUUR0LVpqcWFYYUI3RmFLYg?oc=5",
+      "title": "手握「4644張股票」身價近百億！台積電前財務長私下近況曝 - Yahoo新聞",
+      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNck9Xd3NmNktGYmRYTEJqY1QwQkhVc2FjV2NkaTM1NDV4VmV3WHlKdndIMGg5XzFBM0wzaS05OWhYODY2RFd3NUM2dElGVnBiN1puVEVienVfamF5RmpvWGt0Q3kwMVltNHlIRm9lRXNYMmEybW5SamVscVVBdDFwcVVtZzRYOHplT3U1MFRmbExOZk43WkdueFZlRDVVWGlBeDZnbWZ0WkUwY2pua2pIOWI3NWg5U2t6enJTaEx4bEducE1sV0RaUUZGOUxGM3BicDdDYnJEeTB5dnJuRDlJVmJhT0g1ek55ZnFqWm9ma3hPQnZDWUkyTDVXd0dPS1RuVGRmTDN2czMtSW5KRFpjeHJHejRyeXdOU2Jqc0k3a2gxQ3RhZjYtNC1MYXlERlh5X3RRQ0EwTVNCUEFBZnZfZGs3S3JxT3RWWlozSDRPWGxMdG9NaUZIRWc2eGtSTTE3OWNZTw?oc=5",
       "source": "Yahoo新聞",
-      "published_at": "2026-12-25T13:27+08:00",
+      "published_at": "2026-12-25T19:58+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "環球晶明年展望超預期、外銷訂單連22紅、台灣11月失業率3.31% 本周大事回顧 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOejlIanlwZUhmWndXVC1iQUp5OHlrQ3lvVXpsMU96dVhtQnhSTkxfVzhna1JhaU1fUWpTZmw1bXpuQ2NjbFZTOE1IcGZ1dmVhVmw5dl9wYXlhWkR6bXFRSWhRa25pNS0zMEpRVVNpS2J3MkY0d1NxZGx3MFZtYzVaaDVGQlZTX25rVEY2ZlNKX0pFYk5wa0FIaUpxQkREVkhDc2hJQ1haRWdIVWxnX1dmWGgwRU9oeGxCdG1PZ0UyR2UyTjJTSVBlTFZLcDVYMG9oeDBDUU5hN3JBQmxVZjhUUmgzOHY1NWZWWE1hNmhITkMtejdYendqMDh2OHdDQUVYcUVWQVBpWVZ6b1F6a2FjLWZZaFZKelZNa24zTkZBSHZtZkI0MF9aMjZJWXZnR054bWJxMDRPdzFXMG1iaC0tMlFPWkNBbll4eEhxWms5eFNrMkpXWTNscUlGNGhBRnFGb3loV2hfcW9TdGRlZGV0aGtHWk0tRDQzNmljaXlnVm9YZ0FXeFRwSFpIVVRzNmVKM01ScEpoczNTVUFqcVdGTHFtVlRmd090SUE4MzMwdEIxbm5WU015Snln?oc=5",
+      "title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！ - StockFeel 股感",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
+      "source": "StockFeel 股感",
+      "published_at": "2026-12-25T19:26+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "斷交3年白蝦賣不動、對中貿易逆差擴大 宏都拉斯外交部證實：與台灣恢復邦交評估已完成 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOZ3kyLTJoeXU2c0hyR0dIQ1h3Umk1dXZ5SWgydlFTSXA3ZnRMblgzSXVGeDFCZ29JVWNvYzVqSHBMWXQzdWQtUU5STU9NZ2dlOEpiN3h3b1VPRkxIQ2REVkNTdHQ4dWJvTHhuRzVtRmowOFc5UTZuenRUMkJFWHlta0l0cHFiODJUNUduM2ZPdE5GWFAtcThMdWhEcVF5TXVOWTRNWkZaRERTVzJtaUVtQ1lKWmdGQXgtNTU0SWhORkZrNEJfRnBvbWRscGNFY3djTzlwOUxUQVRhU2JQZFBPSkZQUWdCMUdUdDBlOGgxZ1g5V0pocEx2MkRLel85WmMzRm9INXhsYjNaY1IycWhoZGJ5cDhhTjBpQXRVY2RqeGhNQXNQMTgtSlRPeXJ1U2w4OG5sZzVLM1YtSWdqMk9jTVNTOHg2bU16ZHRBcTVzS1Y2MGFyYnpNWFZXWkRUeF91Z0NmZE9PeGpTQndPMVBvOFhUdkdfMzN0MXI0TUNjQlV6ZFZ2cEVGZWFEamtFRXF5cmgyVHZzT0RWaEdxc18yZDVNY0ViY2Z6dExleDRxZkZpcnBzekRoUUw3UjhNclpQeXJ4YkRJV19wRmFlaXpKVjMyS1NTajVlb0J5enFyS3lTNG9CajhBX2tDd1BjbmgzTWpYQjdjVEVtY2p1ekpPNVJ6RC1zZW05WnBKVDktM2E4b0hEQjV2M0lKdWM?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-25T13:11+08:00",
+      "published_at": "2026-12-25T18:45+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Market Research Predicts Samsung’s HBM Market Share Will Reach 40% by 2027, Poised to Overtake SK Hynix and Regain the Crown - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RF9hbzBPUlJGcndyeTlzWWt0ZXByRXUxV3JWejRRcm1qcEM5QmJIVE9lb2tvSUI1RHhrLXplODdtX04tZmdpdVVOUTlWcTd6ZWcteW1RbTVNbVQ0NG95VlpJUkRBeVU5UTRN?oc=5",
-      "source": "mashdigi.com",
-      "published_at": "2026-12-25T13:00+08:00",
+      "title": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dEVaaWtwck45N0QtNTIyZDRiR0k5cmRRaXJOT21wYktZOFJaOXlLWE1jd1AydTVvbW95ZlNFRjA2MFhIcW1lUGhfMmJ3d3ZkRGFpZkRxd3E?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-25T18:43+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股有夠震還能狂賺75.7%！14檔基金、ETF報酬率破5成 半導體ETF霸榜 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-AJBVV95cUxOQVBGbUVZaHFmZFF5SUxZSC1FM0Q5YjdiVmZQTVZLRjVkVWhDV0lTR0l0bmk0STRMM05FTW82bXBxcjlFazQ2blhQVE43WUQydnNfTkNKUks3c2Y1OVp6YUdNYWwwdXpjY29pQXJaTHptaVdZZkZHQldZU2tkMW9raFNBc09vb3FMZGpqQmJMQ1lXS3hwLW9IUDduQU5nOXktcHNTMGlfN2t2UjlieXRUdU5nUDdhMFFKVVJXSTBrNUVNLU1rbnNoM3E1ajQxS2tlYXYtTDdJQUtibzZOSkF1SGNnM3o4MmxYTzduS040Tk9LT3NsaHhaUG5VMy1zalgyUGpQYmIwV1A5NFpHbXNhb1ZsVTd5RnoyY3JSam1meUc1MnFwSkRmRzg1azJHcWJDS1lvZHJfN3N2U1dlNGx2RXV6MUVMMkpJa29ubnAzVFZsakhMZnpnRm9wdGZWSUxMQ3E0b3VmNGN0dFk4MXdyRU1TeUtXWU1U?oc=5",
+      "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-25T17:44+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Micron Technology, Inc. (MU) stock price, news, quote and history - Yahoo Finance Singapore",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kQ041OExwalFFX25TenVnR05FU2tLb3RhY0UyeEZlY0h3aTUyQnl3MGNyOGVXeWsyUUY4MHJIQU9NUTlGbWRRYV8tcDljc2M?oc=5",
+      "source": "Yahoo Finance Singapore",
+      "published_at": "2026-12-25T17:23+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "全球AI熱潮推升台灣半導體訂單翻倍 外資激辯重複下單風險 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOSUFOUkE3Tk82akpYNnB0bFFHa1FuYk80WnlDb0p2SGZQZEpzUUtjeTNqdUtMTkRZUzduWUhLeDVac3E0TzRZVWRBOGpFNExyRHFtVGw1bWlTckZtaVhuamRnLXJYWU1udkRTWmRpYTE3VGtpT3BHVXhwUzlaTWFoWmVSUE10UDltMENnSFhMOUVMYWE3MlhjcDFVc0VRN3NrTkdKdGktX3NObWhwcFB2ZWNSb0tDcktRSkhSUDk0X2NsZkwySTZWcXJKZ0lXOFNwQk1UaXJqNzdOOF9MMkdXeVVTWVFnek1PWl9LOG1ITVZJT0t2SzZtVU11Q1JwYU5iampuWmlzZ01YSVd0TEotWnFlcUVVbTU2bm9hd2Nfb1JMNVB6UExqamJwY2RmQjl6YTF1YVJMNU9SSDRoT2otcGJHeWNra0NZVjJxdUk4aElDc3I3S3ZYWjUxQU9taGRzQTE5UG5URUMwRVB1YzhBUDczU3h3OTZPY2NvX1Z3djNWUTAtblg4aTQwRQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-25T12:37+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國內戰「平安夜」vs「勝利日」 美國之音看熱鬧 - LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNQ2RGWTJqUS1qMjA1THFRR2lpZXozeGlfMUZMVlY5NFNTM21NMnlvOTk3Y0N4RHYxR2dWR2RNbjJwaXJWaGc3cXBqZ2pUc0V6VVBGVV9Hajc2MElTUV8wUTNTZTJpaEVvWW41YXItSEZpaTFVd2FXTXdJc0dWTm1VRTdKb2tiSjBKbU9UdTRiMTc1VkMySHcta210d2FjVEV0eWdEOXpHaGRFT2wxQkVHbE5ZS205WW03ZXNxVUdTMVc1ZDdBdkp4QXZuZnlHNzRUYmpRcTNkeTlZT2JvbDJqc2FQYTNiWXBqZjlKMUpNczhGQlR6TGNrd0VWV01tZmpRVTBLeW1zYUpTNE5tY3p3dzRYQmVFaEF6S1F3?oc=5",
-      "source": "LIFE 生活網",
-      "published_at": "2026-12-25T09:31+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "博通傳驗證三星次世代面板級封裝 抗衡台積電產能爭取議價籌碼 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirANBVV95cUxOQ1Bfa1NxWm9GUG1mS0p3SEd3aFBYdGRtUGNVNDNBOXJHemwxaS1TbjhzTTMzTkN0Z3lVMXlKU1hGZXFVRUpmSkpFbG1hZWVTb09yWnM4YzRPSEllenhLbW0yLXMxLTBEVURqU2dzQnBwd0dwUDRYU1J4YVprWC14V3Y1eXlINGRDSmtrRHIzS0ViYldXUXd3d0hLOThjaVY2VnItbU4zTFpkYnROeDVHZm1mNlVGTFBaNTJ4Z3NfYVFyYmRjaGdGMk8yclFkSFNVTmhvVlUtdXJBbjFwdEk3VE5ObWNxSHQ5YWNQa2YwTDdjRmtPRVFiR0RXZFp1WUM2QU90VUI1VlBOUDduZjBKQzY4aDJ4TENycUZFZmJjbklPTDBBMWp2b0I5VU90MVpIZ19iUXlUb3MwUEoxZHBkRU1FR2haRnRMNEN1T0pwWDhVaGtTTlljSHp0SFNuR1M5UjV5MS1PYkxvMWJKbEZrX0pOLVZkZ3dPMHItc1kwT2FkY3FKLXNvTUl4eTBCelpEODhxVjFJc2tWMFMyb1hab0NtR1RiMm1EYUdaYg?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-25T09:27+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Broadcom (AVGO.US) Poised to Overtake NVIDIA as Wall Street’s Top Semiconductor Pick! Partnership with Samsung on Advanced Packaging Aims to Break Through, With AI Bull Market Targeting $600 by 2027? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQelN5c0tiaGRuWWNFT0xpWlNjS3ZhZ3h2UlhublE5VkZackNkNVhGd1FzR3l3c04xWU9ERi1FZ3cxLTJMbFBmclBXRnhDTmp6Q09nUHpFUC1SMENjVlZqNFMxVDE0Wi1obm5OUUEzMWxrWHRxZDQzN1UtdzBDMTdoWWJqVFBWb1Z2MmM3ams0VVpQYnJoT21mM1pUREduSzVUZWRr?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-25T09:01+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股2000年網路泡沫曾重挫67%！網友推測QE改變後來股市走勢！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3WGVCYzVKVlJaTkRQclpUcWVBUzVOU0FWaW5BbFNUT2c2YkVRY1YydnV5SFl6dW8zUUluZTZaOGo0RU0tUUswSHpCOW8?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2026-12-25T08:47+08:00",
+      "published_at": "2026-12-25T17:15+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -185,20 +187,14 @@
   ],
   "anue_headlines": [
     {
-      "title": "盤中速報 - ZIL大跌8.63%，報0.00102美元",
-      "url": "https://news.cnyes.com/news/id/6704934",
+      "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
+      "url": "https://news.cnyes.com/news/id/6705051",
       "source": "鉅亨網",
-      "published_at": "2026-12-25T16:35+08:00"
-    },
-    {
-      "title": "盤中速報 - SuperVerse大漲29.94%，報0.11美元",
-      "url": "https://news.cnyes.com/news/id/6704921",
-      "source": "鉅亨網",
-      "published_at": "2026-12-25T16:05+08:00"
+      "published_at": "2026-12-25T21:35+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-25T16:57:42+08:00",
-  "checked_at": "2026-12-25T16:57:42+08:00",
-  "news_updated_at": "2026-12-25T16:57:42+08:00"
+  "updated_at": "2026-12-26T00:32:13+08:00",
+  "checked_at": "2026-12-26T00:32:13+08:00",
+  "news_updated_at": "2026-12-26T00:32:13+08:00"
 }
