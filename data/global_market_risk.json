@@ -6,16 +6,16 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 +0.8%｜NASDAQ +1.8%｜日經225 +0.7%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
+    "⚠ 全球市場風險｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.3%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "⚠ 全球市場風險｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
     "⚠ 全球市場風險｜油價觀察｜原油接下來怎麼看｜12.24",
-    "⚠ 全球市場風險｜油價觀察｜〈能源盤後〉川普排除立即攻伊朗！原油挫逾3%吐回前日漲幅 布油跌至90.65美元",
     "⚠ 全球市場風險｜No need to surpass NVIDIA! AMD is racing toward a trillion-dollar market cap with its AI GPU \"s",
     "⚠ 全球市場風險｜Dow Jones futures advance as chipmakers rally despite Fed rate hike odds",
+    "⚠ 全球市場風險｜Hong Kong Market Quick Look | All three major indices rose, with the Hang Seng Index up 0.46% a",
     "⚠ 全球市場風險｜美國強迫勞動清單再增台灣「3類產品」！經濟部急發聲：非貿易禁令",
-    "⚠ 全球市場風險｜Kospi and Nikkei 225 Both Close Higher; SoftBank Gains Nearly 2%, Samsung Up 1.6%, Kioxia Drops",
-    "鉅亨網｜川普打破沉默！表態將簽AI晶片出口管制法案 坦言恐引發貿易戰",
-    "鉅亨網｜〈美股盤後〉美中貿易休戰推升道瓊漲432點！川普證實將簽AI晶片管制法 費半尾盤收黑"
+    "⚠ 全球市場風險｜Is the market underestimating memory demand in the AI era? Bank of America backs Micron's (MU.U",
+    "鉅亨網｜台股含「金」量前十大ETF出列！多檔今年績效飆破4成 00701元月除息發紅包",
+    "鉅亨網｜〈熱門股〉台股震盪資金轉往生技股 藥華藥、保瑞本周雙雙漲逾1成"
   ],
   "markets": {
     "US_SOX": {
@@ -45,8 +45,8 @@
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60615.39,
-      "change_pct": 0.6
+      "price": 60437.35,
+      "change_pct": -0.2
     },
     "KR_KOSPI": {
       "label": "KOSPI",
@@ -97,10 +97,26 @@
       "risk_score": 2
     },
     {
+      "title": "Hong Kong Market Quick Look | All three major indices rose, with the Hang Seng Index up 0.46% and the Tech Index up 0.81%; Hong Kong stocks are closed for the afternoon session; tech, banking, and physical AI stocks advanced, with Xiaomi and Agricultur - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNdnZhVmY2UW9KNGtxRmdqdExFdnlfMjQzUFYyYWNUTkgxQzMtbmRqakdXT1JXSk5CMFdPVkgzUWEtYlA0TWNodEFYeDB2dEhqaDROSUV0TWJfMFhSU3ZEUVE2OWZBSnYzNkNiVy1iUTc1UFg2ZE0yUk5pMlJfQWtfMHB2M2NNX25GUk1fVG5tcU5pRUk1VWJjWEhQWlFhb0tV?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-24T12:20+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
       "title": "美國強迫勞動清單再增台灣「3類產品」！經濟部急發聲：非貿易禁令 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMixANBVV95cUxQVVRUSS13djlRUmNIVGlZcnlMSWczNG01SWcyMV9OdmNBVmdOQk5ibWppQmFRRzZsTnZfeVNmY3ZHN0EwN0QwNzkxdExFY1U3SmpGM0REYUJSemd5LUF5eFJkcGg0WDN6eHFjTmNHajZZNjNGbU5QZ2tUTkhuTk5oZi1fWW5ZU0E5NkhhdlV6UWZQN1BvbjVhOGd4c1dEb2hWWTBrckxVYzJXUUVIbFhqNG55a0lUeFB5aG4wbG1rbE8xd0hYV3FRLWVBZHV3TVNvV1F3bkhFWElzbnhUOWtWX183MFRqdTh2eThYS3VYN1dlckxON2xCTDVSckhab3FfenFiT1RJYnlTd0xzbFVMeWRpdVl0elpvOGk5YXNWY1FHMVZiazAwbGRBZ014VUwxU1NTUDNEVDZtay14VXNpakYwU1FzN0F4NlZrRk9iTXBjenhEd0o2ak80a1RpSjdFcDJFSUxKNURlZXBnaVJpMU1Hbng3V0JUdnJGUUZWbTNrend0RDhMWFhPUkNVcEdOQmt1MERVZzFYX2ZvdEM5ZVJyRlJ1ZTgySG5ua2ZkYktqN0JvNkFMWjI4M0dCWUE5RFg5QQ?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-24T10:52+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "Is the market underestimating memory demand in the AI era? Bank of America backs Micron's (MU.US) strong HBM growth prospects, emphasizing that the \"NAND fracture\" has not shaken the investment thesis. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa2lJRnFjQnFQVVVzTFZvNDIxWEpUUHByUWVlMG5MNTU0RTRlYm9TX1NGRk5WMk52TjU4Vlhldk9qc0xkaWJnTm52b2ZONlZQRkt0YmFnVzV5NzVCbVc5LVNJcjAzRkFlV01CR0dpckpnNkZvV0VUNzJGQUc1UzUxcHNsdjVCbnNwNklnOHZ6LUR2YWFjUG1BVDBSNDdRTEJ6TWc?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-24T10:45+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -129,6 +145,14 @@
       "risk_score": 0
     },
     {
+      "title": "川普改口了！大讚魏哲家掌握全球100％市場 強調「晶片全來自台灣」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE13a3Vsb2c4UnM5S1lacTA5NTItV2R2Y0ZmTWhaNHpEa1d6TEgyRFcyMUdFVDhfLURLSTREaFlOZXRZTzVTZUZMWElETnMtQ01tVDUxbWpKX2U?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-24T12:52+08:00",
+      "importance": 3,
+      "risk_score": 0
+    },
+    {
       "title": "川普大讚魏哲家「了不起的紳士」！突改口認了：晶片全來自台灣 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQUC1IQUNkVzBJVkRMc0V0SXc4OVIxRlY1ODRjRDRidGRnY2oxdVFuY2RZNXBTanlDcmt4eVNVSGwwemhROVBrVGNoUGk5TG9ZU2N5RXBTLW1YWmM2aTBRVnR0NUltaXhmZng3dW9wanIwTU9HNW1xcTdKeHJ0MFZKOG1FWHRIQjlEaEVLeXk3R3ZyRm5Jbk5FVERuWS14dG40dmRRYXRDcFl4T1lsUm5VY1Y1WGJIMFBPTjRNMlhBTi1xVVVONGYxM1hKT0tnQmtQcGpvalZFNzFnLWl5WTBIcGVkNUVDTk54SEhaVDVMa1daWk5sb19KQk5JM0g1T25BV21XWURtaUgxUFU1OEJrU3N5UFdIdWRXMVN5T2RLdWJhck9OXzNYSm52Q2ExLWk4eUV1N2p3dTNQekJSZ2haeUtlYld3RXVQOGRQYlZvRWVEaTRXNDk4YUJOLUJObTlfRW1ZRloyOFMxdTN2THhxdkZacS1IMDBTdEZJMWFNT0c5dUpfSUlMRjIyOA?oc=5",
       "source": "Yahoo股市",
@@ -137,42 +161,18 @@
       "risk_score": 0
     },
     {
+      "title": "台股2000年網路泡沫曾重挫67%！網友推測QE改變後來股市走勢！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFB3WGVCYzVKVlJaTkRQclpUcWVBUzVOU0FWaW5BbFNUT2c2YkVRY1YydnV5SFl6dW8zUUluZTZaOGo0RU0tUUswSHpCOW8?oc=5",
+      "source": "JUKSY 街星",
+      "published_at": "2026-12-25T08:47+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "Taiwan Semiconductor (TSM) Stock Price Quote & News - Moomoo",
       "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxPTzg3X2xDTGdEQ3VwZVlmRWFmemVNdnR2R291LXRXLWNHck90ajhlZHh0UVhDYmNhWE5iYmp0Q3I4VTY1SFY1MlV4MWtnZHlrQ1c4RWoyTlQ4blNLam04U01QZFRtYWIwLXBjNmw2TF9jcHJXRTVuQVh1S2RBMTFXbE5ZSG82U2dMb21HX2ZOUGl0TEM0aUVoeU9GUTA3SXJyOXVjTjRveDJHTG1URFNiMC1iVlgycV9YaUxpeTJ1QXdIV1VRd2RwQ1FqSUx4cWttOS1tRll2bVpxQWZCRUlHaTNRZkpQcFBlYzkwYnFMZDlpOVcwYkVsdlByM2E1NGFUWG1pZkZZSGRiZGtyR0NUdlZWT05HcUQ3Q1RsR1oyU2F2T0t0QVlnZG9hOGpmd0FCRG9NQm80RE9kUFRGNXdKU2VsTkxmSi1IaXdYYVhDcmhUMHphb1JKMWctek4tX3huQkZOVEpOZw?oc=5",
       "source": "Moomoo",
       "published_at": "2026-12-25T01:05+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美中延長貿易休戰啟動「耶誕行情」 美股早盤走高台積電ADR漲0.4％ - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ySWR5VlhvM1N6V1d2YnRlQlZJSEhDODFlMVVfSUVWQTRyc0l1dW92dWZEb3l5YTRZdEhyTHJhSXpVTGZqUFFZa1JETlFZdDR4MjJJN2NRYjk?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-24T23:48+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Goldman Sachs Global Macro Outlook 2027: AI Investment and Lower Oil Prices Underpin Growth; Federal Reserve’s January Hike Marks the Final Increase in This Cycle - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEJtQUhFa1I2UDAyQTgwTndlY0NEblFOeUxNaHlwNTV1ZlFSS2gwMWFNZl9BOFJrd1pybmVETXNoLU9ZVHV4MER4ZC10elFMZGdPQ3l1akduUlZkTHJwN2JYZFoxNHR4U2FBQVZDdVNhNjBmaWQ3ZmN0TXlUVDZ1SkZVRmtJX1BUOXVmbnBXS1kxWXpQaHNvaG9mYWViTzYzWXgtcG5KeUxLUQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-24T21:16+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Is 2027 set to be the final rally for global markets, with a precipitous drop awaiting in 2028? - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONzVBSHRmMXdTVG5DR1dFOVFoNXdDTGFIYWZoWkZjTzhXVlY1ejJYMlJ5OTdLYXF6MTFONDB3dndTZ2tHZU5MeFJ1TGU3N3RfTHY4NS0xREJ4RXI4UWpTT1hjZEVxVE1VZ01Xc3EwaTczdWZRYy1WWkFRYjVSS2U0eVVZb3ltbWwtZkJiMHc5MFQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-24T20:16+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國蜀塔(08623.HK)完成配發3700萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1xWW5LYlhyUlhWZWVwUUN1XzVRNVdSX3RVbmE2aHdrazViT0taT29DOHhQN3Z1dm9MV0M1dDVrQTBZN3NxamJ0eE1KWllrYzJHdU9JcEpmRXZoSTJlcHBKVFNTczI4YlczZXFn?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-24T19:43+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -183,36 +183,24 @@
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fb1FTLThOS1NST3B2YVRJLUxsWnFqQzBlTGNndkZmWFlHaERPa0hOcndyOV9zaXJNYVlPejNTbDgzcU84YkxGazliVHh2a3lPdmxBY3lBdnVGS2ZHc2fSAWNBVV95cUxOOFFGczFiNW1GdVU4WExta1RuN2VzejlnYlZuM0JZVzV5UGdOU3lZaDZMRENqMEJZek51RkRQaGF0WDljTzBkc1lkOThWcFVtdnJ5Q1RKX0FrY1BLYWpQZk5BZUk?oc=5",
       "source": "vocus.cc",
       "published_at": "2026-12-25T01:10+08:00"
-    },
-    {
-      "title": "〈能源盤後〉川普排除立即攻伊朗！原油挫逾3%吐回前日漲幅 布油跌至90.65美元 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE91OFVHcGw2NjExWnpEdkNyZVlRRmZiYTg3bTh1R2VsMjJHQWN4dFhBNnlMVmRiNXFGYkFRMnRiY3hxVTM4MGF3ZXVrVXpkemc?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2026-12-24T06:21+08:00"
-    },
-    {
-      "title": "美伊衝突緩和疊加俄烏停火，國際油價大跌超3% - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ2dBVnEzUC1YYU8zSnNZdks2ZkM4X1lRX3RnTW1aVUowemI1TFc2RXJfZmZmZ3RpRy1ycWMtWXljeDlsREZPNURVT2pEYVVLeDR1Q3BKcDR1amlQTC0zOGZrZWRTaWhKSWs5YlV6MkpLQjBNXzBmR0diUHdwdlhzVVZZY2tSTWdZcFpHMGdqZXkySHlFb0FWd2JjLV9xMjBXLWNKb2xEMFJWT1d0b0E?oc=5",
-      "source": "TradingKey",
-      "published_at": "2026-12-24T09:44+08:00"
     }
   ],
   "anue_headlines": [
     {
-      "title": "川普打破沉默！表態將簽AI晶片出口管制法案 坦言恐引發貿易戰",
-      "url": "https://news.cnyes.com/news/id/6704569",
+      "title": "台股含「金」量前十大ETF出列！多檔今年績效飆破4成 00701元月除息發紅包",
+      "url": "https://news.cnyes.com/news/id/6704433",
       "source": "鉅亨網",
-      "published_at": "2026-12-25T04:00+08:00"
+      "published_at": "2026-12-25T09:10+08:00"
     },
     {
-      "title": "〈美股盤後〉美中貿易休戰推升道瓊漲432點！川普證實將簽AI晶片管制法 費半尾盤收黑",
-      "url": "https://news.cnyes.com/news/id/6704454",
+      "title": "〈熱門股〉台股震盪資金轉往生技股 藥華藥、保瑞本周雙雙漲逾1成",
+      "url": "https://news.cnyes.com/news/id/6704397",
       "source": "鉅亨網",
-      "published_at": "2026-12-25T03:01+08:00"
+      "published_at": "2026-12-25T09:10+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-25T05:16:45+08:00",
-  "checked_at": "2026-12-25T05:16:45+08:00",
-  "news_updated_at": "2026-12-25T05:16:45+08:00"
+  "updated_at": "2026-12-25T09:22:55+08:00",
+  "checked_at": "2026-12-25T09:22:55+08:00",
+  "news_updated_at": "2026-12-25T09:22:55+08:00"
 }
