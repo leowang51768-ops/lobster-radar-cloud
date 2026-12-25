@@ -8,14 +8,14 @@
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
-    "全球市場正常｜油價觀察｜原油接下來怎麼看｜12.24",
     "全球市場正常｜關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
     "全球市場正常｜Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed",
     "全球市場正常｜美股週線收紅 通膨升溫與美中貿易變數牽動市場神經",
     "全球市場正常｜Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,00",
     "全球市場正常｜台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
     "全球市場正常｜手握「4644張股票」身價近百億！台積電前財務長私下近況曝",
-    "鉅亨網｜台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上"
+    "鉅亨網｜盤中速報 - GALA大跌11.94%，報0.0009美元",
+    "鉅亨網｜鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.23元，預估目標價為151.00元"
   ],
   "markets": {
     "US_SOX": {
@@ -137,6 +137,14 @@
       "risk_score": 0
     },
     {
+      "title": "雞排之約時間定了！哲哲再喊台股「V轉挑戰4.2萬點」 另曝明年6萬K加碼計畫 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQTGtfdmdFMnZjM3RhLVowWkFjYlhpZ1VnZ3FneE1nWExNTk1kSDZuYkpHbklhcG5zX3ZkVC13WUJia24yS1JCTWRPSUtueHYzRU56YlRtMFJvNXVPT3BHbU9BTTFmeWpiN19VSjgwTi1MZUtkX2JqR1VST1RPVkNVY0ZNZl9tZnpINXlRaXYzY2VOWVVQaEhRbWxNbDJuWWtvWVd0R3BVSVRPcFBGV3hYZTE4TkRsSENSVHB0ckJIZjNlRlNzMHE4Y0tiSENiV2hjakdkMnBqU0o1NzY1eFQzbFpid0JadG5NZ3FfWW5pWmVVT0xLNWROa0NsSHpSRGEwY2ZhVWNqQ1hsWUxPcW0yaUtWdkYxSXdMZ0dvYUhIM01YN1NTV0FnN1B4UzdyLXhRWFJTOExIbGpuZVhkdUlCSW5ybHBFaHlWNnExcGQyZ3JhdXk0alA2LV9BWXhTQlB0MXNON0xtZnFWb0RSbEx0d01QSGc2VVl2R2dpbFZoa3hxc2FNWjNidG9iSHFsV19mbVp3U0xndVBKNDVKcncxbnVkQlFfVEJXMjk3cXdqRnJPZXZ5WkxV?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-25T18:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "斷交3年白蝦賣不動、對中貿易逆差擴大 宏都拉斯外交部證實：與台灣恢復邦交評估已完成 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOZ3kyLTJoeXU2c0hyR0dIQ1h3Umk1dXZ5SWgydlFTSXA3ZnRMblgzSXVGeDFCZ29JVWNvYzVqSHBMWXQzdWQtUU5STU9NZ2dlOEpiN3h3b1VPRkxIQ2REVkNTdHQ4dWJvTHhuRzVtRmowOFc5UTZuenRUMkJFWHlta0l0cHFiODJUNUduM2ZPdE5GWFAtcThMdWhEcVF5TXVOWTRNWkZaRERTVzJtaUVtQ1lKWmdGQXgtNTU0SWhORkZrNEJfRnBvbWRscGNFY3djTzlwOUxUQVRhU2JQZFBPSkZQUWdCMUdUdDBlOGgxZ1g5V0pocEx2MkRLel85WmMzRm9INXhsYjNaY1IycWhoZGJ5cDhhTjBpQXRVY2RqeGhNQXNQMTgtSlRPeXJ1U2w4OG5sZzVLM1YtSWdqMk9jTVNTOHg2bU16ZHRBcTVzS1Y2MGFyYnpNWFZXWkRUeF91Z0NmZE9PeGpTQndPMVBvOFhUdkdfMzN0MXI0TUNjQlV6ZFZ2cEVGZWFEamtFRXF5cmgyVHZzT0RWaEdxc18yZDVNY0ViY2Z6dExleDRxZkZpcnBzekRoUUw3UjhNclpQeXJ4YkRJV19wRmFlaXpKVjMyS1NTajVlb0J5enFyS3lTNG9CajhBX2tDd1BjbmgzTWpYQjdjVEVtY2p1ekpPNVJ6RC1zZW05WnBKVDktM2E4b0hEQjV2M0lKdWM?oc=5",
       "source": "Yahoo股市",
@@ -161,14 +169,6 @@
       "risk_score": 0
     },
     {
-      "title": "Micron Technology, Inc. (MU) stock price, news, quote and history - Yahoo Finance Singapore",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kQ041OExwalFFX25TenVnR05FU2tLb3RhY0UyeEZlY0h3aTUyQnl3MGNyOGVXeWsyUUY4MHJIQU9NUTlGbWRRYV8tcDljc2M?oc=5",
-      "source": "Yahoo Finance Singapore",
-      "published_at": "2026-12-25T17:23+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
       "title": "全球AI熱潮推升台灣半導體訂單翻倍 外資激辯重複下單風險 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOSUFOUkE3Tk82akpYNnB0bFFHa1FuYk80WnlDb0p2SGZQZEpzUUtjeTNqdUtMTkRZUzduWUhLeDVac3E0TzRZVWRBOGpFNExyRHFtVGw1bWlTckZtaVhuamRnLXJYWU1udkRTWmRpYTE3VGtpT3BHVXhwUzlaTWFoWmVSUE10UDltMENnSFhMOUVMYWE3MlhjcDFVc0VRN3NrTkdKdGktX3NObWhwcFB2ZWNSb0tDcktRSkhSUDk0X2NsZkwySTZWcXJKZ0lXOFNwQk1UaXJqNzdOOF9MMkdXeVVTWVFnek1PWl9LOG1ITVZJT0t2SzZtVU11Q1JwYU5iampuWmlzZ01YSVd0TEotWnFlcUVVbTU2bm9hd2Nfb1JMNVB6UExqamJwY2RmQjl6YTF1YVJMNU9SSDRoT2otcGJHeWNra0NZVjJxdUk4aElDc3I3S3ZYWjUxQU9taGRzQTE5UG5URUMwRVB1YzhBUDczU3h3OTZPY2NvX1Z3djNWUTAtblg4aTQwRQ?oc=5",
       "source": "Yahoo股市",
@@ -177,24 +177,23 @@
       "risk_score": 0
     }
   ],
-  "oil_watch": [
-    {
-      "title": "原油接下來怎麼看｜12.24 - vocus.cc",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fb1FTLThOS1NST3B2YVRJLUxsWnFqQzBlTGNndkZmWFlHaERPa0hOcndyOV9zaXJNYVlPejNTbDgzcU84YkxGazliVHh2a3lPdmxBY3lBdnVGS2ZHc2fSAWNBVV95cUxOOFFGczFiNW1GdVU4WExta1RuN2VzejlnYlZuM0JZVzV5UGdOU3lZaDZMRENqMEJZek51RkRQaGF0WDljTzBkc1lkOThWcFVtdnJ5Q1RKX0FrY1BLYWpQZk5BZUk?oc=5",
-      "source": "vocus.cc",
-      "published_at": "2026-12-25T01:10+08:00"
-    }
-  ],
+  "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
-      "url": "https://news.cnyes.com/news/id/6705051",
+      "title": "盤中速報 - GALA大跌11.94%，報0.0009美元",
+      "url": "https://news.cnyes.com/news/id/6705192",
       "source": "鉅亨網",
-      "published_at": "2026-12-25T21:35+08:00"
+      "published_at": "2026-12-26T02:20+08:00"
+    },
+    {
+      "title": "鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.23元，預估目標價為151.00元",
+      "url": "https://news.cnyes.com/news/id/6705190",
+      "source": "鉅亨網",
+      "published_at": "2026-12-26T02:15+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-26T00:32:13+08:00",
-  "checked_at": "2026-12-26T00:32:13+08:00",
-  "news_updated_at": "2026-12-26T00:32:13+08:00"
+  "updated_at": "2026-12-26T05:56:22+08:00",
+  "checked_at": "2026-12-26T05:56:22+08:00",
+  "news_updated_at": "2026-12-26T05:56:22+08:00"
 }
