@@ -8,14 +8,14 @@
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
+    "全球市場正常｜Military Commercial Joint Stock Bank Market Cap – HOSE:MBB",
     "全球市場正常｜關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
     "全球市場正常｜Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed",
-    "全球市場正常｜美股週線收紅 通膨升溫與美中貿易變數牽動市場神經",
     "全球市場正常｜Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,00",
-    "全球市場正常｜台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上",
-    "全球市場正常｜手握「4644張股票」身價近百億！台積電前財務長私下近況曝",
-    "鉅亨網｜盤中速報 - GALA大跌11.94%，報0.0009美元",
-    "鉅亨網｜鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.23元，預估目標價為151.00元"
+    "全球市場正常｜台股12/25休市，12/23、12/24買股票何時扣款？元旦前想收到賣股款，最晚12/29成交",
+    "全球市場正常｜2026台灣五大消費趨勢 網家：高階3C產品需求成長",
+    "鉅亨網｜「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
+    "鉅亨網｜2026台灣五大消費趨勢 網家：高階3C產品需求成長"
   ],
   "markets": {
     "US_SOX": {
@@ -81,6 +81,14 @@
   },
   "active_news": [
     {
+      "title": "Military Commercial Joint Stock Bank Market Cap – HOSE:MBB - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ib3Y4Ym82U2VtWWdkSmJVNU4wZmo1azZOM1p4UlRFOUNiV3BLZ2Y3ejQ5YUFlNmFtcHBmSDJqVVhvZkVfcHZNb3Q2QkNDRmx0RFpiQjJoblNZMm5wdzRKQklxdDdRQTRsdjFJaDY1SklKTjZS?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-26T01:00+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
       "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
       "source": "Yahoo股市",
@@ -97,14 +105,6 @@
       "risk_score": 2
     },
     {
-      "title": "美股週線收紅 通膨升溫與美中貿易變數牽動市場神經 - LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxPZVcwSWlIVkswTVVUQU1aQUpZV1Z5UVlFWklub3lfVzlxOG9uS1ZVbFk0R3JyZFFCUXNqMkFva3U1NFF4eVVUdjRybHJfVGRwNmxBamtVYnVLd3dJY0xSRy0wam9kTDZVMjR5ZnhvMTZ1dkhwcEdxdG15bFZQczZhNV9VNTJJSXNDTE1rUW40V2ZOdXdYSDFRdG1uMk8tTWh0R2RXWW91TE01Q01sZi1pSmE1cVRJNlZzdGhkTUxZVUMxT09xUk9TeWZCYXNGeDJDd0JIMmVMbUtuSmtBNGR5MDFSUnNzYXRqaVlJa2Q2czJNYjVnRkZOUHFNYmVDWENoenpSUUR6Y3Y5WUVKblNhaDItQWZUdGkzTC1YamNXZTE5N0JBUEZCY0M0elFvdXJFYmdzRTdvRWVUeVE4SzJRV251QWlVMmdUc3hqWUhua2lERUdTTy0zQnN0ZmQ?oc=5",
-      "source": "LIFE 生活網",
-      "published_at": "2026-12-25T09:34+08:00",
-      "importance": 2,
-      "risk_score": 2
-    },
-    {
       "title": "Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,000 shares at a price of HK$3.07 per share. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNk5tQlpOR3RCSl9vUFpOdDdUWWNtVXRzNVpVNC1USHBHT1RCVi1sX3kwYkVPRWk3M0c2YTdndmJ4VEs1RERpRUNGb3V2MUtCU19HV1R1R3k2b0hkOUk0MWJRN0hBNnlqRDdqQ1hfXzN0WlJQRkg3ekVHajdQLXY0MEJrdEZGd0hzNFJ3QlkzWTVpWHp4S1R0eUduWUxLQTQweHd5cXNnSGI?oc=5",
       "source": "富途牛牛",
@@ -113,66 +113,66 @@
       "risk_score": 0
     },
     {
-      "title": "台積電還能再擴張？龔明鑫曝魏哲家「吃光桌上食物」超狂策略：對手永遠追不上 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4ANBVV95cUxPV3NBWGRzUXY1MWkwYlBISmFOdmNrSlJUT3h1ZjBXUmlISmY4aTBObXNhZUoxOG14SWVodnRZUS1wbkhVcGIwajc5LVBQTUd1clAzbzJWbE91RHVfRTRJdFVMVTRTNTQ2dFM5Q1o1eElUc0JkQXVwM1ZyNk05Sk1WbWhMU3pBQzFfcFJIUjhJVl96VEU3TlpVUUROaXRoRTlmTmRaZURDVVdWRV9YdDdWWklxVjl0eEtKRExnRjdEV1M2bDc2cVNDeWZJNlNsT1NPZW9tSU04RmtqVWN0OElnMGhqOEthdVpkWUV2cG9MblYydFpRWmxWeUEwT0tBcF81dW83Mi1Hb1FLOGxZWjlDcFJZdTBkRkNIYmE3SkhWQXlRb1k1OWs0czUya205YWtMNjhpYzVnTGU3WHpjcmhqRFlYcko0TWE4M0MwVjRpR0d0WXJwdE1udW9YdjNCa1FNSm9aall5VjU3X2M5S3dOYm11SXFFWHlWT2NCZkxoNG1ycmdmR3paN2k3UFVnOWc5NUVVd1hZdEY5dzlKY1o3VDBwWFYwRXBmUHZfWVlpdTdhc1lUU3Z4ei1jQ2Z2eEEyN3FyWm1RWGdYcWhhd2JPZzBZZ1pBOWM2M1ZMVjh4SXo?oc=5",
+      "title": "台股12/25休市，12/23、12/24買股票何時扣款？元旦前想收到賣股款，最晚12/29成交 - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JbjRJUEJDc05xTWhRZ3JHcTkxSnUySzhOTDcwTkhlVVN0aVhmQ05icnpXSlpSMUx2U3dhT3R0S2g0Q2g2b0xQMV9vNnNVZDl2N3lyaTg3VG9jYkNsSzhfdklhdlYwa09PcG4zdVRtX2RVMVlLYVVuTXhB?oc=5",
+      "source": "maygoddejia.com.tw",
+      "published_at": "2026-12-26T10:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2026台灣五大消費趨勢 網家：高階3C產品需求成長 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOTndlZmxpejZrbjZIY2VGUFdfM2JjX1o1eTBEUk9Sdm02bmIzY2w5MGhmdlY0ZEd4bENDLTVfWkRWWERTdWFNLVFtRmFkZU5wMFh5U1ZNY3Q5ZkpBMUZKeDZVUDNyRE1jOGtHeTF2THhJZkpzRjJOS0xNUGJ0TC0xa2dnSkk4WGtJcm1jUUprR3YtVWZTMEY4MXM4by1GWXpnUDFKc3BLc1BGV3htSVdKSERobXVHZkk0QWdoWDQtZWdPSHlzX1Z0UGhjNlVvR0N2WHQyTVRyVmVobGlvMk1McUJiSDh4dnRNZTRCQjl6blZXQ3NibUJ6TVIxeFdYcmdZOFZiVDNQZzB0TGhublZzNG40ODlrOE5zLTdWOWdzdmZ5NXFCUEQ3dmhpbWI5NUZCYW90Y2JJaTFIa0EtZFE?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-25T21:35+08:00",
+      "published_at": "2026-12-26T09:56+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "手握「4644張股票」身價近百億！台積電前財務長私下近況曝 - Yahoo新聞",
-      "url": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxNck9Xd3NmNktGYmRYTEJqY1QwQkhVc2FjV2NkaTM1NDV4VmV3WHlKdndIMGg5XzFBM0wzaS05OWhYODY2RFd3NUM2dElGVnBiN1puVEVienVfamF5RmpvWGt0Q3kwMVltNHlIRm9lRXNYMmEybW5SamVscVVBdDFwcVVtZzRYOHplT3U1MFRmbExOZk43WkdueFZlRDVVWGlBeDZnbWZ0WkUwY2pua2pIOWI3NWg5U2t6enJTaEx4bEducE1sV0RaUUZGOUxGM3BicDdDYnJEeTB5dnJuRDlJVmJhT0g1ek55ZnFqWm9ma3hPQnZDWUkyTDVXd0dPS1RuVGRmTDN2czMtSW5KRFpjeHJHejRyeXdOU2Jqc0k3a2gxQ3RhZjYtNC1MYXlERlh5X3RRQ0EwTVNCUEFBZnZfZGs3S3JxT3RWWlozSDRPWGxMdG9NaUZIRWc2eGtSTTE3OWNZTw?oc=5",
-      "source": "Yahoo新聞",
-      "published_at": "2026-12-25T19:58+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！ - StockFeel 股感",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
-      "source": "StockFeel 股感",
-      "published_at": "2026-12-25T19:26+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "雞排之約時間定了！哲哲再喊台股「V轉挑戰4.2萬點」 另曝明年6萬K加碼計畫 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQTGtfdmdFMnZjM3RhLVowWkFjYlhpZ1VnZ3FneE1nWExNTk1kSDZuYkpHbklhcG5zX3ZkVC13WUJia24yS1JCTWRPSUtueHYzRU56YlRtMFJvNXVPT3BHbU9BTTFmeWpiN19VSjgwTi1MZUtkX2JqR1VST1RPVkNVY0ZNZl9tZnpINXlRaXYzY2VOWVVQaEhRbWxNbDJuWWtvWVd0R3BVSVRPcFBGV3hYZTE4TkRsSENSVHB0ckJIZjNlRlNzMHE4Y0tiSENiV2hjakdkMnBqU0o1NzY1eFQzbFpid0JadG5NZ3FfWW5pWmVVT0xLNWROa0NsSHpSRGEwY2ZhVWNqQ1hsWUxPcW0yaUtWdkYxSXdMZ0dvYUhIM01YN1NTV0FnN1B4UzdyLXhRWFJTOExIbGpuZVhkdUlCSW5ybHBFaHlWNnExcGQyZ3JhdXk0alA2LV9BWXhTQlB0MXNON0xtZnFWb0RSbEx0d01QSGc2VVl2R2dpbFZoa3hxc2FNWjNidG9iSHFsV19mbVp3U0xndVBKNDVKcncxbnVkQlFfVEJXMjk3cXdqRnJPZXZ5WkxV?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-25T18:45+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "斷交3年白蝦賣不動、對中貿易逆差擴大 宏都拉斯外交部證實：與台灣恢復邦交評估已完成 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMinARBVV95cUxOZ3kyLTJoeXU2c0hyR0dIQ1h3Umk1dXZ5SWgydlFTSXA3ZnRMblgzSXVGeDFCZ29JVWNvYzVqSHBMWXQzdWQtUU5STU9NZ2dlOEpiN3h3b1VPRkxIQ2REVkNTdHQ4dWJvTHhuRzVtRmowOFc5UTZuenRUMkJFWHlta0l0cHFiODJUNUduM2ZPdE5GWFAtcThMdWhEcVF5TXVOWTRNWkZaRERTVzJtaUVtQ1lKWmdGQXgtNTU0SWhORkZrNEJfRnBvbWRscGNFY3djTzlwOUxUQVRhU2JQZFBPSkZQUWdCMUdUdDBlOGgxZ1g5V0pocEx2MkRLel85WmMzRm9INXhsYjNaY1IycWhoZGJ5cDhhTjBpQXRVY2RqeGhNQXNQMTgtSlRPeXJ1U2w4OG5sZzVLM1YtSWdqMk9jTVNTOHg2bU16ZHRBcTVzS1Y2MGFyYnpNWFZXWkRUeF91Z0NmZE9PeGpTQndPMVBvOFhUdkdfMzN0MXI0TUNjQlV6ZFZ2cEVGZWFEamtFRXF5cmgyVHZzT0RWaEdxc18yZDVNY0ViY2Z6dExleDRxZkZpcnBzekRoUUw3UjhNclpQeXJ4YkRJV19wRmFlaXpKVjMyS1NTajVlb0J5enFyS3lTNG9CajhBX2tDd1BjbmgzTWpYQjdjVEVtY2p1ekpPNVJ6RC1zZW05WnBKVDktM2E4b0hEQjV2M0lKdWM?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-25T18:45+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國覬覦台灣晶片技術！紐時揭共諜盯上台積電 檢方憂產業鏈遭「複製貼上」 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE80dEVaaWtwck45N0QtNTIyZDRiR0k5cmRRaXJOT21wYktZOFJaOXlLWE1jd1AydTVvbW95ZlNFRjA2MFhIcW1lUGhfMmJ3d3ZkRGFpZkRxd3E?oc=5",
+      "title": "中國獵取台灣晶片技術 紐時揭間諜、人頭公司與走私手法 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41NXJTYXl5QnFpOW9NdkNyZkhkTDBvY3ZUenh5VVE0cTFhTWNXWlA0a3JpT0NTelNCV01iZFpaQnQ5V0s1WUgtR25Gb0UxNFp5b2I2TG04Yk4?oc=5",
       "source": "自由時報",
-      "published_at": "2026-12-25T18:43+08:00",
+      "published_at": "2026-12-26T08:12+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
-      "source": "口袋證券",
-      "published_at": "2026-12-25T17:44+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "全球AI熱潮推升台灣半導體訂單翻倍 外資激辯重複下單風險 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxOSUFOUkE3Tk82akpYNnB0bFFHa1FuYk80WnlDb0p2SGZQZEpzUUtjeTNqdUtMTkRZUzduWUhLeDVac3E0TzRZVWRBOGpFNExyRHFtVGw1bWlTckZtaVhuamRnLXJYWU1udkRTWmRpYTE3VGtpT3BHVXhwUzlaTWFoWmVSUE10UDltMENnSFhMOUVMYWE3MlhjcDFVc0VRN3NrTkdKdGktX3NObWhwcFB2ZWNSb0tDcktRSkhSUDk0X2NsZkwySTZWcXJKZ0lXOFNwQk1UaXJqNzdOOF9MMkdXeVVTWVFnek1PWl9LOG1ITVZJT0t2SzZtVU11Q1JwYU5iampuWmlzZ01YSVd0TEotWnFlcUVVbTU2bm9hd2Nfb1JMNVB6UExqamJwY2RmQjl6YTF1YVJMNU9SSDRoT2otcGJHeWNra0NZVjJxdUk4aElDc3I3S3ZYWjUxQU9taGRzQTE5UG5URUMwRVB1YzhBUDczU3h3OTZPY2NvX1Z3djNWUTAtblg4aTQwRQ?oc=5",
+      "title": "前11月EPS達5.64元！蔡明忠、蔡明興尾牙撒60萬紅包 台灣大併「資訊服務龍頭」營收衝1943億 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQUTdPS3FkS3N3TWEzeTBFbjltek9hZU9yUlllUXBHcWdyMGNmNmU2Q1FQQ3lJTXMzUE5HTExkdmhzaHkteXlDbVhpMXBFd3U2ejcxQkE4NkpKZmZFZDdXZEdVdlZhNkF4S1plYnV2LXFkRFhVb1NDSzFSNEdZc0UzYWpndEI4azhreVQtTm9fZFFZUjBURHlkV1R3cmJXb1BRd3dRakdDby1OODdreDhaWkZFNl8yX2tRWEtMTW1SR3QyZXNZZU1HOXRxdE4yLU1IYTNGY002SDVnQUtIUlgzS1FaTFRHdmlzRVJVb01rZW5pdUE0RlpxbzA5a1pZaE1LZXE4TE0yVk9EMTRaNXVtck1mWnhmc1FvaVJqSUtBOENJNE56a2VVTWkzYV9aeE13dlBER042amFRNnhxeklCak5TRUJRV3JtRE5hRjc1T3phMUZiYlg0TXZoWTdzdw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-25T17:15+08:00",
+      "published_at": "2026-12-26T08:04+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% - LIFE 生活網",
+      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxONW1oQzZNSmZzZG85ano1ZVJyb0lkcGZRVllyT1RSQWg2X1U3Wm1rZWx4dE1BYTI2SlhRLXNXdUZmYUlqdzgwZWdNN3BpQlV0bEViZ0c2cXhXc2hheXNwc2JwUldzZmhNbEN4U1J3QWxralYwR1dDa3hOSGJRMWIxcHAwdTNiSmZnM2NIQWlVSHh0Q3MwVVJTaGE0M1JFNThqTGFIZll5WDhZUjVHcEJreTM4ajNvQjRCbXB6MWVMNVZHdTRhSE5UbWxJWldkbi1nc2FjVEs1WHBPNEhwZkV5bDBkN0xjVjZZbm5WRGJ3eUxrQ19ySmx0T0Q4WmNDMUVKWUxVYmtWZTBtc2ZoNlljbnpNaVhJVW5NZTBHMk9zbGloNl9LelhxaWdvcFRSaXgzdDd2bGwtemM0Z2ZXR09iQ0dZX1BTajhyQ3o0NnlXZXdXSHpmSExraTRjc01BVDFpVWlOcXFIdEs0NW1YSWJxYjVHUFBLZ2s?oc=5",
+      "source": "LIFE 生活網",
+      "published_at": "2026-12-26T06:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNQ3YzeThWM3Nwa0otTEJKNU9XLWtfTjhPUGtzemNMbkcwWlBkQUczQzZhYkpjaU41THJGUElpQlhVZXdiaWFQaFNFNXc1ckE5OEVNOHpvaXY0TVJhaXBGTFBIamZMNjBxVDZhanB0ZlRmS3NrbXFfd1M0MldLS1VlV3ktemNyRzJEYmVxU280TXJLN0JTSFJLZ1dMdXpkdkV5d3pJcV9oZnhJYjFZckhiSGtoVjFMSFBlaFJRQ2cxTGF4bGJSeTMtWXVSa3I5dl9Mb1NjTGhlWlo0R1NFb1Z1dDQ0eVNHNmpkNWtGRkxBeng1SkU0VTdIaGtqUW1YMG9pSFZ4R1NVN3RlZDZrNEZJSkJTMlI5a09tVzRvcWFSaHUyVjhUMWdMUVFCQUxzU0oyZENWaERrOXludFhWRlUzRDJYMF9ESm5FZWdnWEdESG5lazRoeDh5WU00cTFoUUplMFBJVXhWUWV6bVlPZlBtb3l1QVcxTmk2cUs1enpoaEVLMnY2aDg0dzZhZmZkMmZMdWRoREpSa1d1ZzV6cER2ZkFVSXEzOFFJUTE4MzM5UGtRdWs3bW15UnM3YktwY0dkeGFYN0ViZmFQbk5zdUotOEQ1ZEcxLXpZTUZaZWR1WU0yOFI1a2FWSWF0bTRzR0ZjU3JWaXpURHNJZw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T06:50+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Market Research Predicts Samsung’s HBM Market Share Will Reach 40% by 2027, Poised to Overtake SK Hynix and Regain the Crown - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RF9hbzBPUlJGcndyeTlzWWt0ZXByRXUxV3JWejRRcm1qcEM5QmJIVE9lb2tvSUI1RHhrLXplODdtX04tZmdpdVVOUTlWcTd6ZWcteW1RbTVNbVQ0NG95VlpJUkRBeVU5UTRN?oc=5",
+      "source": "mashdigi.com",
+      "published_at": "2026-12-26T06:21+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Yusin Holding Corp. Market Cap – TWSE:4557 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Rzk1Wk1kcHVrMDk1ZVBWczVQYzlzWDQ0UmN1QkNsWGdWaXA2QlZBTzNUTThGdFV4Nmdic3l4SGxKTFRzMGcyMmJuSU5WbW9QUm5QODBtdUdobHlSNkJkQWNGT3Y0M1QzRDNuM0Iwc3BTQjJCWmc?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-26T00:52+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -180,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "盤中速報 - GALA大跌11.94%，報0.0009美元",
-      "url": "https://news.cnyes.com/news/id/6705192",
+      "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
+      "url": "https://news.cnyes.com/news/id/6701052",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T02:20+08:00"
+      "published_at": "2026-12-26T09:30+08:00"
     },
     {
-      "title": "鉅亨速報 - Factset 最新調查：Coinbase Global Inc - Class A(COIN-US)EPS預估上修至-0.23元，預估目標價為151.00元",
-      "url": "https://news.cnyes.com/news/id/6705190",
+      "title": "2026台灣五大消費趨勢 網家：高階3C產品需求成長",
+      "url": "https://news.cnyes.com/news/id/6705143",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T02:15+08:00"
+      "published_at": "2026-12-26T09:10+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-26T05:56:22+08:00",
-  "checked_at": "2026-12-26T05:56:22+08:00",
-  "news_updated_at": "2026-12-26T05:56:22+08:00"
+  "updated_at": "2026-12-26T10:18:46+08:00",
+  "checked_at": "2026-12-26T10:18:46+08:00",
+  "news_updated_at": "2026-12-26T10:18:46+08:00"
 }
