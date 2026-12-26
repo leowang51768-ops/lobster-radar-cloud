@@ -6,14 +6,14 @@
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
-    "全球市場正常｜關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
+    "全球市場正常｜Military Commercial Joint Stock Bank Market Cap – HOSE:MBB",
     "全球市場正常｜下周台股挫咧等？川普點頭簽晶片管制法夜盤急殺 分析師喊V轉上看42000點",
-    "全球市場正常｜台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
-    "全球市場正常｜台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法",
-    "全球市場正常｜台灣大尾牙祭千萬獎金 董座蔡明忠喊朝年營收破兆邁進",
-    "全球市場正常｜2330 台積電 - 13萬點🥶🥶🥶https://tw.stock.yah... - 股市爆料同學會",
-    "鉅亨網｜美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-    "鉅亨網｜工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力"
+    "全球市場正常｜台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺",
+    "全球市場正常｜台積電晶片機密遭鎖定！美媒揭中國三招：派間諜、設人頭公司、靠走私！",
+    "全球市場正常｜印度晶片夢遇大麻煩！業者看重台積電 疾呼在台設「半導體大使館」",
+    "全球市場正常｜00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題",
+    "鉅亨網｜2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火",
+    "鉅亨網｜輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢"
   ],
   "markets": {
     "US_SOX": {
@@ -79,10 +79,10 @@
   },
   "active_news": [
     {
-      "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-25T19:23+08:00",
+      "title": "Military Commercial Joint Stock Bank Market Cap – HOSE:MBB - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ib3Y4Ym82U2VtWWdkSmJVNU4wZmo1azZOM1p4UlRFOUNiV3BLZ2Y3ejQ5YUFlNmFtcHBmSDJqVVhvZkVfcHZNb3Q2QkNDRmx0RFpiQjJoblNZMm5wdzRKQklxdDdRQTRsdjFJaDY1SklKTjZS?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-26T01:00+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -95,18 +95,42 @@
       "risk_score": 0
     },
     {
-      "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVprYUpMblY0Q1EtSUtGd3lMeEgwaThvMHpXS3J1RUx0dkxhblFNWGlqVm5VbDR5NDB1SW1WRENLZUZXSnNEOUlDTHhiOXhLOHp2bWRzT3gtYVBqaFFIYnlKSEpxN01IMk0tVUk1dWFUb3gzLW5ra2ZzcU5GYnJXYTZ4NDdNQkdiNXJNVmdhWVZDbG5DYnI1QVNWa3hlSnYwTjlvQTFaUndrTVJYNW5uYWZ1Vi1MOUFvcnRsQ1lmdHBsYkFwc0ZJam1mX0VoUDJWMXpZc09VZmZNWWt6RTVzZkdJamRIM2VMVGFpcnVydExHcFBCbXc5cUE2b1JCLUVEMm5zZHJpN2xWZjJJWTdYblkzNXdjb28wMU80R0x1dTZPbWFBamNudF83Nm9INjNkMmVKR2p0aDRKbHcwZndlTFNpYWtENHVjUzN5SWd2S01sV3NOdDBpVlpQTHQwU2VxV2U2eHNpbjJKdVU?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-26T16:07+08:00",
+      "title": "台積電難複製、更無法武力奪取！法國自媒體：中國攻台猶如經濟自殺 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1YLUtkUUQ0V09TV3YwZnplWG85WnZFNUwtN2ZNeU0xVFlPdWMxdDVkQS1waF91MTdqUlV0QWUzOHQ5eHJtQkd5UjlKd01aX3h2WEJLYlRTSks?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-26T21:52+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNU1p6MzFEYlZ6c005YmNfZ0owZmM0ZWdlMDBINjY4Nl9zYkFrcVM2aE5hOVZoWm1oODFLSkYySkdOczZ5Z0VJdkNyc3FVb2paUkRFMUtVZ1BjRFpHVnFxajRyTVhfcDVhVjRuMS1fcUtSS0FyNGRkcmg2QzdlcDU5NmNvdGswQ0lubnZTUjZkSWM1NHRIa3BXbl9TN081VTE5d3NiTVFGQzdoR1dKV0NPRHJ1aThTQnFGMW12QjJBR21HWTl6NmZYMzFQQl9hZ3lHRm1yWEtmWDZ0MjhDLUpEMGtmcks3WjdQakdNSHpxM3FxeDUxVnBBUUZzY3hPcFBEN2Z5S3NzNFJxWHNJZElZWlhmLWtnZ2M3QTZmOWYwMVVER2F6M1ZaMnZmZk5VR1ExVXdPR2NtUkJnSkpZOGxKNHkzdGJTdERUX08xLUdvVjV0bmc1N2l3U1d3bzZKZTJobUtZanBXZXhvTHdPWlFmRUFvNmRrS19WVjIzU243MVZMX2JaNVN2S1pab2FiWGY3eXZqUHYwNjM5YzV6cjNVZVZOT1dJeXEyMG96UVhmRlV5c19tNXQ5bW9UbGRsUXVjYmlyNHljRHpDd0FDZWJMQQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-26T15:25+08:00",
+      "title": "台積電晶片機密遭鎖定！美媒揭中國三招：派間諜、設人頭公司、靠走私！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8tZWtTV1ZQSTB0bXJvOGZ6X0xFVzJ6cFNld0I4TVNqcVdXV1Jqb3IwUl9XSU1UX3RKXzdtN3hla0FmdEpTYk5nU1pzMUg?oc=5",
+      "source": "JUKSY 街星",
+      "published_at": "2026-12-26T20:34+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "印度晶片夢遇大麻煩！業者看重台積電 疾呼在台設「半導體大使館」 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iTXlkM3B6S2VYWHRCZWdSMGZiSnlWTGNSYVBkWklFS2J1NV9FcFpLSDd6Ni1hTUREX0ZmczdOVmxzWV9NVmVNb0lFOXRNLUlnQkJlOVFZdTg?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-26T19:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMXVRLTkyclpOZ0FQaGxTOEtYNkhzLVpuZHE5T1V6ZExtWEczTWlwNnVTQ1FmVzlPV2RhNk1oNjV0RUNwZVNpOWZiVXM2RjNZVm5QSHAwVnpzYWl0QTVCWi1xbUJTdUVON2xGOTFjQTh4NUpZY1dLY0lMRE04T0dSZmdRRUhsdzJ2Um5DWVVaRnlvZ3Z5OG1zc19WaEM1RGExb3FKZWdPTGIwa09tWVpqSW93blVXSGZmV0RLZVRTR0VLQ1lURm5fTURFN0hXNlJFMThvV3c0b0JkVUpQUnRSNmZvZlRaTDAzUWU4UVFzaHhjbzJGVTdVR1dUNEhUallqeVRQejlUYUR2ajFrMkJMQ0k5Uk1DcjFvQ2lsREh1MWxEcFQ2U250R3M1ZlotMTE4X0llNkpkcjVjU29XbVZEb25iWW9NWk8xYl9IN3NLYnkzMXlhSlBWSjlOWlRFSFBSbThFdVdqVU9qVUtPRDhBUUc3N3RUeDZpMjJBZWlzeTB6OFZqemtBUWhBeFUtbEtreUhEaEg2YUFrN1pmSlNWVW1CY1JycVNBVkRzZFdZaHlHcjFpSDh3aWF3?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-26T18:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "何麗梅捐贈台積電股票 為教育注入永續力量 - PeoPo 公民新聞",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBycEZjdngyX3ZqRG4yLWlDX2E4VlBLb0dBaWxKYWMwR0JUMV92QXRWRk45S2pSMlpMWndtYUI4b1l4WDY0TER4Wg?oc=5",
+      "source": "PeoPo 公民新聞",
+      "published_at": "2026-12-26T17:44+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -119,10 +143,26 @@
       "risk_score": 0
     },
     {
+      "title": "台積電發行69億元綠債 用於綠建築支出 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5YU3p2WVNBWTd6QmwwTWNYNkNoM2JzY0NLeFd1cVVsM2dRbm1GNzgxenQ0ZHk1WUJpT3FuQTZfeU9nOWlRakNYX3FrM3JqYnoweDJscE9OZGo?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-26T13:02+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "2330 台積電 - 13萬點🥶🥶🥶https://tw.stock.yah... - 股市爆料同學會 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xaHkzeEthb3FMLWY0WGJreGkteXBFMF9QSGxzS2lVbG9SMUR5b1M2RnN1X0pfTTBWODVQR0lJdllDbTNvTzJBdmt4elMzM2Z6WHY2NFk2VVQ?oc=5",
       "source": "CMoney",
       "published_at": "2026-12-26T12:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股10萬點不夠看？吳嘉隆喊13萬點起跳：台積電EPS要站上300元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxQUFpFUU1XdDNrcE5TUXZhb1pZaG0tdFFhenBzVTNOMDlQSFd1WmhPV0dZZ3pYdUxDcDhuNnFkRC1yWmRxeWN6R3VqZWEyZm05d3JWbWswOUQ1MFBpQjRJcEtsM1g2dFV3YjZXU3JOUWJfNVhrTTZxOE5VOGFJeS1nUGx3Y1ZHMXhnZTlGZ0IyWDN4anpLRmxjbmpYQjJ0V2xmOGExQ2dQVTVETDgwOWlSQlpQaE9qemU3TEwtcDNkdEFva2UtRVdEMnYycFpQV0FCODN4dHd1VkdTajh6SjN4ZWVib0JydE5Mem9na0RicmZxRHp3Z1pjNC05TUJrSnB1eFNTekJhVVVBdUJXQjhKWlpfckxVdDNtV1pZU1pBMlJsV1RSSjBjQTJCZTFoeHJTOC1xRmpNcFR4VEt0MHVJLTV3QkVYSXJhb3ZGaFl6WVhuVmIzR2Q2aVRQc2FOSkZRWnRKRURtdktlaDgzdEQyMklJWQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T12:05+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -133,65 +173,25 @@
       "published_at": "2026-12-26T11:43+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 - maygoddejia.com.tw",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQml3OHFBbEtFNDJGcEkxTFFfRWZRVzhVRUV4TVBWVmJNS3BGQWdGZkdEcUllQ21wX2I1OHZRcmU2eFgyTVJMWVdzcUhpS3BTT0FVcmdrRTRhbmZNTUJzWjNESHhtb0ZWd0piX1hhbFl0a3B6WGRicC1uZVlzMUE?oc=5",
-      "source": "maygoddejia.com.tw",
-      "published_at": "2026-12-26T11:00+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股12/25休市，12/23、12/24買股票何時扣款？元旦前想收到賣股款，最晚12/29成交 - maygoddejia.com.tw",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5JbjRJUEJDc05xTWhRZ3JHcTkxSnUySzhOTDcwTkhlVVN0aVhmQ05icnpXSlpSMUx2U3dhT3R0S2g0Q2g2b0xQMV9vNnNVZDl2N3lyaTg3VG9jYkNsSzhfdklhdlYwa09PcG4zdVRtX2RVMVlLYVVuTXhB?oc=5",
-      "source": "maygoddejia.com.tw",
-      "published_at": "2026-12-26T10:00+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "2026台灣五大消費趨勢 網家：高階3C產品需求成長 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxOTndlZmxpejZrbjZIY2VGUFdfM2JjX1o1eTBEUk9Sdm02bmIzY2w5MGhmdlY0ZEd4bENDLTVfWkRWWERTdWFNLVFtRmFkZU5wMFh5U1ZNY3Q5ZkpBMUZKeDZVUDNyRE1jOGtHeTF2THhJZkpzRjJOS0xNUGJ0TC0xa2dnSkk4WGtJcm1jUUprR3YtVWZTMEY4MXM4by1GWXpnUDFKc3BLc1BGV3htSVdKSERobXVHZkk0QWdoWDQtZWdPSHlzX1Z0UGhjNlVvR0N2WHQyTVRyVmVobGlvMk1McUJiSDh4dnRNZTRCQjl6blZXQ3NibUJ6TVIxeFdYcmdZOFZiVDNQZzB0TGhublZzNG40ODlrOE5zLTdWOWdzdmZ5NXFCUEQ3dmhpbWI5NUZCYW90Y2JJaTFIa0EtZFE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-26T09:56+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國獵取台灣晶片技術 紐時揭間諜、人頭公司與走私手法 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE41NXJTYXl5QnFpOW9NdkNyZkhkTDBvY3ZUenh5VVE0cTFhTWNXWlA0a3JpT0NTelNCV01iZFpaQnQ5V0s1WUgtR25Gb0UxNFp5b2I2TG04Yk4?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-26T08:12+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "前11月EPS達5.64元！蔡明忠、蔡明興尾牙撒60萬紅包 台灣大併「資訊服務龍頭」營收衝1943億 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxQUTdPS3FkS3N3TWEzeTBFbjltek9hZU9yUlllUXBHcWdyMGNmNmU2Q1FQQ3lJTXMzUE5HTExkdmhzaHkteXlDbVhpMXBFd3U2ejcxQkE4NkpKZmZFZDdXZEdVdlZhNkF4S1plYnV2LXFkRFhVb1NDSzFSNEdZc0UzYWpndEI4azhreVQtTm9fZFFZUjBURHlkV1R3cmJXb1BRd3dRakdDby1OODdreDhaWkZFNl8yX2tRWEtMTW1SR3QyZXNZZU1HOXRxdE4yLU1IYTNGY002SDVnQUtIUlgzS1FaTFRHdmlzRVJVb01rZW5pdUE0RlpxbzA5a1pZaE1LZXE4TE0yVk9EMTRaNXVtck1mWnhmc1FvaVJqSUtBOENJNE56a2VVTWkzYV9aeE13dlBER042amFRNnhxeklCak5TRUJRV3JtRE5hRjc1T3phMUZiYlg0TXZoWTdzdw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-26T08:04+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
-      "url": "https://news.cnyes.com/news/id/6705370",
+      "title": "2026年國際局勢回顧：美伊戰爭、委內瑞拉、川普爭奪格陵蘭、俄烏戰火",
+      "url": "https://news.cnyes.com/news/id/6705373",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T17:10+08:00"
+      "published_at": "2026-12-26T22:10+08:00"
     },
     {
-      "title": "工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力",
-      "url": "https://news.cnyes.com/news/id/6705393",
+      "title": "輝達市占率恐降至50%、OpenAI將換帥？矽谷投資人預測2027年AI 20大趨勢",
+      "url": "https://news.cnyes.com/news/id/6704992",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T14:30+08:00"
+      "published_at": "2026-12-26T21:10+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-26T17:51:25+08:00",
-  "checked_at": "2026-12-26T17:51:25+08:00",
-  "news_updated_at": "2026-12-26T17:51:25+08:00"
+  "updated_at": "2026-12-27T00:19:44+08:00",
+  "checked_at": "2026-12-27T00:19:44+08:00",
+  "news_updated_at": "2026-12-27T00:19:44+08:00"
 }
