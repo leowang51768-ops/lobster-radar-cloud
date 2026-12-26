@@ -1,21 +1,19 @@
 {
   "schema": 1,
   "risk_level": "green",
-  "risk_score": 2,
-  "risk_reasons": [
-    "多則市場負面消息同時發酵"
-  ],
+  "risk_score": 0,
+  "risk_reasons": [],
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.93美元 -0.4%（高於常態，觀察）｜布蘭特原油 88.22美元 -2.7%（高於常態，觀察）",
-    "全球市場正常｜Military Commercial Joint Stock Bank Market Cap – HOSE:MBB",
     "全球市場正常｜關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場",
-    "全球市場正常｜Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed",
-    "全球市場正常｜Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,00",
-    "全球市場正常｜台股12/25休市，12/23、12/24買股票何時扣款？元旦前想收到賣股款，最晚12/29成交",
-    "全球市場正常｜2026台灣五大消費趨勢 網家：高階3C產品需求成長",
-    "鉅亨網｜「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
-    "鉅亨網｜2026台灣五大消費趨勢 網家：高階3C產品需求成長"
+    "全球市場正常｜下周台股挫咧等？川普點頭簽晶片管制法夜盤急殺 分析師喊V轉上看42000點",
+    "全球市場正常｜台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列",
+    "全球市場正常｜台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法",
+    "全球市場正常｜台灣大尾牙祭千萬獎金 董座蔡明忠喊朝年營收破兆邁進",
+    "全球市場正常｜2330 台積電 - 13萬點🥶🥶🥶https://tw.stock.yah... - 股市爆料同學會",
+    "鉅亨網｜美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+    "鉅亨網｜工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力"
   ],
   "markets": {
     "US_SOX": {
@@ -81,14 +79,6 @@
   },
   "active_news": [
     {
-      "title": "Military Commercial Joint Stock Bank Market Cap – HOSE:MBB - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9Ib3Y4Ym82U2VtWWdkSmJVNU4wZmo1azZOM1p4UlRFOUNiV3BLZ2Y3ejQ5YUFlNmFtcHBmSDJqVVhvZkVfcHZNb3Q2QkNDRmx0RFpiQjJoblNZMm5wdzRKQklxdDdRQTRsdjFJaDY1SklKTjZS?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-26T01:00+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
       "title": "關稅底定 台積電帶供應鏈赴美 工具機與機械大廠全看好北美市場 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxOVEVBODlIM1lSX2drbWVjRlljcnV4enY2MWpLM3Z0SGdXSVF4MFdPczZuWmIxVVVZR1BCQWNnMkJaejZXdmlJVEhfZmdVV2RvNzdlWmF2YnQwYXB1ZnRVQ2ROczBBTTNYQ0tYUFpqeUVIUmg4NFpaZjZxWTFuTmRGQThBWGY2MTlpZUhNNVJBbGNPWkxLNU9wZ1ZZZmZkM3BoY3pNZFMwa1A5MHIyMzRIU0dVTTBBSk9ZaEtRUE1ZcFpqWUJMdkJib0hpU0hDTjJ4MWdPZFU3OHlicXcwLUU4OFMzWk5PaDhwbTB6NTNNTzNqSmpTSmt1a3pIejFxMUJoZWJ2UlhxQ1Rhc192eldld2tqWUt1WU9OZEEwbTNWRlNrdG5PYk5aUHhhbUZWWHJlQW9YSjhaWTBGcGFsRFBOLTF1d3ByQVJ3bjhUR0E3NGVqenBWT0taYnNZN1dmUW5lZVc5Vk1yalVJSmhaQW03VnM2M1hnejlQOFJqM1EtZlA4RnA4WnVCODR0NHJodnQ0TVlmekp4YmxZRkgyVTBGUS1ZclB4S1pDU3VQMlhn?oc=5",
       "source": "Yahoo股市",
@@ -97,19 +87,59 @@
       "risk_score": 2
     },
     {
-      "title": "Nikkei 225 Barely Holds 60,000 as SoftBank Falls Nearly 2%; Korean Markets Closed - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQXZpemRHTkdWT1JPYjVRa2diXzdwNHhUc1EzMWZWUUZaN3RjdjU2WHhhWDNBWERiYWZ0YTNoUTF5Q2lGUFQ1NFQxa1lWdldYUl9YcUM2U052NU0zVU5WTFZrNFJsYzBEUjUwRkR2WVR1LWRDNzRpb2NrSHZBdWNUUm8wVk95alIycVJuNUVGN3NOYU13Vm5Kb1VRT3NzSDdPNEVpU1Z2NE5sbEFxMjgyNlcxVU1kaGdWVXhONjVR?oc=5",
-      "source": "HK MoneyClub",
-      "published_at": "2026-12-25T16:36+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "title": "下周台股挫咧等？川普點頭簽晶片管制法夜盤急殺 分析師喊V轉上看42000點 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxNQ3ZxRjQ4dlYzUXFMdVZkbUt6dUEzMHMyX0YxZUN4SWZjWnFmSXE5RXR1WVl4RXhnbW5PZkJBdUVVX0lTZ1V2RkExS0k0UkEyYW1PdjBHeUpLRHpaVjNNVzlRSDBwWXFUVzZ4dkxIY0doblBBR2p5YUFzSUVwRDVIWlFSbDNDVXZfQTNFVGR3MFhTQTFwOTZfSDFyWTQ0UFZhQXBfcmI2TU5xYXIyVGFvV045U01QMlVnYWZ4bVZvb2tVbC1DNVF1dGJyd0VpVmljMi1qcnpJYUN4bFh1aVdCVDFGeDNWWmRlREY5aDlWV2hwSndoM2dyV1paRjZYa29nTTdDSXN0OGNwT3dHOXEtSFRuc1ItVzZoUGdiVnk3c0Q2TmVVWklIUklOTm9leWhSNFN6aUpIOGxfZlJ3cGd3M2hUZjJ1UW9RanN6RlJqaWlZUjNwMHgwVWgyOTFGaWpWX3I4aGhFQXhWRmFJY2t4WTVDM3dUb0lFdTBZemxLcXRnOHA3SHdiZndjSmVoUFpBS01JbjZrbE1oS0liRXc4QUJ1ZDdTaW9CbVg2Sm5RdGxtTnM4YWtUUVJGbkN3UmdOM3c?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T13:00+08:00",
+      "importance": 3,
+      "risk_score": 0
     },
     {
-      "title": "Han Jianhong, Chairman of the Board of Sanjiang Chemicals China, increased his holdings by 1,000 shares at a price of HK$3.07 per share. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNk5tQlpOR3RCSl9vUFpOdDdUWWNtVXRzNVpVNC1USHBHT1RCVi1sX3kwYkVPRWk3M0c2YTdndmJ4VEs1RERpRUNGb3V2MUtCU19HV1R1R3k2b0hkOUk0MWJRN0hBNnlqRDdqQ1hfXzN0WlJQRkg3ekVHajdQLXY0MEJrdEZGd0hzNFJ3QlkzWTVpWHp4S1R0eUduWUxLQTQweHd5cXNnSGI?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-25T13:21+08:00",
-      "importance": 3,
+      "title": "台股1月底拚4萬4點？外資橫掃「這15檔」台光電EPS暴增165％受青睞！奇鋐、旺矽也在列 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6wJBVV95cUxOQVprYUpMblY0Q1EtSUtGd3lMeEgwaThvMHpXS3J1RUx0dkxhblFNWGlqVm5VbDR5NDB1SW1WRENLZUZXSnNEOUlDTHhiOXhLOHp2bWRzT3gtYVBqaFFIYnlKSEpxN01IMk0tVUk1dWFUb3gzLW5ra2ZzcU5GYnJXYTZ4NDdNQkdiNXJNVmdhWVZDbG5DYnI1QVNWa3hlSnYwTjlvQTFaUndrTVJYNW5uYWZ1Vi1MOUFvcnRsQ1lmdHBsYkFwc0ZJam1mX0VoUDJWMXpZc09VZmZNWWt6RTVzZkdJamRIM2VMVGFpcnVydExHcFBCbXc5cUE2b1JCLUVEMm5zZHJpN2xWZjJJWTdYblkzNXdjb28wMU80R0x1dTZPbWFBamNudF83Nm9INjNkMmVKR2p0aDRKbHcwZndlTFNpYWtENHVjUzN5SWd2S01sV3NOdDBpVlpQTHQwU2VxV2U2eHNpbjJKdVU?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T16:07+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股明年上看57000點？股海老牛點破投顧報告「1關鍵」別急著興奮 親曝操作心法 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi0ANBVV95cUxNU1p6MzFEYlZ6c005YmNfZ0owZmM0ZWdlMDBINjY4Nl9zYkFrcVM2aE5hOVZoWm1oODFLSkYySkdOczZ5Z0VJdkNyc3FVb2paUkRFMUtVZ1BjRFpHVnFxajRyTVhfcDVhVjRuMS1fcUtSS0FyNGRkcmg2QzdlcDU5NmNvdGswQ0lubnZTUjZkSWM1NHRIa3BXbl9TN081VTE5d3NiTVFGQzdoR1dKV0NPRHJ1aThTQnFGMW12QjJBR21HWTl6NmZYMzFQQl9hZ3lHRm1yWEtmWDZ0MjhDLUpEMGtmcks3WjdQakdNSHpxM3FxeDUxVnBBUUZzY3hPcFBEN2Z5S3NzNFJxWHNJZElZWlhmLWtnZ2M3QTZmOWYwMVVER2F6M1ZaMnZmZk5VR1ExVXdPR2NtUkJnSkpZOGxKNHkzdGJTdERUX08xLUdvVjV0bmc1N2l3U1d3bzZKZTJobUtZanBXZXhvTHdPWlFmRUFvNmRrS19WVjIzU243MVZMX2JaNVN2S1pab2FiWGY3eXZqUHYwNjM5YzV6cjNVZVZOT1dJeXEyMG96UVhmRlV5c19tNXQ5bW9UbGRsUXVjYmlyNHljRHpDd0FDZWJMQQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T15:25+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台灣大尾牙祭千萬獎金 董座蔡明忠喊朝年營收破兆邁進 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_AJBVV95cUxPZmZYYkI0dndJamxxSnptU1o1MEtYd3gwcEo5RFhyWllVZ0hJU0FBRlpkYkE1aVRLWWpUUEV4bmpGYmJrUEVMTzlBb0syYmM4RTkzcnc3aUhHeGhUZjVnSkpiSnhIMFpYVmxsR21hcE50UERfSlh0SFN2QjdGRDQ1Rm1ZT0VLT0s3M1FGdkxYU2JULU5HRUlGTDAta2NYTjNUbldDUE1ERXAxdjVmWW9pX0Q3Qm5HOXd0NlZybTU0ZWM0c0V4a1JtemJYRHl4cmxiQjBQVzUwd25VZklWcnVyMWFJNUJ4QnVWQjVyY3ZRaGEyWkNLYnRvcGtXOUx0el9jTDd6M09EakE5TmtLQ3FRMlBfRTk1eE5yMFBNNkgtUGpCZEtRRXFZeXVMa2NkTmNXMDExRU43eWVyQ1JOcm81OHZYM0FxNWZGUFZ1VkI3V3VranNDRTM1WVk0N2FXUHlnMWhXVHREWGM1S3VSaDQ1UGUzNUljTDNCQmJCXw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T13:14+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2330 台積電 - 13萬點🥶🥶🥶https://tw.stock.yah... - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xaHkzeEthb3FMLWY0WGJreGkteXBFMF9QSGxzS2lVbG9SMUR5b1M2RnN1X0pfTTBWODVQR0lJdllDbTNvTzJBdmt4elMzM2Z6WHY2NFk2VVQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-26T12:45+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "入行兩年也賣出破億豪宅？台北豪宅買氣連三年漲原因「大解密」 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxQTEd6N25hUmdjb0s4emxvdHNZMU82Sl9YTDlFaHNqQjdVMVFFZkZ4UHJHaFE1bVh2QldCMTdCZHFUS1g5YzJvR3hydC1TUDFqbF9yUWpaa0xNRjBCaFdFY2RXMThXVzM2V2JHdk5abE5QckV2Rkwwa3dvb29NTE1fSnNPbC1JNnA0c3RBZ0ZaYXp4VXRKZTVxQ3VyWEtYb3RJYXN6UFNnS2VweFJybTU2S0xfRld2djlQWGhyeHFoOGRYbldnWHVWTDBCa0VuQU9jOEF5ZVVfRnVwMlg3LUROUG5EVTlNanBmRGU0Z29mVlhsTzloblNFMURZR1ZyLTV3b2U1UTFYUUgxTzRlRVhHN1BaYWNHX19DUFNacU1OTXY1TEhzUUNoaDNfTWJkRUxYZEtOTkRFYlQtQ25ycmxGdzJkTkdGSUpqa21TVlJBUW5wdDVSR0hFNnJLLVBVSFVMNUREbXVLck5hNVN5aUdKMmZGZ2dRVmFtSmUyNDdVZWNQbm5PUzF2MFFDUEdDWWJBVFRudXNB?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-26T11:43+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2027台股2/1封關！年前想拿到賣股款最晚哪天賣？錯過封關最快2/15交割 - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1PQml3OHFBbEtFNDJGcEkxTFFfRWZRVzhVRUV4TVBWVmJNS3BGQWdGZkdEcUllQ21wX2I1OHZRcmU2eFgyTVJMWVdzcUhpS3BTT0FVcmdrRTRhbmZNTUJzWjNESHhtb0ZWd0piX1hhbFl0a3B6WGRicC1uZVlzMUE?oc=5",
+      "source": "maygoddejia.com.tw",
+      "published_at": "2026-12-26T11:00+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
@@ -143,57 +173,25 @@
       "published_at": "2026-12-26T08:04+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "美股連兩週收紅走高 中日股市週五聖誕交易清淡同步跌逾0.6% - LIFE 生活網",
-      "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxONW1oQzZNSmZzZG85ano1ZVJyb0lkcGZRVllyT1RSQWg2X1U3Wm1rZWx4dE1BYTI2SlhRLXNXdUZmYUlqdzgwZWdNN3BpQlV0bEViZ0c2cXhXc2hheXNwc2JwUldzZmhNbEN4U1J3QWxralYwR1dDa3hOSGJRMWIxcHAwdTNiSmZnM2NIQWlVSHh0Q3MwVVJTaGE0M1JFNThqTGFIZll5WDhZUjVHcEJreTM4ajNvQjRCbXB6MWVMNVZHdTRhSE5UbWxJWldkbi1nc2FjVEs1WHBPNEhwZkV5bDBkN0xjVjZZbm5WRGJ3eUxrQ19ySmx0T0Q4WmNDMUVKWUxVYmtWZTBtc2ZoNlljbnpNaVhJVW5NZTBHMk9zbGloNl9LelhxaWdvcFRSaXgzdDd2bGwtemM0Z2ZXR09iQ0dZX1BTajhyQ3o0NnlXZXdXSHpmSExraTRjc01BVDFpVWlOcXFIdEs0NW1YSWJxYjVHUFBLZ2s?oc=5",
-      "source": "LIFE 生活網",
-      "published_at": "2026-12-26T06:54+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電2027年產能傳全被搶光！AI伺服器增速恐驟降至8％ 專家示警：2028年恐迎產能過剩考驗 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi-gNBVV95cUxNQ3YzeThWM3Nwa0otTEJKNU9XLWtfTjhPUGtzemNMbkcwWlBkQUczQzZhYkpjaU41THJGUElpQlhVZXdiaWFQaFNFNXc1ckE5OEVNOHpvaXY0TVJhaXBGTFBIamZMNjBxVDZhanB0ZlRmS3NrbXFfd1M0MldLS1VlV3ktemNyRzJEYmVxU280TXJLN0JTSFJLZ1dMdXpkdkV5d3pJcV9oZnhJYjFZckhiSGtoVjFMSFBlaFJRQ2cxTGF4bGJSeTMtWXVSa3I5dl9Mb1NjTGhlWlo0R1NFb1Z1dDQ0eVNHNmpkNWtGRkxBeng1SkU0VTdIaGtqUW1YMG9pSFZ4R1NVN3RlZDZrNEZJSkJTMlI5a09tVzRvcWFSaHUyVjhUMWdMUVFCQUxzU0oyZENWaERrOXludFhWRlUzRDJYMF9ESm5FZWdnWEdESG5lazRoeDh5WU00cTFoUUplMFBJVXhWUWV6bVlPZlBtb3l1QVcxTmk2cUs1enpoaEVLMnY2aDg0dzZhZmZkMmZMdWRoREpSa1d1ZzV6cER2ZkFVSXEzOFFJUTE4MzM5UGtRdWs3bW15UnM3YktwY0dkeGFYN0ViZmFQbk5zdUotOEQ1ZEcxLXpZTUZaZWR1WU0yOFI1a2FWSWF0bTRzR0ZjU3JWaXpURHNJZw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-26T06:50+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Market Research Predicts Samsung’s HBM Market Share Will Reach 40% by 2027, Poised to Overtake SK Hynix and Regain the Crown - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE12RF9hbzBPUlJGcndyeTlzWWt0ZXByRXUxV3JWejRRcm1qcEM5QmJIVE9lb2tvSUI1RHhrLXplODdtX04tZmdpdVVOUTlWcTd6ZWcteW1RbTVNbVQ0NG95VlpJUkRBeVU5UTRN?oc=5",
-      "source": "mashdigi.com",
-      "published_at": "2026-12-26T06:21+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Yusin Holding Corp. Market Cap – TWSE:4557 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Rzk1Wk1kcHVrMDk1ZVBWczVQYzlzWDQ0UmN1QkNsWGdWaXA2QlZBTzNUTThGdFV4Nmdic3l4SGxKTFRzMGcyMmJuSU5WbW9QUm5QODBtdUdobHlSNkJkQWNGT3Y0M1QzRDNuM0Iwc3BTQjJCWmc?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-26T00:52+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "「晶片美元」接棒石油美元！皮塞克：亞洲資金流向美股 AI熱潮無論續漲或破滅都吃虧",
-      "url": "https://news.cnyes.com/news/id/6701052",
+      "title": "美銀預測2027美股、美元、黃金和原油：標普500恐先跌後漲、10年期美債殖利率上看5.6%",
+      "url": "https://news.cnyes.com/news/id/6705370",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T09:30+08:00"
+      "published_at": "2026-12-26T17:10+08:00"
     },
     {
-      "title": "2026台灣五大消費趨勢 網家：高階3C產品需求成長",
-      "url": "https://news.cnyes.com/news/id/6705143",
+      "title": "工業富聯鄭弘孟：2027年聚焦「3S」策略 強化四大核心競爭力",
+      "url": "https://news.cnyes.com/news/id/6705393",
       "source": "鉅亨網",
-      "published_at": "2026-12-26T09:10+08:00"
+      "published_at": "2026-12-26T14:30+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-26T10:18:46+08:00",
-  "checked_at": "2026-12-26T10:18:46+08:00",
-  "news_updated_at": "2026-12-26T10:18:46+08:00"
+  "updated_at": "2026-12-26T17:51:25+08:00",
+  "checked_at": "2026-12-26T17:51:25+08:00",
+  "news_updated_at": "2026-12-26T17:51:25+08:00"
 }
