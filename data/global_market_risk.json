@@ -7,13 +7,13 @@
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.63美元 -0.8%（高於常態，觀察）｜布蘭特原油 87.94美元 -3.0%（高於常態，觀察）",
     "全球市場正常｜經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力",
+    "全球市場正常｜【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續",
+    "全球市場正常｜AI鬧錢荒》點名台股12檔指標股 央行示警：AI榮景缺現金",
+    "全球市場正常｜經濟部指中小企業逾171.5萬家 專家解讀小公司爭取AI時代媒體曝光關鍵",
     "全球市場正常｜台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！",
-    "全球市場正常｜管中閔警告台積電美國廠恐掏空優勢！科技專家「一秒笑出來」喊對賭：賭多大都可以",
-    "全球市場正常｜台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
-    "全球市場正常｜台股封關前有望攻4萬3000點？網友看法分歧",
-    "全球市場正常｜超車中國！台灣狂銷美國9.7兆創34年來首次 AI神助攻占對美出口增額94%",
-    "鉅亨網｜大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
-    "鉅亨網｜本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據"
+    "全球市場正常｜個股概覽 | 個股 - 股市",
+    "鉅亨網｜〈熱門股〉切入碳化矽加速轉型見成效+集團作帳行情 台化股價周漲4.16%",
+    "鉅亨網｜盤中速報 - Dymension大跌12.26%，報0.01美元"
   ],
   "markets": {
     "US_SOX": {
@@ -87,10 +87,42 @@
       "risk_score": 2
     },
     {
+      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-28T00:53+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "AI鬧錢荒》點名台股12檔指標股 央行示警：AI榮景缺現金 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MVJ1ZFg2b0ZtRWdMRThrWm5EdDJrUFMxdlJWMXQ0VzRtcm55UDRzNUxwY2Mwbkk4NzdoWVZLS2ZRRDBCb3ctck80Wjd6SlhPdjhKWlhNRjI?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-28T00:51+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "經濟部指中小企業逾171.5萬家 專家解讀小公司爭取AI時代媒體曝光關鍵 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOZ0VONnFkWmpjWDNzejRvcDZaaTJ2X1RyT0o3SDVGNlpNaldSMkE2QnQ1em0zSWxmZlhma3dZUm1TaFUtNEw4UWtXN0UxQzdFcDFoVDBzWUo1WnR3NHZGNEhocGpwX1QwS3ZsbzlPN2JQNHFpQ3p0b2lRVjNwZS1zYmdBSHFLYzRwN0J0Q2d4VnNIamtIVGFiV2hlaHFhbWkxeDd3b1ZPOVFyZHR0cVJvNGl5OVI1VmREOF9DVExTYVZtanFhejhycW4yX09vZmtHbDIzTkVjTHlIYjRyNTdiYjRMUHRBWGdQUXpPRjJ1YnI0YVRaMVdUbW9nVm5NZTdoZi1LcGdGcDFQVzNBVjZzeFlBWVo0Z0hVZUMtUkN2NTh0VUFaYjNoRERSUFpUNnBOVG54Ri1nV2VrWHJRb3FjM1A0aHhxbFlvVF9FalE5azBsZDI5QVZQYXNKRXEydGppa3NKdi1QM2lqZ3k5aWs4VlQ1VzcxNElaVnBsN3hpeU10SlRFdm82MnBBU2xVV1loUFV4VzFvSmZsZlE?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-28T00:11+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！ - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OTkNjajJ5Tl9TNFdzdzVTZ0NvMTNIYVlhRkxxM2NJVmM1YnhlTDBGcXBhZ1J2ckNOaUNNMVRzU0FJZUNmcHduLXREaU8?oc=5",
       "source": "JUKSY 街星",
       "published_at": "2026-12-27T21:33+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "個股概覽 | 個股 - 股市 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-27T21:32+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -107,14 +139,6 @@
       "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQbjFKNnpzaGlOdV9haHgxZl9WUnJQN2tpM29JaXZOV2cxQ2dNV2ZXOEhUdHkzLUJZbmczcWhraTRGNnQtaXlUY0w5SzVZMENsNDdlU1RLbWZwYXpsSGk2U1QzVVdVQXV5bHdCbXNFNlh3ck1BOWFFclFzenhmX0FoY0wxUGxDRUVDU2hubVpuNi1XYVZxVHRWS0d4TlE1MG9nTkhLTkFobDU5d29kX05yRGxabzdKRlAxd0xELTczam4zTXgyZmdDX19BQk9iLVNHRF9jYVVwRmlPc0l5YkJoY1VzREZsOTd3ZDJxTVpxZWZxYzJfMmpaWkM0OVVuaXE3UmhmTWRMaFluME0ycUdydEVYQXdWdXdaa1J4bi1TVDlNTld1aHhQTzRidTlsRjNNTFVlWklkdUU5MUlySUNPOEZ2Ti1yY2VSaDBIM2c5SGVRR1luWEdNODZyRERfdHhtRmdJR3lPQWMxLTZzdlhsRHNSS1NCNVdudDVyVFlPNVpPVU5mUUF0X0tST1ltQlVFRlJpTWZfTmlvRkR3LUNkTEwzT003NWUyMzA4UWVB?oc=5",
       "source": "Yahoo股市",
       "published_at": "2026-12-27T18:32+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股封關前有望攻4萬3000點？網友看法分歧 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93X3pwMmRkYnZIUHI5SnUtUnVMNzRaaHVFX0Z6Tm1ITHByOU50V0N3Zzc2NEwtSXIxZ1htMXRQZUJkb0g0UjJ2Qmp1ZDh2blIzSE80Z2tta0I?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-27T16:55+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -149,49 +173,25 @@
       "published_at": "2026-12-27T14:18+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOcG0wZVl1c1JQZHZub2FqeW9GdnNHOWRWUWFaUVRscC1xZlZSdF9mN0YyejZYOUZGbDNyNW1hb1l4VHIzb19CanpSNHJ5bDlYNkxpLUZWV0kxQzRTRFFBRTA5VVI0dW1fNUlPenR6NG40c1ZyMl9QMmxWak9SR3RiNTBNQWE2VFNhTUVoWEh5dlFiNEstVjMzSndJd1BTQkxtMVFYSnFHeTBqdmkxU1hWeUZzOE90LXhfcGxnbzl4NGVieUR5ZTVLeFFzUGV5bl9TSjBrMUlJM1BRNHFnN3NWb1pfS09KUGpMVHVueW5DS3pPUEM0TWJablE2OURZZTRrR2ZYcGRGb3pQV1ZqMkZna01mNm9ieGUxVlhSdndHZmZDdkduc2lLWjJicmxUdw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T14:05+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電先進製程布局台南 成大半導體學院育才!開箱無塵室 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPZm5yY0Rwa1NrdzJsTGZ1Z3JXb0dKMTZ0bnktc04wTWMwTTBnX3RPTUxFbUJkbHRMR0UxaWpRSG9MLV9MWFpZdzlzUk55cWtsdEkzT0YwSENHbEpNN3IzNlItOVdMSi1URS1COGl5RGVSa1ZBWXU3NkZEby1XWHJNRjlNRkFEWFFMSFkxSkcxNFZROVhYT3FfazhrckFRY21OZk9Ydzg0cEh3aWtkLVNpM3Zkc3BaeUU4eWNDbzFVUHBYWmhrLXlFeHgwTnJFYWxWTkZxa1E4cFNFaE9uaHRybDQ0NW5PNzQzNTlIY0xtc3VqVng1TG83XzdKYXppREY2WTFkMnVOS2dqaHNiTmZ5SE9hQkE3aGFrTXM1YlR1ZFY4VHJfbURTN05HUDlZbEtPemFuNU01aS12aWFOa210SExlaVRRcTRBbldQUVFlZ1pDS2J2djJjWDE4LUhxTFdKV3VnS1ZkVjkwcjh3ZF9NR1VfV1pVU2NlYXZkS0Y1ME5tamd4X2lNajdB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T13:22+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電與供應商進駐! 亞利桑那租屋需求.商用市場攀升 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQVDk3MjFnc1dpSzZZYy00Q0pvMWJ0LVRpaU5EZ09JakFyOXNqRnBFUVVLRmF5ajdvVVN2dUR1R09sd1ZnUWNQdEc5b0N3R3JJaEE5cXQ5blppQVF1QU5zeUpVZHg4dkI1OUEzNWprdzgwQnhMNFZCYkZHaGdJbGhpb0o0YzBHNTZMT2E3bThmQWkyRC11djk1ejd4dXVrRHVwZTBndi1VQVdDWjc1N1pra0hhc0EzanRiZ0JpTzU3SHlWVmxfczhEZHdBSlkzYVBtZDZmQ2djemFKSmdiaUJod19VZkUwa1J1a2dsMGFnQ0VENVdfM2FJYXF0cF93Tkl0cV92VndKY3ZpR0NzcG1ielVCMi1tRUVhazVONURkejgzazZ1WUl3Y2lseFNCYzY0alhmTTR0Ukd1TTlsTmctMEF2cDJWS3BRZkxkZGwxVWJCaGpsQjlHTDJfQUlmcDR2cmpEZkczbHBpY0MtX0tOb29B?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T13:21+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
-      "url": "https://news.cnyes.com/news/id/6705780",
+      "title": "〈熱門股〉切入碳化矽加速轉型見成效+集團作帳行情 台化股價周漲4.16%",
+      "url": "https://news.cnyes.com/news/id/6706004",
       "source": "鉅亨網",
-      "published_at": "2026-12-27T22:10+08:00"
+      "published_at": "2026-12-28T02:54+08:00"
     },
     {
-      "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
-      "url": "https://news.cnyes.com/news/id/6705661",
+      "title": "盤中速報 - Dymension大跌12.26%，報0.01美元",
+      "url": "https://news.cnyes.com/news/id/6706000",
       "source": "鉅亨網",
-      "published_at": "2026-12-27T21:50+08:00"
+      "published_at": "2026-12-28T01:50+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-27T22:30:03+08:00",
-  "checked_at": "2026-12-27T22:30:03+08:00",
-  "news_updated_at": "2026-12-27T22:30:03+08:00"
+  "updated_at": "2026-12-28T03:42:14+08:00",
+  "checked_at": "2026-12-28T03:42:14+08:00",
+  "news_updated_at": "2026-12-28T03:42:14+08:00"
 }
