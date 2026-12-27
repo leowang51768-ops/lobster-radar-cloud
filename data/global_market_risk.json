@@ -7,13 +7,13 @@
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
     "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.63美元 -0.8%（高於常態，觀察）｜布蘭特原油 87.94美元 -3.0%（高於常態，觀察）",
     "全球市場正常｜經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力",
-    "全球市場正常｜股災加碼先備好資金與信心！台股網路泡沫時曾重挫67%！",
-    "全球市場正常｜台積電是最好的AI股票 外媒評點超能力優勢地位難取代",
-    "全球市場正常｜管中閔喊「台積電獨霸優勢」剩2年？她「下戰帖」對賭",
-    "全球市場正常｜台積電先進製程布局台南 成大半導體學院育才!開箱無塵室",
-    "全球市場正常｜00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題",
-    "鉅亨網｜美歷史上「0票反對」法案有哪些？對中出口管制獲331票全數支持、2027年供應鏈恐大震盪",
-    "鉅亨網｜川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州"
+    "全球市場正常｜台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！",
+    "全球市場正常｜管中閔警告台積電美國廠恐掏空優勢！科技專家「一秒笑出來」喊對賭：賭多大都可以",
+    "全球市場正常｜台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點",
+    "全球市場正常｜台股封關前有望攻4萬3000點？網友看法分歧",
+    "全球市場正常｜超車中國！台灣狂銷美國9.7兆創34年來首次 AI神助攻占對美出口增額94%",
+    "鉅亨網｜大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
+    "鉅亨網｜本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據"
   ],
   "markets": {
     "US_SOX": {
@@ -87,6 +87,54 @@
       "risk_score": 2
     },
     {
+      "title": "台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OTkNjajJ5Tl9TNFdzdzVTZ0NvMTNIYVlhRkxxM2NJVmM1YnhlTDBGcXBhZ1J2ckNOaUNNMVRzU0FJZUNmcHduLXREaU8?oc=5",
+      "source": "JUKSY 街星",
+      "published_at": "2026-12-27T21:33+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "管中閔警告台積電美國廠恐掏空優勢！科技專家「一秒笑出來」喊對賭：賭多大都可以 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQMktkb1lfQ2xmMUp6UkhQcXhfSW9paWk4bk5BbmpEQ01YSnhnbXNBVkpBT3NQYVpWdkhoYmdNZk1HMk1Ra3lVNktVV0NrX1FZSGUwS0NETHQ2WUE2MDI0SmxVSFk2aUFEeE9rVTJMcTRDX2NoTFdfaXllYkthSi1sWWxyOHZiNEZndE1RdjlTQXo2eGJzeTA3NHJoVENzSDVSb0FPZDBLN18wNWVkRjVPem8xdTd1RWRnZ0RWc2VxMTR5dGJFUnM3b3VFbndwN19yQ201dmJtcThkZUsxNGVmaF9aWUIwQ1hJazIySUd6dE4xUXk2NkE1RVlINkNPWGdKUWhXaWRGcFF3RnFKWmRzaDNDLWdNMlJuNUh3NDlnbkVZcWliVU9kaHhVUFdiV0dvaU5jaU1PRWdFYnNhMEpLNXJRNXRScmMtSlU0cERLUkltVDA4RUJsSG5JNG5OeEVoRFltRmZjZ2RtT2ZtMDlNc25MWGx5cmlwczRYMUQ2ZXNJMnJtdTRrREs1aGkxSzNqcEZqemdvYkxCdUZsRW8wTksxS2JjT2F3VlhJQ04ybmVucXhpSTZkOHlDbkdJRU4zRVl6ekhWN1FBTE1PUWF4ZEJieXBUY1c5VmI4WGtWakVIdzJCdEQ5VWtPMXo?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-27T18:50+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQbjFKNnpzaGlOdV9haHgxZl9WUnJQN2tpM29JaXZOV2cxQ2dNV2ZXOEhUdHkzLUJZbmczcWhraTRGNnQtaXlUY0w5SzVZMENsNDdlU1RLbWZwYXpsSGk2U1QzVVdVQXV5bHdCbXNFNlh3ck1BOWFFclFzenhmX0FoY0wxUGxDRUVDU2hubVpuNi1XYVZxVHRWS0d4TlE1MG9nTkhLTkFobDU5d29kX05yRGxabzdKRlAxd0xELTczam4zTXgyZmdDX19BQk9iLVNHRF9jYVVwRmlPc0l5YkJoY1VzREZsOTd3ZDJxTVpxZWZxYzJfMmpaWkM0OVVuaXE3UmhmTWRMaFluME0ycUdydEVYQXdWdXdaa1J4bi1TVDlNTld1aHhQTzRidTlsRjNNTFVlWklkdUU5MUlySUNPOEZ2Ti1yY2VSaDBIM2c5SGVRR1luWEdNODZyRERfdHhtRmdJR3lPQWMxLTZzdlhsRHNSS1NCNVdudDVyVFlPNVpPVU5mUUF0X0tST1ltQlVFRlJpTWZfTmlvRkR3LUNkTEwzT003NWUyMzA4UWVB?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-27T18:32+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股封關前有望攻4萬3000點？網友看法分歧 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE93X3pwMmRkYnZIUHI5SnUtUnVMNzRaaHVFX0Z6Tm1ITHByOU50V0N3Zzc2NEwtSXIxZ1htMXRQZUJkb0g0UjJ2Qmp1ZDh2blIzSE80Z2tta0I?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-27T16:55+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "超車中國！台灣狂銷美國9.7兆創34年來首次 AI神助攻占對美出口增額94% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOR2tzUHhXa05ZcVJ4LURvSXY0dnN6aWU3WXYzenJFd1Z6czdHT1ZwbkVpZElUNnppaWl1V2dnWFc0aWNyOFlZTEQyWjlmZDFHZThvaGJ0d2RyU3Rxb0dYLXV3bV9CQWlEcW9XWU54Q0MySm1DUGxMd1ZteUtVNTZJTHdtdDloUE1qbndWV1VSR1Fucmw1NmFxTEpmakx2SUlpUkJBSGdkckVMbXlmdmpNajA4a3FCVkZhN0t0Vml4T1NEa2xFYjdoM1hjSlZWYVV2UlVzbWpxSndhbi1Ecjd5bjg0cHFYbWpySENGb3A5MmNvYmlxdzBST0hydWxwVFpoTXFJMzFWWkxJSjA2ZHM1cV9QdEhVQzZTMWU3R1pvcHhUemxoNW5SRHNmSFVPNEI3U3I0a1R1S0tnUHpVTmhJajI3R1BOaXNhdEJJU3dTQ3B1TjFrWVZYTV90Z2NzcERFT0pEYWJFdVFwWl9JRkNCcmJySF9xRmtUTTFUQUFkUEQzdFF0aklwdjRMR3c4b3YzLXNtNlI2X0VzelBQYjNzRzdn?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-27T15:40+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、0056 元大高股息、00631L 元大台灣50正2、009816 凱基台灣TOP50、2330 台積電 (1020)｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxPby13U284WGdmcUNsVmI2LTFFRmp4M0ZDeGh0Zlh3M0U4cDgtMHlVeEliUm5meEt1Q3Uxckk0MlJ3ejMxSUdNMC0zUnJ5SWRzN0JfeEtlVHZwY0JsNlRlLTRKV2tsYTlOaXA5ODlwbjh3bUhhTkZwaUhlN0l3RzNibGdRQ0xWOFJEWDRsdEJmR191OHkzdUUxQkNRaUgwcXdrU1EzM2pId1hWSUdHZ1VEYUNHSWJSTFJmQllfRXpQSGVHVlFoODlhUnBCTEl2cmxGVGtac3MzRFcwX08tVmdXVFh2em1ESHcyaWJtYldLdmJZQkpPNU41WlphSzA4QmgtS1ZjaFN4cjZjODAtNll2QURvZHpSalkwNk9UZDROOTUxREIyVUZxVzg1czlDOEtLYWpKTkZCT2dObUxUczFJYXhiRTJIQnRaZjUxTU9ZUWcyaFRMT1ZmdklSYl9PZ0JoS0E2QzkzT09XaE93NW5jQTAzcXotVUt5VDdMMUJvTTBWU1BWLXRMNnkzOGc0WG0wUW5IODBfU0FwY2FRSDNFQkhCY1BSaGdYSTkyV2VNWWdTcXVMUzU1TXNwZkprSUZYeVlKTldTVmtsX3RZN3FLbTRVbTdXUThLTGRPT1VHV2l2LS02ZzRjR3JCS2N2RzVBc1o1NXFpMGlvR3Nsbm9zT0dzQWJCYjlvR0lOQ3RvY3Y2UV9sSGZLbHpTVlI2MHVidS1vMW4zU1F2dmwxT01Fb1VFQ0NxcHkwUE1DVHJnc2I1TXlacklUdkFVRjVGb3pQSEZiN3VNY2laLVhpSEE?oc=5",
+      "source": "永豐金證券",
+      "published_at": "2026-12-27T14:57+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "股災加碼先備好資金與信心！台股網路泡沫時曾重挫67%！ - JUKSY 街星",
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zaU9WdzRzN0J4YU1HQ0JOa2dNd0VDOWMySHFJMWxSZEVSenZxX3haMDZWRjZFdEVjX1BHQ1lESl9FNkJsN1VFcjBDeU0?oc=5",
       "source": "JUKSY 街星",
@@ -95,9 +143,9 @@
       "risk_score": 0
     },
     {
-      "title": "台積電是最好的AI股票 外媒評點超能力優勢地位難取代 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NRi1nb1pVR3pzZFpWQzREdW80ZTVvQTAtVlBvT2gzaFRsNkJhTWM0eEl2YzNxSUM2elNxVnNDZGNiOFBaR2FHS19GS05ubVFWa3B0MlFEY3c?oc=5",
-      "source": "自由時報",
+      "title": "台積電被點名最好AI股 外媒評超能力地位難取代 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIUlR1UjFCN0t0NlQyZzRiSnBTa3JWRDNEeHMtTnkxYTN1RDByaW9HMlpZQlFPTGF2b1lFMTJwcmREcF9RTjNoRVRBLU04MktUbkU2UzFXZjJMWVhnVlZJ0gFkQVVfeXFMT1RMNFBrMkwyM1lCaEZNNVhaSHVCTDJpUlVKYk51MkpZcHlJNUR0TTFENEhDSF8zeTVaTkloRTdiTkc0UFNHdGxJaU1lY2RFUDNfYTZENTBMMERseGhUZWN1cWV0Mg?oc=5",
+      "source": "自由財經",
       "published_at": "2026-12-27T14:18+08:00",
       "importance": 2,
       "risk_score": 0
@@ -119,58 +167,10 @@
       "risk_score": 0
     },
     {
-      "title": "00881 ETF配息制度大改！2026年12月再除息一次，明年改6月、12月配息｜股市話題 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiugNBVV95cUxOMXVRLTkyclpOZ0FQaGxTOEtYNkhzLVpuZHE5T1V6ZExtWEczTWlwNnVTQ1FmVzlPV2RhNk1oNjV0RUNwZVNpOWZiVXM2RjNZVm5QSHAwVnpzYWl0QTVCWi1xbUJTdUVON2xGOTFjQTh4NUpZY1dLY0lMRE04T0dSZmdRRUhsdzJ2Um5DWVVaRnlvZ3Z5OG1zc19WaEM1RGExb3FKZWdPTGIwa09tWVpqSW93blVXSGZmV0RLZVRTR0VLQ1lURm5fTURFN0hXNlJFMThvV3c0b0JkVUpQUnRSNmZvZlRaTDAzUWU4UVFzaHhjbzJGVTdVR1dUNEhUallqeVRQejlUYUR2ajFrMkJMQ0k5Uk1DcjFvQ2lsREh1MWxEcFQ2U250R3M1ZlotMTE4X0llNkpkcjVjU29XbVZEb25iWW9NWk8xYl9IN3NLYnkzMXlhSlBWSjlOWlRFSFBSbThFdVdqVU9qVUtPRDhBUUc3N3RUeDZpMjJBZWlzeTB6OFZqemtBUWhBeFUtbEtreUhEaEg2YUFrN1pmSlNWVW1CY1JycVNBVkRzZFdZaHlHcjFpSDh3aWF3?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-27T13:06+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-27T12:15+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股波動牽動年節送禮預算糕餅業搶攻K型消費| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nbVAxRkxFS29wSW9wVGM1RU1WU2tNbnl4dmljelF5UDNPcTliWXB4QmVjRFE2Tjd3TFVsMTdpUjBvRVlRYjFUZzlPN3dIMlNFM2JkMUhVNWgwZDJ3bXc?oc=5",
-      "source": "中央社 CNA",
-      "published_at": "2026-12-27T10:23+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "美股多收高台指期夜盤跌投顧：晶片管制添變數| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9zNVRQbGtMWnF0ZVlMdHc5ZWdmQzhjckxROXRISTJDckVERE8xTFNSUlA1OWRWLWpfR0Vhd1dYbkh2OVJ5MTdQaDI1YzZEZ3lQSWxvMzFXYk9UdDRKV0E?oc=5",
-      "source": "中央社 CNA",
-      "published_at": "2026-12-27T10:14+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "日月光投控(3711) 今日股價與討論 - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBiUU5vSjVjU3NDT3dXYUYzN3lfd1VzQl80eExZSVo4eHR1UldON3o1am01b3hEekVlU2xtdTM3ZDRrNmR5QzNEb3IzaTdiQ2s?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-27T10:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "00919新兵爆發！「這檔」被列新成分股獲投信青睞…股價突破94元登量價王 盟立在手訂單200億元衝刺 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMingRBVV95cUxOcE50aWl2ZGVLakVSek5MdVktMzdzN1drNXBnRW9OREIwd1VFUV90SFRDc1U3SHg4b01BTkw5cFAxZTlPVmlhblYwRlBZU2Z4YWNhU3FuaG1WbGFoVW44ekd5QmNCaHhxVThLTnJPaW1TVVg0Wlh0a3U0TjNPN1dFUEVoX2k3cU5ZN2hZRmtFTlZjTGk5RHdfVHhULTZ6blYwUmpjaDJEZV9zTEgxMWxEaDJMbDBCNXRrNmJWdmdXOWozakFQcS1GTk9OMEZTNmhKSk1kWnVqOU9ITXZRRVU3Nm5WMkt4dWRDWHlnc1E1a0RiQ1hGVkhiVGJ1YXI0MUNVdGtfbkV3TExqYXpRX1hlQXJJbUNPUDR4Sms3ejFHdjBrdVdQS1Nfam9ERlRFaTFyRjZ6LXBmMlBwWWFEckhuVWMtTDBRLUdMQ1Q5Qlh3SWhLWnhvWkFZTkdzanhBOVJtX0dGaDlxTEg3XzJQM1ZabWdXNHdxREIwakhjbFZ6Vm1HdjdQMlE0REdrcTlJeWtIWmNWWERtNmtVbVdpT2RkdU5CclhhNktzRnROZUp3YzhNdGZEc2plXzBNQmNrYVFOeVdMTGFPNEhYakpfdDdMaGl4c29YLXIybkgtX0JLQU5EZlZONW5VcUJ2a1RyYTk1dXVzd3JldWNUUlc3Ylc2bno1cHFKUTk2ZWRJdUxuYmx5WXFiSGRWSER2RlRSQQ?oc=5",
+      "title": "台積電與供應商進駐! 亞利桑那租屋需求.商用市場攀升 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8gJBVV95cUxQVDk3MjFnc1dpSzZZYy00Q0pvMWJ0LVRpaU5EZ09JakFyOXNqRnBFUVVLRmF5ajdvVVN2dUR1R09sd1ZnUWNQdEc5b0N3R3JJaEE5cXQ5blppQVF1QU5zeUpVZHg4dkI1OUEzNWprdzgwQnhMNFZCYkZHaGdJbGhpb0o0YzBHNTZMT2E3bThmQWkyRC11djk1ejd4dXVrRHVwZTBndi1VQVdDWjc1N1pra0hhc0EzanRiZ0JpTzU3SHlWVmxfczhEZHdBSlkzYVBtZDZmQ2djemFKSmdiaUJod19VZkUwa1J1a2dsMGFnQ0VENVdfM2FJYXF0cF93Tkl0cV92VndKY3ZpR0NzcG1ielVCMi1tRUVhazVONURkejgzazZ1WUl3Y2lseFNCYzY0alhmTTR0Ukd1TTlsTmctMEF2cDJWS3BRZkxkZGwxVWJCaGpsQjlHTDJfQUlmcDR2cmpEZkczbHBpY0MtX0tOb29B?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-27T09:06+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "0050從116元慘跌至82元！同樣1萬元竟能多買40％股數 達人「揭2招」降低回本門檻 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxQX2J0NUNBMkx4azd0dlVJMEFuM0xWa1Y0MHQ4NGV1YWtFbkxTTGpKSTI4UzR4YnJ3VjBmNTNnWkJIc2lJVllFZ3hyYXZXLTg5SjZpcG1BRDhyZjBGbmF5M2lydzFJZS1GSk5tcjAwR3U1endrVkl4VlhqRl90WEhqbGhhanJfNUZXOVdMaHptYjJJOTY2ZXQzZnA3VklCNVFnUlJ3TkhHUWpJNlJhelVOVDNHc3Z6R3U5RERPeGhlYV9vY3N5MVJ4R2s5V2lhZDM5dV8wRGQ0UXVFSGJYWXhweHhRV2F5Q0pDT3dZWlpaRjdrY1I3WGxCdXkyQmtBVXBVUzBoUllWODVpdFlSei1WbDZoNGtoNU9yeE1LQmFlTWRBWmlET2hIVjl0UlV0M0FtdEx2LUFZR3dnTjRpQmlWNnlaRUtFZnBoa1E3VGRGdURuODZTajlLaThXVDVuczZFZEE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T07:03+08:00",
+      "published_at": "2026-12-27T13:21+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -178,20 +178,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "美歷史上「0票反對」法案有哪些？對中出口管制獲331票全數支持、2027年供應鏈恐大震盪",
-      "url": "https://news.cnyes.com/news/id/6705567",
+      "title": "大摩估機器人市場將達25兆美元！點名減速器、稀土與電池商機",
+      "url": "https://news.cnyes.com/news/id/6705780",
       "source": "鉅亨網",
-      "published_at": "2026-12-27T14:10+08:00"
+      "published_at": "2026-12-27T22:10+08:00"
     },
     {
-      "title": "川普要對古巴動手了？美國軍艦逼近海岸12公里、逾12架空中加油機進駐佛州",
-      "url": "https://news.cnyes.com/news/id/6705754",
+      "title": "本週操盤筆記：美國聯準會公布紀要與亞洲經濟數據",
+      "url": "https://news.cnyes.com/news/id/6705661",
       "source": "鉅亨網",
-      "published_at": "2026-12-27T12:08+08:00"
+      "published_at": "2026-12-27T21:50+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-27T15:08:54+08:00",
-  "checked_at": "2026-12-27T15:08:54+08:00",
-  "news_updated_at": "2026-12-27T15:08:54+08:00"
+  "updated_at": "2026-12-27T22:30:03+08:00",
+  "checked_at": "2026-12-27T22:30:03+08:00",
+  "news_updated_at": "2026-12-27T22:30:03+08:00"
 }
