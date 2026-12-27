@@ -1,19 +1,21 @@
 {
   "schema": 1,
   "risk_level": "green",
-  "risk_score": 0,
-  "risk_reasons": [],
+  "risk_score": 2,
+  "risk_reasons": [
+    "多則市場負面消息同時發酵"
+  ],
   "ticker": [
     "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
-    "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.63美元 -0.8%（高於常態，觀察）｜布蘭特原油 87.94美元 -3.0%（高於常態，觀察）",
-    "全球市場正常｜經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力",
+    "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.42美元 -1.1%（高於常態，觀察）｜布蘭特原油 87.64美元 -3.3%（高於常態，觀察）",
+    "全球市場正常｜華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
+    "全球市場正常｜華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
+    "全球市場正常｜Southbound Capital Tracker | Net Purchases Exceed HK$1.3 Billion: Increased Positions in China ",
+    "全球市場正常｜〈財經週報-台股看盤〉台股評價歷經修正 明年從普漲走向分化",
+    "全球市場正常｜〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
     "全球市場正常｜【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續",
-    "全球市場正常｜AI鬧錢荒》點名台股12檔指標股 央行示警：AI榮景缺現金",
-    "全球市場正常｜經濟部指中小企業逾171.5萬家 專家解讀小公司爭取AI時代媒體曝光關鍵",
-    "全球市場正常｜台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！",
-    "全球市場正常｜個股概覽 | 個股 - 股市",
-    "鉅亨網｜〈熱門股〉切入碳化矽加速轉型見成效+集團作帳行情 台化股價周漲4.16%",
-    "鉅亨網｜盤中速報 - Dymension大跌12.26%，報0.01美元"
+    "鉅亨網｜970起！今年AI網攻事件暴增15.7倍 2027年全球資安支出上看860億美元",
+    "鉅亨網｜不是AI讓人失業？亞馬遜裁逾萬人後員工總數仍增長4% 旺季用人規模更高於過去三年"
   ],
   "markets": {
     "US_SOX": {
@@ -68,23 +70,55 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.63,
-      "change_pct": -0.8
+      "price": 80.42,
+      "change_pct": -1.0
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.94,
-      "change_pct": -3.0
+      "price": 87.64,
+      "change_pct": -3.4
     }
   },
   "active_news": [
     {
-      "title": "經濟強勁難敵升息逆風 明年台股告別AI獨秀、考驗選股力 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6VTFaQ1ZOaGNLVHJfVmdrNi1UTmpNS0tfMFI3eVM5VkJzbUpXWUI1bWkxa1cyRDU0cnFzTVZOR1N5ckNLWVU0eGhLMUhMTUFSdU1HM1l2OHU?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-27T11:20+08:00",
+      "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點 - 蕃新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wNVR0T2RzNExGamtmWk9DT0otOGVCMm1xcm9BSGZSSjEycTlkbDQ3a3BNSllMYWJ2Ty1nVG1kVUV1ZEVWeDlDYnZCUGZ2UnFRV2c?oc=5",
+      "source": "蕃新聞",
+      "published_at": "2026-12-28T06:51+08:00",
       "importance": 4,
       "risk_score": 2
+    },
+    {
+      "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQ0x6aXVOTHBIajlLeGF2M0x2NE5iOWktd0IyS2VBV3J3Y0FGNENsVWNrWUZjV1RncHpYVlhJUnJyUlJ0OTAzUDlmbkxOM0Z6bWhwOFZ0MTlmU2NpM2F2WmJMZGxRX2dseDh0UmFseGZUR0RmSEdkOTA2ZlUxUzVmMEt0dnBiaFprVmFCTjR1Ykw3T0NrUWN0TFhaR2F0ai14ZHJQUWZ5cVpjb19CQ1IxcU1EWXBRamtuZ0U1TjB3T0lNZG5SQ0M1WXc0SlNzUVJsMnhxQWs2V2pTUmRDSExKSTg4bjJoUFB6MWxtWDAzUC02YVVibGhDYmx5RDd2ZGhWd19ock1CcWVDUXljbGtFNHNjUmlPTzhRMUVTVmpweUVsbXd3ZFRFQ1llZElQQ1V6djBWam5QWFVkWEVwUnpaX2pXaW5UTlNCcWxKWUM5TFFJc0Mwa2NidU1pakNSUTVsdmVUWW11WQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-28T06:51+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "Southbound Capital Tracker | Net Purchases Exceed HK$1.3 Billion: Increased Positions in China Construction Bank, While MINIMAX Sells Off Tencent - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTlXQ2I4aTZGSElVT3hNcmI2NGs0ejlPVDFQR0tiU0R6Z25kdkR4MDNDZFVJNDM1d2NxRjJna1lsS0MxSEt3T1pYOVg4Uk0xWEdVQnVZTThScXpDcURPYnBXa21OTXN6cVdBMENXMllFTmJ2TERQSFkwQ1JVeVBIdjY4NGhDVWtyTXEyWDFQQWxObkhuU0xRX0xLS2wwWTd0UnJFNlBNVV8?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-27T18:27+08:00",
+      "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "〈財經週報-台股看盤〉台股評價歷經修正 明年從普漲走向分化 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iTGdBVGZaZEh5MlpzcElkSFBFQ0JHdC1EN2Y3VVZmQm1VZUQ5X2xrSzhlNjRJRG1XclcxZGdqZmQ3WnpxRFJZMVVGNUM2NFgzb29IckxXdTE?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-28T05:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxORXV4TXFmbE56STB6ZWFsNElWbk05eFRrZVV2LWN6UUV3eFRWeDJLa19jZ2RTODRsZG8ycEJBQWVFb1NGRE9jUjVBWFkwRlVpRUJVQ1lNR1hUWnFqUGR5Z29EMnlxUlY3U2VZdkZHYVUyeHpYM2V4U19pY0ZzYW9WcXRtcDdnTXhPQnRXUUV3c1c1MHBLRTFhYlNMY1plTmhmWkhfcHdZRlkwaG1iaFBOanNLc0pvanQ3NnBUTW5qaUlsU3Y0YVZneGl0LThZa3NEOVI3TjlsZDhXOVZWaEYxYU9Ia3dYMUNFQ3gzZ3RkMmVoaURVcE10cXBZWnFzY2pZZVI3blM5RDVjRjJjUVFjYmZTM1lzRll0SEpwU1JRWW45M1NVY3BrMzRrbi1pTHd1VW94a0lmZUVRZG5nbFBoaFJ4Q2d3bXYxVF9MRFRLUjh3bzRERmlDVGRPc29mUll2ZDhXOGZRNktsSnc5MGt4V19pRnU4RnoxX19ESzJNM2lFdDliT0QwX1UwRWp1QlNva3ItYTUwUDlHWjJuWndmV1EzdEdhR3ZOV2RtQXYtck9maVlpcHI2TTN5MUZBWnhZRXhJcUpycnd2bGtN?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-28T05:10+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
@@ -119,14 +153,6 @@
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-27T21:32+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
       "title": "管中閔警告台積電美國廠恐掏空優勢！科技專家「一秒笑出來」喊對賭：賭多大都可以 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQMktkb1lfQ2xmMUp6UkhQcXhfSW9paWk4bk5BbmpEQ01YSnhnbXNBVkpBT3NQYVpWdkhoYmdNZk1HMk1Ra3lVNktVV0NrX1FZSGUwS0NETHQ2WUE2MDI0SmxVSFk2aUFEeE9rVTJMcTRDX2NoTFdfaXllYkthSi1sWWxyOHZiNEZndE1RdjlTQXo2eGJzeTA3NHJoVENzSDVSb0FPZDBLN18wNWVkRjVPem8xdTd1RWRnZ0RWc2VxMTR5dGJFUnM3b3VFbndwN19yQ201dmJtcThkZUsxNGVmaF9aWUIwQ1hJazIySUd6dE4xUXk2NkE1RVlINkNPWGdKUWhXaWRGcFF3RnFKWmRzaDNDLWdNMlJuNUh3NDlnbkVZcWliVU9kaHhVUFdiV0dvaU5jaU1PRWdFYnNhMEpLNXJRNXRScmMtSlU0cERLUkltVDA4RUJsSG5JNG5OeEVoRFltRmZjZ2RtT2ZtMDlNc25MWGx5cmlwczRYMUQ2ZXNJMnJtdTRrREs1aGkxSzNqcEZqemdvYkxCdUZsRW8wTksxS2JjT2F3VlhJQ04ybmVucXhpSTZkOHlDbkdJRU4zRVl6ekhWN1FBTE1PUWF4ZEJieXBUY1c5VmI4WGtWakVIdzJCdEQ5VWtPMXo?oc=5",
       "source": "Yahoo股市",
@@ -146,31 +172,7 @@
       "title": "超車中國！台灣狂銷美國9.7兆創34年來首次 AI神助攻占對美出口增額94% - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOR2tzUHhXa05ZcVJ4LURvSXY0dnN6aWU3WXYzenJFd1Z6czdHT1ZwbkVpZElUNnppaWl1V2dnWFc0aWNyOFlZTEQyWjlmZDFHZThvaGJ0d2RyU3Rxb0dYLXV3bV9CQWlEcW9XWU54Q0MySm1DUGxMd1ZteUtVNTZJTHdtdDloUE1qbndWV1VSR1Fucmw1NmFxTEpmakx2SUlpUkJBSGdkckVMbXlmdmpNajA4a3FCVkZhN0t0Vml4T1NEa2xFYjdoM1hjSlZWYVV2UlVzbWpxSndhbi1Ecjd5bjg0cHFYbWpySENGb3A5MmNvYmlxdzBST0hydWxwVFpoTXFJMzFWWkxJSjA2ZHM1cV9QdEhVQzZTMWU3R1pvcHhUemxoNW5SRHNmSFVPNEI3U3I0a1R1S0tnUHpVTmhJajI3R1BOaXNhdEJJU3dTQ3B1TjFrWVZYTV90Z2NzcERFT0pEYWJFdVFwWl9JRkNCcmJySF9xRmtUTTFUQUFkUEQzdFF0aklwdjRMR3c4b3YzLXNtNlI2X0VzelBQYjNzRzdn?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-27T15:40+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "【零股排行榜】 盤中零股成交量TOP 20｜0050 元大台灣50、0056 元大高股息、00631L 元大台灣50正2、009816 凱基台灣TOP50、2330 台積電 (1020)｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMi3gRBVV95cUxPby13U284WGdmcUNsVmI2LTFFRmp4M0ZDeGh0Zlh3M0U4cDgtMHlVeEliUm5meEt1Q3Uxckk0MlJ3ejMxSUdNMC0zUnJ5SWRzN0JfeEtlVHZwY0JsNlRlLTRKV2tsYTlOaXA5ODlwbjh3bUhhTkZwaUhlN0l3RzNibGdRQ0xWOFJEWDRsdEJmR191OHkzdUUxQkNRaUgwcXdrU1EzM2pId1hWSUdHZ1VEYUNHSWJSTFJmQllfRXpQSGVHVlFoODlhUnBCTEl2cmxGVGtac3MzRFcwX08tVmdXVFh2em1ESHcyaWJtYldLdmJZQkpPNU41WlphSzA4QmgtS1ZjaFN4cjZjODAtNll2QURvZHpSalkwNk9UZDROOTUxREIyVUZxVzg1czlDOEtLYWpKTkZCT2dObUxUczFJYXhiRTJIQnRaZjUxTU9ZUWcyaFRMT1ZmdklSYl9PZ0JoS0E2QzkzT09XaE93NW5jQTAzcXotVUt5VDdMMUJvTTBWU1BWLXRMNnkzOGc0WG0wUW5IODBfU0FwY2FRSDNFQkhCY1BSaGdYSTkyV2VNWWdTcXVMUzU1TXNwZkprSUZYeVlKTldTVmtsX3RZN3FLbTRVbTdXUThLTGRPT1VHV2l2LS02ZzRjR3JCS2N2RzVBc1o1NXFpMGlvR3Nsbm9zT0dzQWJCYjlvR0lOQ3RvY3Y2UV9sSGZLbHpTVlI2MHVidS1vMW4zU1F2dmwxT01Fb1VFQ0NxcHkwUE1DVHJnc2I1TXlacklUdkFVRjVGb3pQSEZiN3VNY2laLVhpSEE?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-27T14:57+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "股災加碼先備好資金與信心！台股網路泡沫時曾重挫67%！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zaU9WdzRzN0J4YU1HQ0JOa2dNd0VDOWMySHFJMWxSZEVSenZxX3haMDZWRjZFdEVjX1BHQ1lESl9FNkJsN1VFcjBDeU0?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2026-12-27T14:53+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電被點名最好AI股 外媒評超能力地位難取代 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIUlR1UjFCN0t0NlQyZzRiSnBTa3JWRDNEeHMtTnkxYTN1RDByaW9HMlpZQlFPTGF2b1lFMTJwcmREcF9RTjNoRVRBLU04MktUbkU2UzFXZjJMWVhnVlZJ0gFkQVVfeXFMT1RMNFBrMkwyM1lCaEZNNVhaSHVCTDJpUlVKYk51MkpZcHlJNUR0TTFENEhDSF8zeTVaTkloRTdiTkc0UFNHdGxJaU1lY2RFUDNfYTZENTBMMERseGhUZWN1cWV0Mg?oc=5",
-      "source": "自由財經",
-      "published_at": "2026-12-27T14:18+08:00",
+      "published_at": "2026-12-27T15:53+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -178,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "〈熱門股〉切入碳化矽加速轉型見成效+集團作帳行情 台化股價周漲4.16%",
-      "url": "https://news.cnyes.com/news/id/6706004",
+      "title": "970起！今年AI網攻事件暴增15.7倍 2027年全球資安支出上看860億美元",
+      "url": "https://news.cnyes.com/news/id/6705967",
       "source": "鉅亨網",
-      "published_at": "2026-12-28T02:54+08:00"
+      "published_at": "2026-12-28T07:30+08:00"
     },
     {
-      "title": "盤中速報 - Dymension大跌12.26%，報0.01美元",
-      "url": "https://news.cnyes.com/news/id/6706000",
+      "title": "不是AI讓人失業？亞馬遜裁逾萬人後員工總數仍增長4% 旺季用人規模更高於過去三年",
+      "url": "https://news.cnyes.com/news/id/6705840",
       "source": "鉅亨網",
-      "published_at": "2026-12-28T01:50+08:00"
+      "published_at": "2026-12-28T06:30+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-28T03:42:14+08:00",
-  "checked_at": "2026-12-28T03:42:14+08:00",
-  "news_updated_at": "2026-12-28T03:42:14+08:00"
+  "updated_at": "2026-12-28T07:48:15+08:00",
+  "checked_at": "2026-12-28T07:48:15+08:00",
+  "news_updated_at": "2026-12-28T07:48:15+08:00"
 }
