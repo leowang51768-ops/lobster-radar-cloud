@@ -1,85 +1,101 @@
 {
   "schema": 1,
-  "risk_level": "green",
-  "risk_score": 2,
+  "risk_level": "red",
+  "risk_score": 3,
   "risk_reasons": [
-    "多則市場負面消息同時發酵"
+    "出現重大風險新聞"
   ],
   "ticker": [
-    "全球市場正常｜費半 +0.8%｜NASDAQ +1.8%｜日經225 -0.6%｜KOSPI +1.4%｜台股加權 +2.1%｜恆生 +2.1%",
-    "全球市場正常｜美債10Y 5.03%｜VIX 14.8｜WTI原油 80.42美元 -1.1%（高於常態，觀察）｜布蘭特原油 87.64美元 -3.3%（高於常態，觀察）",
-    "全球市場正常｜華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
-    "全球市場正常｜華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
-    "全球市場正常｜Southbound Capital Tracker | Net Purchases Exceed HK$1.3 Billion: Increased Positions in China ",
-    "全球市場正常｜〈財經週報-台股看盤〉台股評價歷經修正 明年從普漲走向分化",
-    "全球市場正常｜〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長",
-    "全球市場正常｜【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續",
-    "鉅亨網｜970起！今年AI網攻事件暴增15.7倍 2027年全球資安支出上看860億美元",
-    "鉅亨網｜不是AI讓人失業？亞馬遜裁逾萬人後員工總數仍增長4% 旺季用人規模更高於過去三年"
+    "⚠ 全球市場風險｜費半 -1.6%｜NASDAQ -0.1%｜日經225 -0.5%｜KOSPI -1.6%｜台股加權 -0.5%｜恆生 -0.9%",
+    "⚠ 全球市場風險｜美債10Y 5.03%｜VIX 16.1｜WTI原油 79.66美元 -1.6%（常態參考區）｜布蘭特原油 87.58美元 -0.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move ",
+    "⚠ 全球市場風險｜Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
+    "⚠ 全球市場風險｜華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點",
+    "⚠ 全球市場風險｜川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限",
+    "⚠ 全球市場風險｜川普直言「台灣就是中國」！ 硬推晶片管制法案 恐引爆三戰",
+    "⚠ 全球市場風險｜00929、00943換股結果出爐！台積電納入00929，中華電遭兩檔ETF同步剔除，12/29起正式生效！",
+    "鉅亨網｜AI晶片愈做愈複雜！輝達重整關鍵測試部門",
+    "鉅亨網｜今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9743.253,
-      "change_pct": 0.8
+      "price": 9677.782,
+      "change_pct": -1.6
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 25187.15,
-      "change_pct": 1.8
+      "price": 25004.54,
+      "change_pct": 0.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7430.93,
-      "change_pct": 1.6
+      "price": 7402.33,
+      "change_pct": 0.4
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50539.15,
-      "change_pct": 1.6
+      "price": 50481.46,
+      "change_pct": 0.8
     },
     "VIX": {
       "label": "VIX",
-      "price": 14.82,
-      "change_pct": 0.0
+      "price": 16.1,
+      "change_pct": 8.6
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60245.04,
-      "change_pct": -0.6
+      "price": 59947.27,
+      "change_pct": -0.4
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5246.43,
-      "change_pct": 1.4
+      "price": 5139.09,
+      "change_pct": -1.6
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38040.02,
-      "change_pct": 2.0
+      "price": 37870.34,
+      "change_pct": -0.4
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22697.41,
-      "change_pct": 2.0
+      "price": 22383.55,
+      "change_pct": -1.0
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.028,
+      "price": 5.026,
       "change_pct": 0.0
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.42,
-      "change_pct": -1.0
+      "price": 79.66,
+      "change_pct": -1.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 87.64,
-      "change_pct": -3.4
+      "price": 87.58,
+      "change_pct": -0.8
     }
   },
   "active_news": [
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Overnight After Trump Lets Tighter Chip Export Controls Move Forward Without His Signature — INTC, USAR, ANT, IREN Stocks In Focus - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPbXpQQ3o5czZRbTl1TXlEajdtbUEtY3JIX0d1MUNCbWRab1FIMHUxSmVDZVdWQW9kTEZXQUtoeFdJRmo5MkFMNmdjYmp1QXNBaDZSZFQwRm0xWnF6VWFFcHduMXpJc3dJeEZHMWtOdUFYUng1TGdNemtmQ2o2ZGhMbTRVQnNMcFRTSjRHbzlHeTlKVXZPT3NFMVd5MlZVWTdnMXVhMmM0NDFWZkVFZGFxTkIzYno3NTVEZ3JJS0Q4OWZkS0lMbFg1UFVyTG1RUDdHdDZRM2c1UnRna0RTQmo5MWZ3UmtSbGhibXNFVmVKNkE5VDVHMGcwYW5HTHJCLXN6bmRrbnpfTDBCUEY4VkxrQzRYOFpWUXNHbkZCQlVuSzY0blVXNUlOYXlldjNTbE41eWV4bnZVUDNSeEYyNVE?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-28T13:03+08:00",
+      "importance": 8,
+      "risk_score": 6
+    },
+    {
+      "title": "Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba - HK MoneyClub",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPUmVPYWhha0ZHcllFUnVuWjl5RmdDZWJsZ095bzVkV21ieW0xSmR3ZGx6bnh3Ry11VWxHbjZSeEppNXZJbWZpQU4wN3VoRVl2cUp5ZHBXcnMwWk15QVFvQTJaUE4zaU5JdTdTZXBOaG1EMlg1Z0JqTmRBZ0k0NGVrRkt0VFU1VDBMWHB0dGNiMThZdnIxU25pdzFBTnNuN3QzMkV5NGlPTDNIMzRZb0lBZ0dnTnhxX0otd1JJ?oc=5",
+      "source": "HK MoneyClub",
+      "published_at": "2026-12-28T19:51+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
     {
       "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點 - 蕃新聞",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wNVR0T2RzNExGamtmWk9DT0otOGVCMm1xcm9BSGZSSjEycTlkbDQ3a3BNSllMYWJ2Ty1nVG1kVUV1ZEVWeDlDYnZCUGZ2UnFRV2c?oc=5",
@@ -89,90 +105,74 @@
       "risk_score": 2
     },
     {
-      "title": "華爾街押注1月再升息1碼 聯準會會議紀錄成本週焦點 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQQ0x6aXVOTHBIajlLeGF2M0x2NE5iOWktd0IyS2VBV3J3Y0FGNENsVWNrWUZjV1RncHpYVlhJUnJyUlJ0OTAzUDlmbkxOM0Z6bWhwOFZ0MTlmU2NpM2F2WmJMZGxRX2dseDh0UmFseGZUR0RmSEdkOTA2ZlUxUzVmMEt0dnBiaFprVmFCTjR1Ykw3T0NrUWN0TFhaR2F0ai14ZHJQUWZ5cVpjb19CQ1IxcU1EWXBRamtuZ0U1TjB3T0lNZG5SQ0M1WXc0SlNzUVJsMnhxQWs2V2pTUmRDSExKSTg4bjJoUFB6MWxtWDAzUC02YVVibGhDYmx5RDd2ZGhWd19ock1CcWVDUXljbGtFNHNjUmlPTzhRMUVTVmpweUVsbXd3ZFRFQ1llZElQQ1V6djBWam5QWFVkWEVwUnpaX2pXaW5UTlNCcWxKWUM5TFFJc0Mwa2NidU1pakNSUTVsdmVUWW11WQ?oc=5",
+      "title": "川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMilwNBVV95cUxQclFGdkx2Y0NIMjBPRmI1cVJuWDBYVFRKbmQ1Q1VFc0xnQmpSTHdRdTNHNGE3WEpwRFVVQ1ZoZm5zVTB5YWNTVVA0c2R5RnJUekVVc3dFa0hUNlZTeEwtZ0VGdzdSS05EX0tpdVlOVWhKWVNGR0VNZUN6ejJGemplR2MtRmdfZl9vNGk0cTBjTEhfZHl0UHZNOWN1QUJ1VVI1TkpmcHVZMXFEZDFPQ1YxVlh6LXRMYUExM0hBZW91aUlST2J2ZnR3U1V2M2Q5VUdpVmdaZzJYSl9mYzMtOVo2aVlSR0QtckpoQW1zazNwNTFrOVhPTi1UNG9iNGNSVGNXdmpvYURfZ2gxMTFHWDhma29NTGNkQ3NjZktWODE2anpEZ2VUYlA4Z2lZb1VEWkZjNVBaV0x4eDNBcWtoUEhpVm1kdE51RlVwQ3B5blJqRk1KRERNYzJ1aHh3c2MwYWRERVMyTnlMaHpRRmIyc1dQUlhHVUxHdHFRYUhmeUJHSE9ES3ltNk9mNHpPYjh2NExDYkd0aDVqYw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-28T06:51+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "Southbound Capital Tracker | Net Purchases Exceed HK$1.3 Billion: Increased Positions in China Construction Bank, While MINIMAX Sells Off Tencent - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONTlXQ2I4aTZGSElVT3hNcmI2NGs0ejlPVDFQR0tiU0R6Z25kdkR4MDNDZFVJNDM1d2NxRjJna1lsS0MxSEt3T1pYOVg4Uk0xWEdVQnVZTThScXpDcURPYnBXa21OTXN6cVdBMENXMllFTmJ2TERQSFkwQ1JVeVBIdjY4NGhDVWtyTXEyWDFQQWxObkhuU0xRX0xLS2wwWTd0UnJFNlBNVV8?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-27T18:27+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "〈財經週報-台股看盤〉台股評價歷經修正 明年從普漲走向分化 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5iTGdBVGZaZEh5MlpzcElkSFBFQ0JHdC1EN2Y3VVZmQm1VZUQ5X2xrSzhlNjRJRG1XclcxZGdqZmQ3WnpxRFJZMVVGNUM2NFgzb29IckxXdTE?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-28T05:30+08:00",
-      "importance": 2,
+      "published_at": "2026-12-28T16:41+08:00",
+      "importance": 3,
       "risk_score": 0
     },
     {
-      "title": "〈台股盤前要聞〉外資續買253億元連2買、技嘉董座葉培城：明年業績維持高成長 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizANBVV95cUxORXV4TXFmbE56STB6ZWFsNElWbk05eFRrZVV2LWN6UUV3eFRWeDJLa19jZ2RTODRsZG8ycEJBQWVFb1NGRE9jUjVBWFkwRlVpRUJVQ1lNR1hUWnFqUGR5Z29EMnlxUlY3U2VZdkZHYVUyeHpYM2V4U19pY0ZzYW9WcXRtcDdnTXhPQnRXUUV3c1c1MHBLRTFhYlNMY1plTmhmWkhfcHdZRlkwaG1iaFBOanNLc0pvanQ3NnBUTW5qaUlsU3Y0YVZneGl0LThZa3NEOVI3TjlsZDhXOVZWaEYxYU9Ia3dYMUNFQ3gzZ3RkMmVoaURVcE10cXBZWnFzY2pZZVI3blM5RDVjRjJjUVFjYmZTM1lzRll0SEpwU1JRWW45M1NVY3BrMzRrbi1pTHd1VW94a0lmZUVRZG5nbFBoaFJ4Q2d3bXYxVF9MRFRLUjh3bzRERmlDVGRPc29mUll2ZDhXOGZRNktsSnc5MGt4V19pRnU4RnoxX19ESzJNM2lFdDliT0QwX1UwRWp1QlNva3ItYTUwUDlHWjJuWndmV1EzdEdhR3ZOV2RtQXYtck9maVlpcHI2TTN5MUZBWnhZRXhJcUpycnd2bGtN?oc=5",
+      "title": "川普直言「台灣就是中國」！ 硬推晶片管制法案 恐引爆三戰 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPejVzendxMDEzRmxoNkZ1MmwxV2NYbU82Y0R4bXhmdmJTRkN1LUVIZlItc1c4NDRjNUR1blhIWVl1NE04X21xeEJPOVNwVkRnZ18zaS02V3N1YVNWdGptQWlHZHNsSGhuWlgyYXlhNjBFMDZQdnE0UGh0R1NtSThhZEg4NUNzSUljN3JZUkdqYkpScnhYUWF5dFlJVEFsa1ZITER6b1ZweURnWjlra0xmWm9Xd3IzYjd6dVo2MzEyZ0owUGNpOHFaZVJ4TXFKYVRQa3k2ZUFuYWs4UXVlSGVBeGJtU1VYanhpVzd0MldYY2xxdV9EV24tVHdrbS1PSWY2TjhqXzk5WEpSS3o5VFJRcjhBMnlzaUxUUW1pTHRMN2g0cWNoQUZaVGRzWXEtWVF6N2dGQzZuZk5fcU1NSV9kZDFMbE4yNWM3STBsQ1p4QV9VeEdRb3JYQWFaeU9NRkpEckxlUmRubEJfNmNrNEVSTHh4Zw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-28T05:10+08:00",
-      "importance": 2,
+      "published_at": "2026-12-28T10:09+08:00",
+      "importance": 3,
       "risk_score": 0
     },
     {
-      "title": "【2026-12-28】《商傳媒｜美財經一週大事》通膨高掛下的美股年末反彈脆弱難續 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQVWtnTHhFNjd3REFOMkJVQU5MNmFRdWhLR0dILWxrcktzTk55T0VISzMxYl9vVTlFeGx5WHczYmlDU0kyUXlGTHJzcXFtWHBKTnZtTndwT0hwd0o4bmE5djVnNGdZWWRaMWptVlNkMV9CMjFPdGJ3bVRJSFNaU2lBaVJCRGxvNjRWQlZtanFHUlFPTndrT2w3a2ppQm9PSVZGWlN5aFJhOXczMDZ4VExqeHlwZw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-28T00:53+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "AI鬧錢荒》點名台股12檔指標股 央行示警：AI榮景缺現金 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE90MVJ1ZFg2b0ZtRWdMRThrWm5EdDJrUFMxdlJWMXQ0VzRtcm55UDRzNUxwY2Mwbkk4NzdoWVZLS2ZRRDBCb3ctck80Wjd6SlhPdjhKWlhNRjI?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-28T00:51+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "經濟部指中小企業逾171.5萬家 專家解讀小公司爭取AI時代媒體曝光關鍵 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxOZ0VONnFkWmpjWDNzejRvcDZaaTJ2X1RyT0o3SDVGNlpNaldSMkE2QnQ1em0zSWxmZlhma3dZUm1TaFUtNEw4UWtXN0UxQzdFcDFoVDBzWUo1WnR3NHZGNEhocGpwX1QwS3ZsbzlPN2JQNHFpQ3p0b2lRVjNwZS1zYmdBSHFLYzRwN0J0Q2d4VnNIamtIVGFiV2hlaHFhbWkxeDd3b1ZPOVFyZHR0cVJvNGl5OVI1VmREOF9DVExTYVZtanFhejhycW4yX09vZmtHbDIzTkVjTHlIYjRyNTdiYjRMUHRBWGdQUXpPRjJ1YnI0YVRaMVdUbW9nVm5NZTdoZi1LcGdGcDFQVzNBVjZzeFlBWVo0Z0hVZUMtUkN2NTh0VUFaYjNoRERSUFpUNnBOVG54Ri1nV2VrWHJRb3FjM1A0aHhxbFlvVF9FalE5azBsZDI5QVZQYXNKRXEydGppa3NKdi1QM2lqZ3k5aWs4VlQ1VzcxNElaVnBsN3hpeU10SlRFdm82MnBBU2xVV1loUFV4VzFvSmZsZlE?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-28T00:11+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台積電長線上看3000元？分析師揭套牢3大迷思，另一人提醒別急喊落底！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OTkNjajJ5Tl9TNFdzdzVTZ0NvMTNIYVlhRkxxM2NJVmM1YnhlTDBGcXBhZ1J2ckNOaUNNMVRzU0FJZUNmcHduLXREaU8?oc=5",
+      "title": "00929、00943換股結果出爐！台積電納入00929，中華電遭兩檔ETF同步剔除，12/29起正式生效！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vcjVmanRTekZaTUZ1MFUwRUk0eDFSM29MTGd1T1k0eEtqMkxEcXVObUh5Q3I3aXFVbGozZDlkSzdpMFA4OE1XWGoyRUs?oc=5",
       "source": "JUKSY 街星",
-      "published_at": "2026-12-27T21:33+08:00",
+      "published_at": "2026-12-28T22:57+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "管中閔警告台積電美國廠恐掏空優勢！科技專家「一秒笑出來」喊對賭：賭多大都可以 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi7ANBVV95cUxQMktkb1lfQ2xmMUp6UkhQcXhfSW9paWk4bk5BbmpEQ01YSnhnbXNBVkpBT3NQYVpWdkhoYmdNZk1HMk1Ra3lVNktVV0NrX1FZSGUwS0NETHQ2WUE2MDI0SmxVSFk2aUFEeE9rVTJMcTRDX2NoTFdfaXllYkthSi1sWWxyOHZiNEZndE1RdjlTQXo2eGJzeTA3NHJoVENzSDVSb0FPZDBLN18wNWVkRjVPem8xdTd1RWRnZ0RWc2VxMTR5dGJFUnM3b3VFbndwN19yQ201dmJtcThkZUsxNGVmaF9aWUIwQ1hJazIySUd6dE4xUXk2NkE1RVlINkNPWGdKUWhXaWRGcFF3RnFKWmRzaDNDLWdNMlJuNUh3NDlnbkVZcWliVU9kaHhVUFdiV0dvaU5jaU1PRWdFYnNhMEpLNXJRNXRScmMtSlU0cERLUkltVDA4RUJsSG5JNG5OeEVoRFltRmZjZ2RtT2ZtMDlNc25MWGx5cmlwczRYMUQ2ZXNJMnJtdTRrREs1aGkxSzNqcEZqemdvYkxCdUZsRW8wTksxS2JjT2F3VlhJQ04ybmVucXhpSTZkOHlDbkdJRU4zRVl6ekhWN1FBTE1PUWF4ZEJieXBUY1c5VmI4WGtWakVIdzJCdEQ5VWtPMXo?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T18:50+08:00",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures slip following US strike on Cuba - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xNUl4dWZpeVg5M25VWF9vSlBDcHU3al9sTy1VVXZJOGJ2R1dYYlRfeEdHejdsZW51akJ6UTY1VDd1X2QwalNHNWQteFNYcWFTeHU5QTVDNTg?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-28T20:59+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股重返3萬8後停看聽！2027年迎獲利驗證期 AI延伸商機、高息防禦成焦點 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMirgNBVV95cUxQbjFKNnpzaGlOdV9haHgxZl9WUnJQN2tpM29JaXZOV2cxQ2dNV2ZXOEhUdHkzLUJZbmczcWhraTRGNnQtaXlUY0w5SzVZMENsNDdlU1RLbWZwYXpsSGk2U1QzVVdVQXV5bHdCbXNFNlh3ck1BOWFFclFzenhmX0FoY0wxUGxDRUVDU2hubVpuNi1XYVZxVHRWS0d4TlE1MG9nTkhLTkFobDU5d29kX05yRGxabzdKRlAxd0xELTczam4zTXgyZmdDX19BQk9iLVNHRF9jYVVwRmlPc0l5YkJoY1VzREZsOTd3ZDJxTVpxZWZxYzJfMmpaWkM0OVVuaXE3UmhmTWRMaFluME0ycUdydEVYQXdWdXdaa1J4bi1TVDlNTld1aHhQTzRidTlsRjNNTFVlWklkdUU5MUlySUNPOEZ2Ti1yY2VSaDBIM2c5SGVRR1luWEdNODZyRERfdHhtRmdJR3lPQWMxLTZzdlhsRHNSS1NCNVdudDVyVFlPNVpPVU5mUUF0X0tST1ltQlVFRlJpTWZfTmlvRkR3LUNkTEwzT003NWUyMzA4UWVB?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-27T18:32+08:00",
+      "title": "台股盤後與國際市場研究報告｜2026.12.28 - vocus.cc",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBkZWQwUFg3U3JUaS1yQVJZSmQwdExEZUl3VXhEaC1VX3pSVWxxX1NNdlZCMVVZMTRMU2dPaml1YzVwN25XTzFJWTlIZnFULUM1N3BENUs3WGRrLXN1SUHSAWNBVV95cUxOckVQR0tVRFUwYjZpMnp5akJ3U2IwVEZZbzhZMlY0bFVHNFJiaEM3UVJNWERidy1uSTBjdWVNam5qcjIzUllIbEQ3Qm85dHZDWHE3ZmpxR2FVYjVIWDl5UDNqLWM?oc=5",
+      "source": "vocus.cc",
+      "published_at": "2026-12-28T20:22+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "超車中國！台灣狂銷美國9.7兆創34年來首次 AI神助攻占對美出口增額94% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiogNBVV95cUxOR2tzUHhXa05ZcVJ4LURvSXY0dnN6aWU3WXYzenJFd1Z6czdHT1ZwbkVpZElUNnppaWl1V2dnWFc0aWNyOFlZTEQyWjlmZDFHZThvaGJ0d2RyU3Rxb0dYLXV3bV9CQWlEcW9XWU54Q0MySm1DUGxMd1ZteUtVNTZJTHdtdDloUE1qbndWV1VSR1Fucmw1NmFxTEpmakx2SUlpUkJBSGdkckVMbXlmdmpNajA4a3FCVkZhN0t0Vml4T1NEa2xFYjdoM1hjSlZWYVV2UlVzbWpxSndhbi1Ecjd5bjg0cHFYbWpySENGb3A5MmNvYmlxdzBST0hydWxwVFpoTXFJMzFWWkxJSjA2ZHM1cV9QdEhVQzZTMWU3R1pvcHhUemxoNW5SRHNmSFVPNEI3U3I0a1R1S0tnUHpVTmhJajI3R1BOaXNhdEJJU3dTQ3B1TjFrWVZYTV90Z2NzcERFT0pEYWJFdVFwWl9JRkNCcmJySF9xRmtUTTFUQUFkUEQzdFF0aklwdjRMR3c4b3YzLXNtNlI2X0VzelBQYjNzRzdn?oc=5",
+      "title": "新股暗盤丨中國功率器件及音頻芯片供應商瑤芯微(9875.HK)暗盤飆升100% 一手賺2640港元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9hLTFYYU1SS3ZQcnJOVmxyQjdqRU92aTVqWklYeDBDS1hoOG12RTMxUjEzeXJmX0VJbnV6WmRuMUw3OXZxaFdpT21uVTRTNXNkNnczZ05XZ3VfaDdORUw2T2R6Und1cFlkWGlR?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-28T20:21+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "逾50萬人注意！00929換股16進16出 增台積電刪鴻海、聯電 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUkd4cTlheEVISEc3cnVMUVZYQVBSM3dQd2t4VUpuRGZqd3dReHhlWEdOLVBDX0xQRWVqWmQ5MmFLQjNHZC1aWVV3ZUQ1TTJWYnlURFlKY2MtblFOVkZhR1hWVjBONnlTQXhiZXJneDJIdENqdlR4elhtbjJzNlZVZFR4c25uSUdSYjBTb1phcEt4YnpMRTN2MmZIRlFjMkJzQ05nZzU3UkV1Q2c1b0oxMDFTV2xQYUp3eHE4cUx6OHNMelFWVmhoekQwN1JqQnI0X3lRbVQ0ZEV4SGNJT3d4S0xhYVlmSXZRRWFXNEZmQjdxcjdCcDdVTmFBSGc5OW9KOTVNSEVpeTlIWEFVb2t4dDBCbnVjbjlCN19mUWhzU1JJMDlLWkRUc2V3OXFoTkFLNGszYWxRM2RNaFo2bmFxcy1qZXNOTE1YWXJLVV9XRTZuZUp0RU9jT0xLcw?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-27T15:53+08:00",
+      "published_at": "2026-12-28T18:56+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "ONON On - Analysis-US stock bull market under pressure as 2027 kicks off - 股市爆料同學會 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CdXJYWml2ZlNOdi02V2gzN1FFWFoxZkVPamRWdG55STdpSWtSbjQ5YVFabC1NQTFmSGgtVjM1OWp6c1ZJVUFxaTRQdGFodmRsSm9xQlR0OTQ?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-28T18:29+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股一度失守3萬5000點！消費者信心指數連3降至65.13點！ - JUKSY 街星",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWmxqdkJLUUNMOHZXbW9BaGhUQWJXdmR5MWhqX2N5dzBUSm9fQXBsckFXZHRIV2hoOTF2aGltNjJIRU96UVNSS3dDZ0k?oc=5",
+      "source": "JUKSY 街星",
+      "published_at": "2026-12-28T18:24+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -180,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "970起！今年AI網攻事件暴增15.7倍 2027年全球資安支出上看860億美元",
-      "url": "https://news.cnyes.com/news/id/6705967",
+      "title": "AI晶片愈做愈複雜！輝達重整關鍵測試部門",
+      "url": "https://news.cnyes.com/news/id/6707153",
       "source": "鉅亨網",
-      "published_at": "2026-12-28T07:30+08:00"
+      "published_at": "2026-12-29T00:40+08:00"
     },
     {
-      "title": "不是AI讓人失業？亞馬遜裁逾萬人後員工總數仍增長4% 旺季用人規模更高於過去三年",
-      "url": "https://news.cnyes.com/news/id/6705840",
+      "title": "今年最紅、明年退燒？創投揭2027年16大科技預言 三大熱門題材遭點名",
+      "url": "https://news.cnyes.com/news/id/6706956",
       "source": "鉅亨網",
-      "published_at": "2026-12-28T06:30+08:00"
+      "published_at": "2026-12-29T00:21+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-28T07:48:15+08:00",
-  "checked_at": "2026-12-28T07:48:15+08:00",
-  "news_updated_at": "2026-12-28T07:48:15+08:00"
+  "updated_at": "2026-12-29T00:48:38+08:00",
+  "checked_at": "2026-12-29T00:48:38+08:00",
+  "news_updated_at": "2026-12-29T00:48:38+08:00"
 }
