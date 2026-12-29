@@ -6,16 +6,16 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -0.1%｜NASDAQ +0.2%｜日經225 +0.8%｜KOSPI -0.6%｜台股加權 -0.5%｜恆生 -0.9%",
-    "⚠ 全球市場風險｜美債10Y 5.04%｜VIX 15.4｜WTI原油 80.15美元 +0.3%（高於常態，觀察）｜布蘭特原油 88.06美元 +0.1%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 -0.1%｜NASDAQ +0.2%｜日經225 +1.4%｜KOSPI -0.1%｜台股加權 +2.4%｜恆生 -0.9%",
+    "⚠ 全球市場風險｜美債10Y 5.04%｜VIX 15.4｜WTI原油 80.40美元 +0.6%（高於常態，觀察）｜布蘭特原油 88.31美元 -2.0%（高於常態，觀察）",
     "⚠ 全球市場風險｜Nasdaq 100 Futures Drop Nearly 1.5% After US Launches Military Strike on Cuba",
     "⚠ 全球市場風險｜中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰",
     "⚠ 全球市場風險｜川普打古巴...台股夜盤跳水500點！國泰證期名師：影響暫時有限",
-    "⚠ 全球市場風險｜川普直言「台灣就是中國」！ 硬推晶片管制法案 恐引爆三戰",
-    "⚠ 全球市場風險｜Top 20 by trading volume | NVIDIA turned higher in late trading; semiconductor equipment stocks",
-    "⚠ 全球市場風險｜《TAIPEI TIMES》MOEA targets 50％ silicon photonics global market share by 2031",
-    "鉅亨網｜記憶體戰局轉向3D堆疊DRAM！SK海力士首發量產HBM4E 搶攻AI記憶體市場",
-    "鉅亨網｜川普嗆Fed是最大敵人、逼降息！大摩卻估明年4月利率衝上5%"
+    "⚠ 全球市場風險｜台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索",
+    "⚠ 全球市場風險｜〈台股盤後〉台股封關倒數3天走勢回穩 大漲904點站回3萬8關卡同步收復月線",
+    "⚠ 全球市場風險｜主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF",
+    "鉅亨網｜「四年周期」失效？資深交易員警告比特幣價格或下探至3萬美元",
+    "鉅亨網｜90年來最慘已過！渣打揭2027通膨降溫 股6債4可望「重返榮耀」"
   ],
   "markets": {
     "US_SOX": {
@@ -41,26 +41,26 @@
     "VIX": {
       "label": "VIX",
       "price": 15.43,
-      "change_pct": 4.2
+      "change_pct": 0.0
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60450.23,
-      "change_pct": 0.8
+      "price": 60755.81,
+      "change_pct": 1.4
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5216.08,
-      "change_pct": -0.6
+      "price": 5238.44,
+      "change_pct": -0.2
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 37870.34,
-      "change_pct": -0.4
+      "price": 38774.44,
+      "change_pct": 2.4
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22383.55,
+      "price": 22488.38,
       "change_pct": -1.0
     },
     "US10Y": {
@@ -70,13 +70,13 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 80.15,
-      "change_pct": 0.4
+      "price": 80.4,
+      "change_pct": 0.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 88.06,
-      "change_pct": 0.0
+      "price": 88.31,
+      "change_pct": -2.0
     }
   },
   "active_news": [
@@ -92,7 +92,7 @@
       "title": "中國若打台灣「恐爆發三戰」？吳嘉隆解讀川普警告：美國必參戰 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiiwNBVV95cUxQc2FmMjVvWUx5RzBtSjVrcGp0RTQzTXZzNmhZUXprOTZYMWdaUWNuN2N4RmhrTVpQZmNMaVFmYjJYaV8yTEFzLWx1ZUZSZWpfUHRxYnJhQ0QxVzFoelJxTTFjTmVuTXhEXzU2V001dlYwM0FOQzA0LVdoS1BSbEZXUzFIYmROb1RNUklyMlNmV3c3YWt2M0NUM3JwdGJ0dmtOOXh6TlpFSTNMeXZjM1lGMTVIRFpTV0lFa21lV1RGeUFuM0U3VGNDcTEzU1p3SWh2WHpGTTE4czhhRENKdXE1MS1USXQ5YlJQN1BuYTR1V0g3VEl2SGJzWUFNbjFaYXZPTm8teXVvLXRnWlAxLVlaeEktWUVoZWVUTTF5SEZlRU9pa1lKSFVkOGpOaHplLUJSM2htck1UNHpWSlMtdWY3c3pCUTYtZDU5MjVZclMzUXdCanJpeUVTTWVpeFVsUkNaYTVNR01LRkhjY0NjcjluTmNlZjVGSnpSaU5nSW5qSF9jVTNiX3ZZZXd1VQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-29T08:45+08:00",
+      "published_at": "2026-12-29T08:46+08:00",
       "importance": 3,
       "risk_score": 0
     },
@@ -105,74 +105,74 @@
       "risk_score": 0
     },
     {
-      "title": "川普直言「台灣就是中國」！ 硬推晶片管制法案 恐引爆三戰 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxPejVzendxMDEzRmxoNkZ1MmwxV2NYbU82Y0R4bXhmdmJTRkN1LUVIZlItc1c4NDRjNUR1blhIWVl1NE04X21xeEJPOVNwVkRnZ18zaS02V3N1YVNWdGptQWlHZHNsSGhuWlgyYXlhNjBFMDZQdnE0UGh0R1NtSThhZEg4NUNzSUljN3JZUkdqYkpScnhYUWF5dFlJVEFsa1ZITER6b1ZweURnWjlra0xmWm9Xd3IzYjd6dVo2MzEyZ0owUGNpOHFaZVJ4TXFKYVRQa3k2ZUFuYWs4UXVlSGVBeGJtU1VYanhpVzd0MldYY2xxdV9EV24tVHdrbS1PSWY2TjhqXzk5WEpSS3o5VFJRcjhBMnlzaUxUUW1pTHRMN2g0cWNoQUZaVGRzWXEtWVF6N2dGQzZuZk5fcU1NSV9kZDFMbE4yNWM3STBsQ1p4QV9VeEdRb3JYQWFaeU9NRkpEckxlUmRubEJfNmNrNEVSTHh4Zw?oc=5",
+      "title": "台積電、日月光、矽品、AMD爆資安危機 全球7家半導體大廠遭駭客勒索 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxNM3lPTXVOWThPWFp1dFJGT0dMUElTQS1HOC1iN0wzZmJ6dVVvMngxeVhVdHF1QV9pS1FQZW1EX1h0aE1yMFlrQlNxQzZ1WHR0MHQ1Slh6eDg5UTRwajRQMlM4WjFJWlVldG0td2pzQ3hRc0hQTW8zaVc2VkdSRXdIMU1rMkRFQzJkNHg0QXk1QmNCNnJveGFOZEdKb2JkNDYxb0twWGVhSkdRbHhUZk9fZk5GNVNjX0oyWlJ4anZzLTg5a29lbWlCWUxwcDZ6MnA2YTBXQW90VGdYMVFkNFBYa3BYdnhjNVNNclhVZWVEUzV2QzFJSzQ2WEhDVF8wdG5DUVZyb1FYa3lUNElsYjZHLUZmcm1iMlViZS1fNWlxNDZJTGw5NThRNEtfdkZ3QWdQX3Y5WmZmVEdIak5GZVFrVmx0M0N1RUM1R2d3c0JueXRlRGozcjdzRWZrV1pEU041aVBFcTlZWVdMcnc2RWgyZ1Q1bUVMWXdYdEMwUlNuMmFMUXMwX3g4OE5RVGV1YUxvaWJxVHNBOVkzZGYwSmc?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-28T10:09+08:00",
-      "importance": 3,
+      "published_at": "2026-12-29T14:54+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Top 20 by trading volume | NVIDIA turned higher in late trading; semiconductor equipment stocks bucked the trend and strengthened, with ASML Holding rising more than 4%; Anthropic retreated nearly 2% from its highs, and Claude's desktop app was accuse - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQU1tM19KaFgwS1FIVmtSa2IzdFlyYU1vRU1EUld4MFRQSUtYQVhFdHctSkRPM0Mxcml2YmRYeDlmR1J4VUNDYkw1eHNjVTlwT193ZXQzUEl1T3RtdXpPbnVlNDV6MlRCOUN0aWpOWjdkVS1JRjlDNGF4eF9Sb2RRUm5Ma2ZyaDFMTnJfZDlETGhWdG1MUWtQaENaaWI?oc=5",
+      "title": "〈台股盤後〉台股封關倒數3天走勢回穩 大漲904點站回3萬8關卡同步收復月線 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgNBVV95cUxOdmEzb3Fvb3cxWHpncWpXc2RmeHVCQlkyNG9JVE1BaWpLbmwwaXJWTHBNNV8xUUdwaFhzYTFFbkxwTS1LLVhYVlFIQ2dvMFotSzlmNmtIM2pNSk84TEk5WEluWTN2cDV4Q2MxS2thMXJFalQtcVhpRlZRX0pSamw3NVFHNHVSSFlhQU55YXVfN2MyZE01WlBxR0dpTnE1dzF5eUJMRFJLMFNsUkVlLUtkb2owSENTZVI4YVhIeVBvcDNDTWRacWxtNkpmRWFkaTR4ZWJBRDg4QkRMU3lMNlQzSTFaMmxudVkteExiRnBLdWl0Rm1OYjlGM0xZTG5CeE1kMDJmSFR0S0MzMHFWTGFxdnpRRTdVUVBOVWNWUm9nR0JuR01tM005aGxDR2RwWjV4YmFlZWdoNG1mZ0tXVTBDRGtBYTdibTFtVXBkU1VaTEtkbU5WLWxhNUw5RXVlMkVvNXhPVG50Z2xQSHNQbV9rMm9pdFVXQ3NUOUZiSlFkMmx6VGtuQUVDYUVDb0pQa2lXQkJuQVBsaWNRNXI4Rmo5R1AydE5sNU1tVlA4R0JSXzRwdEk5NHFQV3hQQXJ1dFhKWFE?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-29T14:49+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ka3VESVpsaE1OZDJuUjl6VkdPY0NwUFpIN0kxeVRQS2YxUW5TSE9KZmd3Qlh4STFJUTB3MHB1LVhreDJfOElyZVpOYWhNak9fckpiNnNZQkJoWHRPejBZN05n?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-29T14:17+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "009826 貝萊德世界股票比 0050、0056 抗跌嗎？台股上漲與回檔的含息報酬比較 - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE14eE01dldJRzEzeXY4M3A3MmYtaTFrNjBlZmxja3g1UFdQd3FQQlUtV09XVVNRRGxPN3lGNU9NTUs4UV85a3VYYmFlS09sUzBGOGJYcmlzVEE3c1VFazFXMEpsTlduZw?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-29T13:42+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "元大台灣50(0050) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nSWVLY3ZrOU4taDhpRkR6b2RyNWdZYXVQdU5vcWpqRWlWQlZzaXdtQktUNC1HSU05dGhJTzVaVmZMY3lHblZYYTZqY1hrczlCYno1OVhhQk1PdjhVVE00?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-29T13:21+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "00929 換股 16 進 16 出！台積電重返、鴻海、聯電剔除，12 月配息 0.38 元與成分股一次看 - 經理人",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVXhBNlM5czB4WFprMTN4TmRoSnFhcXlaZzFpLUhQVmtfeXZQYUZfakFBV2RDZVBOclZxM2xEaDdYdXhsS1hvQ0dQUDRaVGVZX2lJblNoWmp3M2ZBdnhESA?oc=5",
+      "source": "經理人",
+      "published_at": "2026-12-29T12:39+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "喊台股明年衝5萬7！12大投顧推「22檔抱過年」名單一次看 台積電半導體大軍最夯 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizAJBVV95cUxPSllwS2RXYlNrNURac0tWM2NfUHRiQklyVGJpWnZjZmNvLW5wZFVpQ2hlZ3pmNkwzbTZ4V1RhdjFfYU1OSXphMk5GTnJ1aW1CUE1YNG9UazBQdnhvN2NuMFVtNTdSelY4Q0R5WVJCZlcyTFcwS09tdmhYYVJqY25FYW0wME9MMjhodmw5XzBsc1hyUkZJQndSYjZpSnZxX2xlMmFHeUpUSWJDRU1PZHFCOGxLTElUNDhDMFBZQW1pZ2VLRmthb2FTd2Ntek1aRW9meEFwVnFXcjA2bmxmem1wMTFIc3FKQ1Y3azIwSk9KZ2ItYlpQQndxcW1SR1JJYVJYYUpfWW0zejNMLVhCYWFWWDVoWUxrMUR6OGhVVG5fTDNsQks0WkdKMEd3LUFoeTBnaXBfSk5OVHdEV1ZoajBGX3U5NVAzbDhqZEM2RA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-29T12:38+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Semiconductor stocks endure a historic year: Volatility hits highest level since the dot-com bubble burst! - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUTR2WWhxLWg1WVJOcURfVXFEQnZLNnZIeEZtMFZHMmVwMC14OXlnaHZZZ1k0aWE1S1BZLWttaDliZnBZRFJyQ3A1dk9yZUJFOTZzakxNRWZmcHRSYm5zRGo2b0NPYVJyeXFqXzY2S0dZNDZ2T2l3MWxFODRibUJ5d0dQbU5FcTRUeFVwQUZXOXJtbktnQ080bEFwZ1BTTlhtRjBEdERzWkdKc3R2Rmd5U2o0SVdtMVNa?oc=5",
+      "source": "Moomoo",
+      "published_at": "2026-12-29T12:36+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Hong Kong Stocks Midday Review | All three major indices rose, with the tech index up 1.57%; internet, semiconductor, and biotechnology stocks all advanced, with Kuaishou gaining over 1%, HuaHong Hongli rising nearly 6%, and Yuntai Newshine surging - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOVGJmOXV0WjJpM1h5V013WXVtUzlMN1NKNU9SNEE3VE5CVFFLcHRZMkVyc2MwZ0xBaGt2RWFscWVZdnBSU21ZR1F3NlN6OWNwM2toeUk0bzZhZTEweXNZYjAwMzl4NDBVMmRRZUlUa19OVDJYSnN5RUY0MUxzYUV1LWM2ZGJEYlk0SzNPRDFPYW9CUnN0bWZTZGM2XzRIejhBVlJfWQ?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-29T05:42+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "《TAIPEI TIMES》MOEA targets 50％ silicon photonics global market share by 2031 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1oNHVBR2FQQmFfVldhanZDSzZPX1lmb3c4RzN1Q2Y2MmlVRk9RcC05dVNGWm5OYUdRMEVnRHdMYjBfeXBnZ1RhUGpCQWl6Uk15VU9FN3hFN0hqOFFiTHZWVVFXMUZDd9IBa0FVX3lxTE5odjFOWXdiRnkzalA1TGNORk05YlB5T2QySzJCWUcyOFRLSXV1UjlwR0huRjcwNFRqblBwWXdiTU9WcE1vNEFNdVZXX0lEVXNqMkJWcXh4b1hIcU85TU01MHVQMGpMRmlneXkw?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-29T03:00+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "00929、00943換股結果出爐！台積電納入00929，中華電遭兩檔ETF同步剔除，12/29起正式生效！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1vcjVmanRTekZaTUZ1MFUwRUk0eDFSM29MTGd1T1k0eEtqMkxEcXVObUh5Q3I3aXFVbGozZDlkSzdpMFA4OE1XWGoyRUs?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2026-12-28T22:57+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "逾50萬人注意！00929換股16進16出 增台積電刪鴻海、聯電 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2wJBVV95cUxPUkd4cTlheEVISEc3cnVMUVZYQVBSM3dQd2t4VUpuRGZqd3dReHhlWEdOLVBDX0xQRWVqWmQ5MmFLQjNHZC1aWVV3ZUQ1TTJWYnlURFlKY2MtblFOVkZhR1hWVjBONnlTQXhiZXJneDJIdENqdlR4elhtbjJzNlZVZFR4c25uSUdSYjBTb1phcEt4YnpMRTN2MmZIRlFjMkJzQ05nZzU3UkV1Q2c1b0oxMDFTV2xQYUp3eHE4cUx6OHNMelFWVmhoekQwN1JqQnI0X3lRbVQ0ZEV4SGNJT3d4S0xhYVlmSXZRRWFXNEZmQjdxcjdCcDdVTmFBSGc5OW9KOTVNSEVpeTlIWEFVb2t4dDBCbnVjbjlCN19mUWhzU1JJMDlLWkRUc2V3OXFoTkFLNGszYWxRM2RNaFo2bmFxcy1qZXNOTE1YWXJLVV9XRTZuZUp0RU9jT0xLcw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-28T18:56+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "ONON On - Analysis-US stock bull market under pressure as 2027 kicks off - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CdXJYWml2ZlNOdi02V2gzN1FFWFoxZkVPamRWdG55STdpSWtSbjQ5YVFabC1NQTFmSGgtVjM1OWp6c1ZJVUFxaTRQdGFodmRsSm9xQlR0OTQ?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-28T18:29+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股一度失守3萬5000點！消費者信心指數連3降至65.13點！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HWmxqdkJLUUNMOHZXbW9BaGhUQWJXdmR5MWhqX2N5dzBUSm9fQXBsckFXZHRIV2hoOTF2aGltNjJIRU96UVNSS3dDZ0k?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2026-12-28T18:24+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "〈ETF成分股調整〉00929換股聚焦半導體！台積電、群聯入列 鴻海、廣達遭剔除 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxOSnMxVzg4enFObmdQMHhHLWFEMzFvU3d3aElxV19ldWRPY3g1SWcwaG1IdUFfdG8xWDh0alRCQXVGSXJhdE9vOWVBLVBMM09PZDVyMnBuOU9LOUZKanhqUF9RWlhGYk1SOUYzaXZiUG9DaHFrWGs4c1dKbG9qMGNkcGpDc3pkQU5aSDhJOUpjcE9GLXdXM3lKOW9sU0d1NkVQVDJ6dEZKMmNwakhNLWpuR213ZkphQzh6U09MNHBMbWFlZXZ0aFc0VElwNlk0MjJpWDdndEVRVVp2elZMak9Tdm9MYjVmUHR4U3Z4OG4wWU5nVkxYbnBqR1NyaFZxS0l5ZXBTODNxcDY2Umg3czNSSHgtcTBsYXQ4MWR5SWdGRENZUkxvTGE2ck9aYWxfQ0ZOLUM4ZVRhMC1QZzRSZmpOQXdJYTZHZVJnTThVeTFxZkR0S0pJczluZEZmNWxIaXRCWm9iTnJVQQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-28T18:13+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "52萬股東快看！00929成分股32檔大風吹「納台積電、群聯」 聯電、鴻海、緯創則遭踢出 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3AJBVV95cUxNR2VwcGRRY2p6bjZBUVNoMWEzRGg2UWpVdTg0bFVpTy1tNTZtaTJaMm5CT3N3V2ZhWTA4aEFMYVIybmdjRVd6QWFrR21KTjBHaTMyUEJEN0tDaE5WVzhtak9KMmlKT3kxWWVvbDk1UEVid0lDSDVqdWR5czg1RkxoTVN2X1ZJb3c1aEJVaW5fcGdIblRlWkE0dGc5RktUTlJneDlEa3hnUm85dFh6ekJyMFIwOTJ4NXdBeS1OUE0wNGFHZE1fYkR5TkdLVmg0eElRU0FJWGFGM2wyeFNqNGRFOU1qa1BIRjdFc2hiNkpQdkdQMU1Wd2hLRlZzZEFMOUotNWYzQkdUczZWeXQtX0JGZm43U2VhbkNDWDFpa3B5LWlRX3VWemFNWkpVbEVZVHpWQWRudExIZFpKaDV4MWxkd2ktaUpjdXljZHlQQmpEaW9Gc3FfNXJJeVNsRXQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-28T18:00+08:00",
+      "published_at": "2026-12-29T12:18+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -180,20 +180,20 @@
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "記憶體戰局轉向3D堆疊DRAM！SK海力士首發量產HBM4E 搶攻AI記憶體市場",
-      "url": "https://news.cnyes.com/news/id/6707326",
+      "title": "「四年周期」失效？資深交易員警告比特幣價格或下探至3萬美元",
+      "url": "https://news.cnyes.com/news/id/6707755",
       "source": "鉅亨網",
-      "published_at": "2026-12-29T08:55+08:00"
+      "published_at": "2026-12-29T16:10+08:00"
     },
     {
-      "title": "川普嗆Fed是最大敵人、逼降息！大摩卻估明年4月利率衝上5%",
-      "url": "https://news.cnyes.com/news/id/6707272",
+      "title": "90年來最慘已過！渣打揭2027通膨降溫 股6債4可望「重返榮耀」",
+      "url": "https://news.cnyes.com/news/id/6707792",
       "source": "鉅亨網",
-      "published_at": "2026-12-29T08:40+08:00"
+      "published_at": "2026-12-29T15:42+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-29T09:04:46+08:00",
-  "checked_at": "2026-12-29T09:04:46+08:00",
-  "news_updated_at": "2026-12-29T09:04:46+08:00"
+  "updated_at": "2026-12-29T16:18:20+08:00",
+  "checked_at": "2026-12-29T16:18:20+08:00",
+  "news_updated_at": "2026-12-29T16:18:20+08:00"
 }
