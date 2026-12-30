@@ -1,47 +1,47 @@
 {
   "schema": 1,
-  "risk_level": "red",
-  "risk_score": 3,
+  "risk_level": "green",
+  "risk_score": 2,
   "risk_reasons": [
-    "出現重大風險新聞"
+    "費半明顯下跌"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -1.1%｜NASDAQ -1.0%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 +0.8%｜恆生 +1.5%",
-    "⚠ 全球市場風險｜美債10Y 5.06%｜VIX 15.7｜WTI原油 76.92美元 -2.5%（常態參考區）｜布蘭特原油 85.22美元 -4.6%（高於常態，觀察）",
-    "⚠ 全球市場風險｜油價觀察｜WTI 原油連跌五日失守80美元關口，刷新近半月低位",
-    "⚠ 全球市場風險｜US stocks flat as markets little moved by Cuba attack",
-    "⚠ 全球市場風險｜Key Pre-Market Highlights for U.S. Stocks | Tensions between the U.S. and Cuba ease slightly, s",
-    "⚠ 全球市場風險｜Trusted Professional Services: Slickorps Wins Best Customer Support in Online Trading Award APA",
-    "⚠ 全球市場風險｜U.S. forces strike Cuban military facilities, Nasdaq futures fall more than 1%; Hong Kong tech ",
-    "⚠ 全球市場風險｜Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next",
-    "鉅亨網｜台壽總座正式交接！莊中慶退休 葉栢宏接棒帶領80年老店邁向新里程",
-    "鉅亨網｜美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊"
+    "全球市場正常｜費半 -3.9%｜NASDAQ -2.0%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 +0.8%｜恆生 +1.5%",
+    "全球市場正常｜美債10Y 5.06%｜VIX 17.0｜WTI原油 76.63美元 -2.9%（常態參考區）｜布蘭特原油 84.61美元 -5.3%（高於常態，觀察）",
+    "全球市場正常｜油價觀察｜WTI 原油連跌五日失守80美元關口，刷新近半月低位",
+    "全球市場正常｜U.S. forces strike Cuban military facilities, Nasdaq futures fall more than 1%; Hong Kong tech ",
+    "全球市場正常｜台股基金平均年漲21%傲視群倫 日股、東歐勁揚19.1%同寫佳績",
+    "全球市場正常｜國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF",
+    "全球市場正常｜美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％",
+    "全球市場正常｜中國科教產業(01756.HK)：羅兵鹹永道退任核數師",
+    "鉅亨網｜Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口",
+    "鉅亨網｜川普才說普丁想停戰！克宮隨即鬆口 俄烏明年1月有望重啟和談"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9634.797,
-      "change_pct": -1.2
+      "price": 9446.687,
+      "change_pct": -3.8
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24936.332,
-      "change_pct": -1.0
+      "price": 24593.031,
+      "change_pct": -2.0
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7393.4,
-      "change_pct": -0.6
+      "price": 7305.26,
+      "change_pct": -1.6
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 50455.94,
-      "change_pct": -0.2
+      "price": 49883.2,
+      "change_pct": -1.2
     },
     "VIX": {
       "label": "VIX",
-      "price": 15.67,
-      "change_pct": 0.8
+      "price": 17.02,
+      "change_pct": 9.4
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -65,45 +65,21 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.064,
-      "change_pct": 0.6
+      "price": 5.056,
+      "change_pct": -0.2
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 76.92,
-      "change_pct": -2.6
+      "price": 76.63,
+      "change_pct": -3.0
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 85.22,
-      "change_pct": -4.6
+      "price": 84.61,
+      "change_pct": -5.4
     }
   },
   "active_news": [
-    {
-      "title": "US stocks flat as markets little moved by Cuba attack - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQMm5HU082NmRxejM4Mk1QcDZfLUQ2eGppellwZVI1dFloR3dOT3dPcklja25XT3IwcUdYLUpSb2E4dHJqbEZxS3oyZ0xZb282R0p4Sks5ejdGOHJwNmV0aXkwRU8ya3NTbHpHREZ2YTBYaXN2T3NmaFFwdU4yejdPdTE2MGlldnM?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-29T23:19+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "Key Pre-Market Highlights for U.S. Stocks | Tensions between the U.S. and Cuba ease slightly, stock index futures dip modestly; Goldman Sachs warns that generating profits in U.S. equities will become more difficult by 2027 - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQakh3SWU3SUVlQWd1NzJxb2RjX2JQcVhlUFYwUUwtVlJmZjlSV0xlZGFjamQxSU5ZalVqeVN5ZFNTV1ZvS0Z0U0tXRTRvaW1iV09KMW15cThrUHlpSGJkZ1E3M24zcHFqSWRxZVk4VjJVcXkxWVQxckJFSVB5NEROZl9FZlhYMUlZUVY2U3hGZjVIdE5nTHNnbHVlLXI4eGNlN2tjOHJB?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-29T20:28+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "Trusted Professional Services: Slickorps Wins Best Customer Support in Online Trading Award APAC 2026 - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOVG5TbE9wSWpNUG9CQkhkN1JzU0JvNktMMDNTVjFTTnBlbHVNNFlkY2RKZGFIV2F5VGk5VVJQdnQtblJnaDZza2hxTl9kYW84NmRVVXY1ZGhwNFE2UzN6a2I2UjhCTkVFRGcwN3ZUaWJ2MnJoVmFmQ3pZRnEta2RTZmpadlJqbnlVYnBpVG0xN2RQVURWalJpZ085SnZEVjdQVU5URUNrSXNud3l4WDBYM2JtRGhJdVFzZFZCUlRtMnRRVVdGY1E?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-30T17:58+08:00",
-      "importance": 3,
-      "risk_score": 4
-    },
     {
       "title": "U.S. forces strike Cuban military facilities, Nasdaq futures fall more than 1%; Hong Kong tech index plunges 3.48% - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbFdhdkptbnU5QU5EUi1ScmlEWEp2enBtNlhjT1RuNTZGT0tUSHl3bXRHTlIxSVNfQ0ZqdHNlbFBybER3UXdHRUpnRUxHWkl5SHNRQ0RiS1d2aGw1dW5fZTJFRUpFbTc0ZXBxdlYwbHczTDBIV0hEYVRLZTJ0TDNwQXpEYVFGN3RXQ2pwV0sxRGdYNmxSRTF2VlZTQkNOS3NfY1V1YUVBUUY1NWxwb2MyNQ?oc=5",
@@ -113,66 +89,90 @@
       "risk_score": 2
     },
     {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aODdGeUdFNXpkLUU1a1ZGQzlDdHZsb3Jza09PM2gtM0xYbk1VZURuV3VNWmh4dkpsdTUzR0JOSThsOXM5Y1FpWWdYM1pqRTFFOG9GQ1JnQUc?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-29T20:59+08:00",
-      "importance": 3,
-      "risk_score": 0
-    },
-    {
-      "title": "1月14日之前應該買台積電股票嗎？|加拿大・The Globe and Mail怎麼報導台灣 - The Taiwan Times",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNFZISlhXSWtUeGFhUTYxTTdSdENiRUtMTDlsNURLamVoaklRSy04TnBnN3g4N19lanQ4UXN2azZ4WHFfYjdJZkFBTE5MVHNuSGYyZ2RaSDRKVkVmcGNEUWxfZmlYWnl4NEtVSk1XWHU2ZlgyMXlnckVQLUg0dVdRNmprWnliWjBCeHhmVUl3blNUYXNnbXZaWDVVSUNGR292MExLbEpuOA?oc=5",
-      "source": "The Taiwan Times",
-      "published_at": "2026-12-30T18:43+08:00",
+      "title": "台股基金平均年漲21%傲視群倫 日股、東歐勁揚19.1%同寫佳績 - udn",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBQaV9BLUV3bHVtSTlfYk40Y3gzd2QzR3JoVFppbDhCcXVBMzJIdHVrRnUwb0xHaEZ0MnF4R1ljSzMzaFc0bHVWS3NTU2pvTXQ5WkHSAVdBVV95cUxPemZhUXhyRm9OSldGdG9UUzB0aU55S3oyR3QtRmVBbVg3YXJDWTZRdWE4dFRMb3pPYV9WV3RnOEpQYVp1MVdYUDdBVndXTzBaX3BwcnhFTms?oc=5",
+      "source": "udn",
+      "published_at": "2026-12-31T01:20+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "00929 換股 16 進 16 出！台積電重返、鴻海、聯電剔除，12 月配息 0.38 元與成分股一次看 - 經理人",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVXhBNlM5czB4WFprMTN4TmRoSnFhcXlaZzFpLUhQVmtfeXZQYUZfakFBV2RDZVBOclZxM2xEaDdYdXhsS1hvQ0dQUDRaVGVZX2lJblNoWmp3M2ZBdnhESA?oc=5",
+      "title": "國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRSzREUk1YbTgxRk81b205LXFDZC1HU2M1VkVNWl9PcnQ0b1BuemV6VEN3Vm55X3liVEhrTlF5czRVMlRhUUJKcWhtSmRZemFqaTZtRThtVHdWRUZKOEVaUA?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-30T22:51+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "美股開盤／台積電ADR漲逾1％、輝達開高後急殺！Google遭駭 資安股逆勢噴逾7％ - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxNeV95c183VzROSWRFM050NERjZ3RqSzV2d1otdEU3WFdteEx0RndnbzJqdnJQR0NiVlJpaTM3eElTYzJmRFV1XzNzSUNycFMyd3loaWJ2cDRlekRzM0ZFUlpmMjNqNjlFajk5Wi1CSGl2TEdLR0NhM254eUNtaExMOUFHa3MtV2VPVS1PUnAyczFvb2kwbC1MX0U1TDlhS3I1T2FGck01U0dQU3lfbFFDaFlnUWVna1o3Wk1OelZwbnpDbEVoR0VSVDhkajJCUzRNbzJuM19PTTNUSlhRVEZra3NydzNvekdjdWFuTVp4eGxTN0J2UHoxYWV0eEd5Wk5RYk5CSDh1QXZ4M1lfUFNlRGNtcHNzamFXXzJKZVVZSUhiVVVpQzRjM2tweENvRk0xQW10VmdwbWtKVExPNjN0T1lXNlZETEdTejNEdVB4MHpwTFBfYWtNd1EtaGcySklTczROR0NsUThPS2VldmhXUzNHVXpnUEVxMGhMczA0cGxtS1RJWGZQVlVxTksxcnBmbnVMazhjalQ2d1E?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-30T22:43+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "中國科教產業(01756.HK)：羅兵鹹永道退任核數師 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9MYk9Uc05VbHVoT3dpV0V4WVZ0bzdVWGxXZm55UWxBVm9nRnZmMzUxVlktXzF2ekJmZlVJYlZHSzZzU2wtdUl5N1BPeXVvVHY3M2lzdENDUndoWm9EWTVlemNYangwbm44bUJ3?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-30T22:28+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "國藥科技股份(08156.HK)擬出售China Success Enterprises全部股權 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9yY0tZcDlsRlZuZzFpeFc2R2pHZ3NjSGpaU0R1Mk1XWDJfN2tHVHJBb1ZDQjN3NnZXNlRNdFhrMUpsazZiNDlpSWg0MkNlc0ZSV3VTbWhWN25WZFBhTDE1dXZqQnBTQm9YVUhB?oc=5",
+      "source": "TradingView",
+      "published_at": "2026-12-30T22:23+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Following a 34% single-quarter plunge, Samsung’s HBM4E is poised to debut at CES 2027, aiming to secure the top global position in the HBM market. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQ3h1TkhvaVhpQU1RWldsUXczaldjcENpVFVZQzJUZUF5N0g1U0YxWi1FMEJoeExqV1AtTzFkY25sX01SUEFVUWROT1ZJdmw4WDBCUHFDUlVsWGowYU9EemUyaUJCbllXaENXeGlUQTRLSWFHODlQWVotZTFpSlJFcEUwZ3Q4R3lxQTczU2d1a1RPRVFTMWZxOW1ySXBYRGM?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-30T22:03+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "主動式 ETF 增至 51 檔！台股、海外、債券型完整清單，債券 ETF 證交稅新制一次看 - 經理人",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE04bGJwS1ktQU9XVDNGd1pMMDZpck9XdXJxeWZSbDhoSm0tMXBkUUMtc1NzVWhNbWNZR0FuUHV1aUVxaWFJalZFcVRUN0NySi1oU2VlU3RaakdIRmkxbE1yQg?oc=5",
       "source": "經理人",
-      "published_at": "2026-12-30T18:40+08:00",
+      "published_at": "2026-12-30T21:52+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "00406A掛牌首年就殺進榜！2026十大ETF規模大洗牌 00981A也入列 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxObWVpcHJPVVNnOFZ2VFlUaWpIWFU4MlNEdVBfSTBoVHNjZTBSSTVyek1Ca1oyNEJqN29Ub0VTMUVfclI2YzJ5U2JDRjdvSURweWJBcXdfZGpYaWROLXRmcGZ4UDh3aDNIVmFxNmVvNjZDVkloZjMxQTNkUEV6ZW16ZW9lN1VyVHF2ZTJuQlAtQklRNTFxQUctN1B3TmZBX1VkcXV4X2lIMDJ1dUkwTV94ellCNWtaWmtDanlSX3NMTFhCTnpCWlktRXUwTDJfTFo5Q1pwTU1JN0FZMFJVVkpGNjNSZnZoR3JRUjhPOVZ3bVBFVUVuNkxCV0hpSVNrb3dEWHZUM3NIVWRXUmhQSnJYMFM5azFMRjRFTlJTSWhLaURESkVtUnpHWE5uNFR1Vk1aZkxuaDdfYWM5SWo2ZmhKYWVYUG5GVDFsSHVJdTB5RDlmX2FIaHhwNXNB?oc=5",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures edge higher, keeping Santa Claus rally in view - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE53OEtZZHdHZzdBLXY0QW5ETlhfV0V6VkY0cnhDUWMwRGZ5UWdaUWl5M0VUa1R1eE1ZeGx4OGc4ZDBCQ0g5aVpiLTIwT2dTYy1OeHZZbnFYemE?oc=5",
+      "source": "CMoney",
+      "published_at": "2026-12-30T20:59+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "輝達再砸15億投資台灣！今年增資累計48億 經濟部再准鴻海、緯創擴張海外AI版圖 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2wNBVV95cUxNdDFtNUxCaXAyNG1IUXhhMGlHOUFSeTd2bEFZdHVES2Q3ajh5TE1xWFQ0M0pxQncteDg1MlV3RGxEUlhNeHdORGpQYWZ0VE5ubmhmWE9Fd0RCanE2YzRSbHpOakdNNC1FTFVjSElXTEo2XzlIc05kYUhSZHl3bi12V0c5d0RKRUhicWhURTBMQ3ZodV9URWJ5TjhFSWJhcTZ1c3NnQW5TLU1UUVVaaGZtWEFQb3EwOXdSQU5Pei1GSzlJSXlWVXFsel9hSlF3UlR5TWJSV3ZXVVEzZU0xYnltd3hwZ3NDaFNLMTdiVjVsRm5LU1ZRQ0Y2X2ZyMHdHOV9FTmpnZTc4MXp6RnRSNzRXWTRial9DeGtmajJpNkdhVW9Fbk83LVI5VHREdElEUGNsQzcxM2M2UU1zQ1duTkVWYUdMTnk5NnRkUWNhdFIzZm9Qa0M2Zng2N0UwQXItWDJSVlZobmFqU3J0eGc0ck5MaUhKMUJpN3hwaXFybl9Nb0tES2xpdVdnMGRxUkwtd1Rha0FWcGx3ck84UG1vaUp2bGY5MVZZT1U3YmtoUl8tZnZlNDUwa0NZekN1NDZUSHZsR0VpclQzRkptU3c1V0xXbVNRTUZjYXVETEVn?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2026-12-30T16:42+08:00",
+      "published_at": "2026-12-30T20:35+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Growing concerns over the AI outlook drove Samsung Electronics’ stock down 34% in the fourth quarter, marking its worst quarterly performance since 2000. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdFd2bGgzczM2RkhSQl94Y2F4czJMQWhhWUotV25UTHZpOEFfMW55d0pMVmNSd2xiYmUxc3dvMnRVM2lrX2w0VjhfS29SeEt4emt2S0hyalVLRURvZkM1dzFpS2txYWlsd3FCV1pERFZzRWMzVFl4SEZ5ekdrRUZ1V2FMQnlzSzd0WS1TNm9STV9wZ0hlR2h0M2VyMnlISlN6YlpuSVJWbjVWaS1sMlhDSQ?oc=5",
+      "title": "迎戰2027年CES展與財報周！台股基金12月急殺14.26% 全年仍漲逾2成稱霸全球 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5IbGVIcmdYb3VEcXk5QzdvZDRUV3NCMXFtR3ZTWjBaOU4wMmFOQ0YwNGtQbnE1T09TWXl6YjVxeW04VzdWcEtfZU9EZ3cwcjd6eEpz?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2026-12-30T20:25+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Henderson Land Development Stock Rallies 0.7% in Hong Kong - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRk42ZF9vSTIxdlgxYjEySElKYWp4S0pDU1ZjOFZmRzBSeDRfUkZLNW5DSV9CZF81aHg1TjF4WDc3XzNjcVJWS2JyZ0hXVmRaWkFGdmo0YU1oNWJydlhTTkw2UDlyNjRvcF9BRTJJZE1UaFJwR21xcnlveEhHNjFpQjVGMldpTms0Q194bUd5d01MNGJYLTVLRkFEUUtZY2ZhcXc?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-30T16:07+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "爆紅台股、ETF出爐！「這1檔」掛牌半年就狠甩0050奪冠 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNZmRsbFE0SWFPbkJ4U1VmZkpBT2ppdXoyYmQ5SmNBQzVPRXA2TWswRFIwNGloVTFCNVJrR1lMOW5mcmFrNHk2VG9fQUlONWJBRmllUjZ5LV96cXhnS1FQN3N2cW1iOW9QUlJaNVlNVS1uS1dQLVV6QktFN2hmcVVIRUx4Ym8yZUREdUFBN2V6bzhXTENjQkZENUdDV09QZy1kMkRDWC1JU21XYVJjeGo2RjF6UGxVNDFaMzNJWHpLaGlTbGtlWDV0eDFYbjBHVjFXeG9Gd3R5YVlBWGNyREF6eVlPN1pjQUR5dEtnUmpvclhWQXV1ZGFPNjhMcnFRbGh5NEhDMXFxSDdESmdlazE3NXpYNUZGd1VSdU1GMUUybzE1M2RjNVE4TEtubDUxaDA2bzZ0UlFR?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-30T16:01+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股主動式ETF跌落神壇 全年績效跑輸0050 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lSlA3ZjZubWNTb2wtRWhKNlR2ZloxZVhObXdGSG1FRTU5S3VDYkVXaEJHR1RvMWY2WTNoYno5b1lXZFR0YXlzUHI4TlREdmZDQ1E1QjBFNzE?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-30T15:19+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "How much room remains for the U.S. AI bull market in 2027? Wall Street bets on the next sector leader - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdV9uWllieDM4QmNKN2ZqNXI0X0tpdmtBbFlzM3BIYV9aTnktVGhDaDY4SWtFbDMwWk1GeTRsWWZKLVVVcXpHckVDc0F0WnRfSFhwMWxsZVlOQkk1WDJlRVFFR29RczVmZ2RUWkN4RTBJcTVOcTc4ZHBBcmc0eXhmSzlpbmhQamN6TUtlOEZhem5XVlJD?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-30T15:00+08:00",
+      "published_at": "2026-12-30T20:21+08:00",
       "importance": 2,
       "risk_score": 0
     }
@@ -187,20 +187,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "台壽總座正式交接！莊中慶退休 葉栢宏接棒帶領80年老店邁向新里程",
-      "url": "https://news.cnyes.com/news/id/6709444",
+      "title": "Google遭駭真正損失恐尚未浮現！Gemini模型權重有沒有被偷？官方至今不鬆口",
+      "url": "https://news.cnyes.com/news/id/6709688",
       "source": "鉅亨網",
-      "published_at": "2026-12-30T19:42+08:00"
+      "published_at": "2026-12-31T03:22+08:00"
     },
     {
-      "title": "美對中晶片禁令將殃及台灣？北京警告半導體供應鏈難逃衝擊",
-      "url": "https://news.cnyes.com/news/id/6709437",
+      "title": "川普才說普丁想停戰！克宮隨即鬆口 俄烏明年1月有望重啟和談",
+      "url": "https://news.cnyes.com/news/id/6709685",
       "source": "鉅亨網",
-      "published_at": "2026-12-30T19:38+08:00"
+      "published_at": "2026-12-31T01:51+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-30T19:50:08+08:00",
-  "checked_at": "2026-12-30T19:50:08+08:00",
-  "news_updated_at": "2026-12-30T19:50:08+08:00"
+  "updated_at": "2026-12-31T03:28:18+08:00",
+  "checked_at": "2026-12-31T03:28:18+08:00",
+  "news_updated_at": "2026-12-31T03:28:18+08:00"
 }
