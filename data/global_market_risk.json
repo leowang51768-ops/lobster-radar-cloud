@@ -6,16 +6,16 @@
     "出現重大風險新聞"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -1.1%｜NASDAQ -1.0%｜日經225 +1.4%｜KOSPI -0.1%｜台股加權 +2.4%｜恆生 -0.9%",
-    "⚠ 全球市場風險｜美債10Y 5.06%｜VIX 15.6｜WTI原油 78.75美元 -1.4%（常態參考區）｜布蘭特原油 86.92美元 -3.6%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 -1.1%｜NASDAQ -1.0%｜日經225 +0.4%｜KOSPI +0.5%｜台股加權 -0.0%｜恆生 +1.8%",
+    "⚠ 全球市場風險｜美債10Y 5.06%｜VIX 15.6｜WTI原油 78.37美元 -1.9%（常態參考區）｜布蘭特原油 86.46美元 -4.1%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜WTI 原油連跌五日失守80美元關口，刷新近半月低位",
     "⚠ 全球市場風險｜US stocks flat as markets little moved by Cuba attack",
     "⚠ 全球市場風險｜Key Pre-Market Highlights for U.S. Stocks | Tensions between the U.S. and Cuba ease slightly, s",
+    "⚠ 全球市場風險｜Standard Chartered: Average gold price to reach $4,500 by early next year; rate hikes remain a ",
     "⚠ 全球市場風險｜Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next",
-    "⚠ 全球市場風險｜2027 台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月",
-    "⚠ 全球市場風險｜個股概覽 | 個股 - 股市",
-    "⚠ 全球市場風險｜00929 換股 16 進 16 出！台積電重返、鴻海、聯電剔除，12 月配息 0.38 元與成分股一次看",
-    "鉅亨網｜不是AI就借不到錢 生育貸款公司Future Family聲請破產 員工100人砍到15人",
-    "鉅亨網｜SpaceX擬在月球部署類Starlink衛星網路 股價應聲上漲"
+    "⚠ 全球市場風險｜〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線",
+    "鉅亨網｜川普評估重啟對伊朗軍事行動！范斯會晤以色列國安顧問磋商區域局勢",
+    "鉅亨網｜金正恩：將在軍事上繼續全力支持俄羅斯"
   ],
   "markets": {
     "US_SOX": {
@@ -45,23 +45,23 @@
     },
     "JP_NIKKEI": {
       "label": "日經225",
-      "price": 60755.81,
-      "change_pct": 1.4
+      "price": 60985.36,
+      "change_pct": 0.4
     },
     "KR_KOSPI": {
       "label": "KOSPI",
-      "price": 5238.44,
-      "change_pct": -0.2
+      "price": 5165.0,
+      "change_pct": 0.4
     },
     "TW_TAIEX": {
       "label": "台股加權",
-      "price": 38774.44,
-      "change_pct": 2.4
+      "price": 38765.92,
+      "change_pct": 0.0
     },
     "HK_HSI": {
       "label": "恆生",
-      "price": 22496.09,
-      "change_pct": -0.8
+      "price": 22784.2,
+      "change_pct": 1.8
     },
     "US10Y": {
       "label": "美債10年殖利率",
@@ -70,13 +70,13 @@
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 78.75,
-      "change_pct": -1.4
+      "price": 78.37,
+      "change_pct": -1.8
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 86.92,
-      "change_pct": -3.6
+      "price": 86.46,
+      "change_pct": -4.0
     }
   },
   "active_news": [
@@ -97,6 +97,14 @@
       "risk_score": 4
     },
     {
+      "title": "Standard Chartered: Average gold price to reach $4,500 by early next year; rate hikes remain a headwind to recovery - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUEtNQ0NFMGpJYnQ2aS04aFM2TEx2TW5SNjFLV3A1OFBLTmdkbGN1MHJRc1VUbXdoa1UxUFRFWk95cnczcXAwZUFNODYtaEJPb2pnZnFfbTFzbWtSRm5YXy1MZm03OGkzNjZSbnA1ZUdlbEJmQXVCd1hTZ18tYmgyZ1FIUVZzVDZJdmhQcXY4OUozZWt6cWg4Yk9yOTVEakJod3FLRjl3?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-29T17:43+08:00",
+      "importance": 2,
+      "risk_score": 2
+    },
+    {
       "title": "Stock market today: Dow, S&P 500, Nasdaq futures little changed as investors weigh Trump's next move with Cuba - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9aODdGeUdFNXpkLUU1a1ZGQzlDdHZsb3Jza09PM2gtM0xYbk1VZURuV3VNWmh4dkpsdTUzR0JOSThsOXM5Y1FpWWdYM1pqRTFFOG9GQ1JnQUc?oc=5",
       "source": "CMoney",
@@ -105,18 +113,42 @@
       "risk_score": 0
     },
     {
-      "title": "2027 台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMisgVBVV95cUxOUTlIVXdFaklLYThVXzJLSVZ1QnNvd20tTGltSURIby12YzN0bmNJejQzLWdRZmhhRy1yS3p3eUhXaVp5NzdQSUpOcm8zRVdvQWVvVFVhN0tCQXhQTVoweUVOYjBVUzZ2d0N5N0lwSEJQNTFtTm8tSF80ZUNmeEhWemlhWWh3aXpRclNJVFYzc0JrbXhoZWgzOTRiUDVsMGpXVkNScVBiTzlPTThtR21nY2NHdTRUclVRR2w1bXg3bWgteE42bHFEMUkzeWNXTWE0SmVUWWxJbktZUC1OSGZhOFowVk9VTUVNVjY3SlY4amV5QmtwYThEeFBQQXcwZkZCMGFEQW5oYmlnb3NtVFFyVDRiZ3FhZl9NaFljRzFvdVFfczB0akZZZkY4OFdramp2MXMzcHo1MHVVOUNQMU9fa0E4dnVELTU3ZkJrNUxMamVLX0xSSm1xWVVmcXBQZHoyaVZCMDBLeHlIZ1gxdlJNZWw4NWk2ZFd2Wkl0MXBVWHcyVTJjVXNuX0RFRDJ3ZU5HYnlkcUMwcFo5TmEwWnNack1aXzZ1elVpNU5WUDQ1cUoyMXQ0c0ZPTkM2Z1QtMDhIQVQ0VWdXempkUFFDOUdMZ2tCT1I0OFpiSVo1bmJCaFZ6emJhc2ZLSUl0MHJPbU41WXA5eTA4OW9yaDFMWGxrOGlxX3RNS2tPOUZ5blFURVFCQ0lCRmRUeVFEYjBmdUpaWUU4ZVFLQ1htWlctdWtzMlBVbFFfUGlIa2xoSkhQSVdBN0RIcTY2eEZma3NlVUZUVTBQOUZTOWoycW5Pci11WUlUTGZ1a053V0Q4X0Q5NVBZM3VidUE4SnZBRHZOY0JfRlZWQ3ZpZ0hrdTlXM3RUUVpqYTJiNTVZNUZsWm42QVdaMXg5TWV0c3BUXzM4MDZVdHc?oc=5",
-      "source": "永豐金證券",
-      "published_at": "2026-12-29T17:41+08:00",
-      "importance": 3,
+      "title": "〈台股開盤〉地緣政治+AI資安危機攪局 台股開盤下跌逾400點失守月線 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMingNBVV95cUxQMUNmTXVYMXJkQnI0N3IyU2hkVGFqZUlWT0NBRGxaa3c4cFJmeUl1ZFpsX1I0dEd3czQyejQ1Q25QdGdvcktLVy1aTTFGTUdDR1h0Vm9LS3QzTGFnOEl0eGNpRFB1S1lRNURoR0FTMFRuZ25mR291TFM1S3hSdkFoNi04U20zYUJtOC1IMkdXQ1E4YjdMQUFFNVFac213aFpUWDQ2ZjlqUDI3NnhEckczTnhCa3RxMkd3V0txWkNZZ3prZDNSN1FiMlBNbHF0YXNkYWZTOHFPcWFTNHduNTJRS252a1hvaGh4SlZnY1RUYTFjWHVibmxDdWRHRjYzemFEaV90NVVMdU5KX25tazBsNkEzMUExcUlMR3JGT0NQT0ZlZjlCRHdGd01Cc0YyQmd3UjBaTGxpLUZCbXpkSDNGclQxLTNXUFhlbVppUG5MMG9icVlKekJBUGQ0aGFualUzSDctUzJrUHNXc1UwVUpUWGpwVTQ5S2tyYXZSTDM1MnVKSDNicWlJMzJGSGIyLU1UZkx3SE4wdUs3WTlZb3c?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-30T11:10+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-30T04:27+08:00",
+      "title": "【2026台股ETF總體檢】人氣王TOP 10出爐！0050激增213萬多人穩坐冠軍 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_gJBVV95cUxNclJ1X1ZSRnFBNTFWN2VDTUlkOExwSWkxNzA5Y2h4OGk4M1lKUjlRZkNFcjZkWExrd05Zd1k0bUdYTEQ4ZE4yZU51T3VFMlJ6UUtXSF9YOENqajMtUnRfdlhIWUdvMmczZmNjRFdfM3hCVWdKYy1TNkpyOGJtT29URTVzaHdld0tCUVc3WnpCbUh2azg5N0kxVWM0cUJvOGgyeDFjQnFNdWJpNV9sU0NmMXFodFdQWHJkU01yanpzRzl5Xy1QY0paSEhWUzFhTEJ3QjR3ZFpxN3FzMFozd3Q1YkZha281dGt2WjQ0R282U0wxUzNiazd2SUtOWGIwSUZsTjBna3YwaHFVQ04yd0xfbHpXbDUxLUFPek5fT0EwMG84bUM2WktrX1FieTJtSGNaX09nYVZsMDl6QWFvdGxxUUVkRmpnLTBzeUtiUFdSdkZGcldXb29aRktBeURubUE2ZWQ0NW1mN254aURxcHRJMFRHMkRzclcyZ1pvdmlR?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-30T10:06+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRSzREUk1YbTgxRk81b205LXFDZC1HU2M1VkVNWl9PcnQ0b1BuemV6VEN3Vm55X3liVEhrTlF5czRVMlRhUUJKcWhtSmRZemFqaTZtRThtVHdWRUZKOEVaUA?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-30T05:51+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "〈台股盤前要聞〉凱基金廢止現增案、台股封關倒數外資連四買 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiigNBVV95cUxPYUgtamFya09pb3BVREU4bEpOYkJPWFVHVXFLSXgwMF85dU5HOWoyNEVZb2EzVUJFbFBQdkNCMkdTaHVVQ0pWWVhfc3NsbUZ1Tmp2LWFpV0tKMENkdkRhR28wRDBBdkhXSTlmRllHRTdYbXJ3eXJQVTFoQmhaN1BHT3JNYm1weEJ5Rm5iVlk4ZXBGWnRMN21aZXowaHFqaFlDdDBkbzd2ZXRpSDdwbVpnVlpYTXNfVHJORTR5V2lvdndGRjVKNFlEenBBbGl6M0VSLTVsNkUyLXpDZEM5ZWpVVmZpVVV3SjhkQXc2b1doS1BDVVAtbmFmek9Vb1V2VWJOdzJ3UXhtS3I1dmVzbjNtSXpPRmtmek5oQ1REVC14OV90VHQ5dXI3NVV3eGg4WDVuTGtoeE1Db3pnWFMxbTNxa05Ma2hTa1Y0SXNBVll4YTZabnA5RUF4c0sxQXZ3STFXZG5aNU1NVFVzUHpRdF9FZk5Gb1pVWGI2cVhZUWlWLTdodFRXLW9RUFR3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-30T05:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "主動中信台灣收益(00406A) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5Ka3VESVpsaE1OZDJuUjl6VkdPY0NwUFpIN0kxeVRQS2YxUW5TSE9KZmd3Qlh4STFJUTB3MHB1LVhreDJfOElyZVpOYWhNak9fckpiNnNZQkJoWHRPejBZN05n?oc=5",
+      "source": "口袋證券",
+      "published_at": "2026-12-30T01:54+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -125,14 +157,6 @@
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtVXhBNlM5czB4WFprMTN4TmRoSnFhcXlaZzFpLUhQVmtfeXZQYUZfakFBV2RDZVBOclZxM2xEaDdYdXhsS1hvQ0dQUDRaVGVZX2lJblNoWmp3M2ZBdnhESA?oc=5",
       "source": "經理人",
       "published_at": "2026-12-30T00:50+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Globaltech Corporation Announces Uplisting to the Nasdaq Capital Market - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMGd4RTZ1S0JtZENNeEVHQURoS0V5OEFxamZ4Vk5HRXZya0lnazUtZ0w2NnNyTWM0MVFaZTdySy1RcnlUa09hWDQzLV9xcmZodUo5UGlUbkVWRWRJdHBVWW1kbUgzR19FU3hyeTNmTEJmR2VhMXkwbUxJZjkwTENmMko5c180R18wZWdLWEtLWWJGTEhTV2tsUjJiMWxLOUk?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-29T22:49+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -151,49 +175,32 @@
       "published_at": "2026-12-29T22:20+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "阮慕驊點破台股虧損2大關鍵！直言2027若天崩開局反而是好事！ - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBESU1CUGVISG5OQldnQWJvZzdsZHgxUnltZHVteTRZTE44VVowZlVuU3htZkE1akx2aTRHMG1JdnNmZlBtaFR3RFNwSnU?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2026-12-29T21:29+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "US Stock Futures Edge Lower as Quantum Computing Stocks Buck Trend to Rise Pre-Market - HK MoneyClub",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNLWZFelBmWG9vSFFiYlJmTWJlMzgwUm9mXzRVd0o2bVZZemZDNnQ3dWpTeXZCSzhkU3pQcy1VMVhueEJ1ZG5JLUJfQUZhYzBab0kxY0hVelFIa1F0VlpJSDk2VEdCdVdZMTY4WlZXWjNfOWItN1R1ZHh6VkNUeEFaclRFb1NDWmZOQ1pYdlQzblZmWlg1elp5bTdEODVhU1NvcDdFeGxjTzB3VWE1eW90UlFqTy1aSXNMb0dnbUlxWUgxZ0Y1V1lF?oc=5",
-      "source": "HK MoneyClub",
-      "published_at": "2026-12-29T20:55+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Wall Street Took the Cuba Strikes in Stride. What Would It Take for a Market Shock to Tip the U.S. Into Recession? - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSm5TTEhRUVY5RURxU2xHa3hoOU13QVRqckMwMU50d1g4ZThBSjBKcU9NTHhHdUZqUzh4QUhrWm1sQm9heERvMmlFdS1HazZHdW5mWUlQa1lBSFhEbEwyWGtIaHZLMmVPZWlETWk3ejYzOExPdXdUcmJWYVphY1JKaXFXZDJudlV3eUplZG0wdmJTeFR4eXJWYi1oeEREYjJwajNscjR3?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-29T20:28+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
-  "oil_watch": [],
+  "oil_watch": [
+    {
+      "title": "WTI 原油連跌五日失守80美元關口，刷新近半月低位 - TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOX194dGVpaTFaR0ZBUDVLbFpPZHkxS29mX0pJQ19ac3Nxa2VwcXVOUnlfQ2JfZkU4XzdfMWZuWXdlWTdVMEJtaFdib3lDMk00blBiMC1lMHgxajVnM1k5eEs4bm9Jc2VOZy1ZOW4zZlZ2d1ZTVGdIajV2a1NVX3NOcjdqWXYzMzliXzBaLVc3c0prMElaWGwwZnhvR0o4TVBScDdmeThNMEp0SnlwUllFS2M3S09hVzBVZElWeUFfLXNUeVk?oc=5",
+      "source": "TradingKey",
+      "published_at": "2026-12-30T09:53+08:00"
+    }
+  ],
   "anue_headlines": [
     {
-      "title": "不是AI就借不到錢 生育貸款公司Future Family聲請破產 員工100人砍到15人",
-      "url": "https://news.cnyes.com/news/id/6708532",
+      "title": "川普評估重啟對伊朗軍事行動！范斯會晤以色列國安顧問磋商區域局勢",
+      "url": "https://news.cnyes.com/news/id/6708835",
       "source": "鉅亨網",
-      "published_at": "2026-12-30T06:30+08:00"
+      "published_at": "2026-12-30T11:20+08:00"
     },
     {
-      "title": "SpaceX擬在月球部署類Starlink衛星網路 股價應聲上漲",
-      "url": "https://news.cnyes.com/news/id/6708518",
+      "title": "金正恩：將在軍事上繼續全力支持俄羅斯",
+      "url": "https://news.cnyes.com/news/id/6708841",
       "source": "鉅亨網",
-      "published_at": "2026-12-30T06:20+08:00"
+      "published_at": "2026-12-30T11:08+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2026-12-30T06:43:00+08:00",
-  "checked_at": "2026-12-30T06:43:00+08:00",
-  "news_updated_at": "2026-12-30T06:43:00+08:00"
+  "updated_at": "2026-12-30T11:30:50+08:00",
+  "checked_at": "2026-12-30T11:30:50+08:00",
+  "news_updated_at": "2026-12-30T11:30:50+08:00"
 }
