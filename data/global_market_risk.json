@@ -1,50 +1,49 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 8,
+  "risk_score": 6,
   "risk_reasons": [
     "費半明顯下跌",
-    "NASDAQ明顯下跌",
     "美債10年殖利率快速上升",
     "多則市場負面消息同時發酵"
   ],
   "ticker": [
-    "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -2.2%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
-    "⚠ 全球市場風險｜美債10Y 5.18%｜VIX 18.4｜WTI原油 81.16美元 +6.3%（高於常態，觀察）｜布蘭特原油 89.95美元 +3.4%（高於常態，觀察）",
+    "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -1.8%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
+    "⚠ 全球市場風險｜美債10Y 5.20%｜VIX 17.7｜WTI原油 80.64美元 +5.6%（高於常態，觀察）｜布蘭特原油 90.26美元 +3.7%（高於常態，觀察）",
     "⚠ 全球市場風險｜First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME c",
     "⚠ 全球市場風險｜Hong Kong's IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
-    "⚠ 全球市場風險｜U.S. Market Close: Major Indices Fall for Third Consecutive Day; Cybersecurity Stocks Buck the ",
-    "⚠ 全球市場風險｜Taiwan Targets 50% Global Silicon Photonics Market Share by 2031|English News",
-    "⚠ 全球市場風險｜台股2026全年漲34.08％衝亞洲第一 大贏上海、香港股市",
-    "⚠ 全球市場風險｜Oil prices surge on Iran worries, stocks struggle at year-end",
-    "鉅亨網｜美國安局再示警！AI威脅讓比特幣挨打 卻讓7檔資安股2026年翻倍",
-    "鉅亨網｜盤中速報 - Mina大漲18.08%，報0.04美元"
+    "⚠ 全球市場風險｜Copper stocks surge intraday as US imposes 15% tariff on refined copper",
+    "⚠ 全球市場風險｜2027 美股休市、台股休市一覽表 | 股市休市日總整理！",
+    "⚠ 全球市場風險｜國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF",
+    "⚠ 全球市場風險｜Forget the 'Death Cross.' The Stock Market Just Flashed a Buy Signal.",
+    "鉅亨網｜〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
+    "鉅亨網｜資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫"
   ],
   "markets": {
     "US_SOX": {
       "label": "費半",
-      "price": 9339.018,
+      "price": 9339.921,
       "change_pct": -3.0
     },
     "US_NASDAQ": {
       "label": "NASDAQ",
-      "price": 24393.684,
-      "change_pct": -2.2
+      "price": 24493.168,
+      "change_pct": -1.8
     },
     "US_SP500": {
       "label": "S&P500",
-      "price": 7249.4,
-      "change_pct": -2.0
+      "price": 7265.61,
+      "change_pct": -1.8
     },
     "US_DOW": {
       "label": "道瓊",
-      "price": 49448.85,
-      "change_pct": -2.0
+      "price": 49520.78,
+      "change_pct": -1.8
     },
     "VIX": {
       "label": "VIX",
-      "price": 18.39,
-      "change_pct": 9.4
+      "price": 17.69,
+      "change_pct": 5.2
     },
     "JP_NIKKEI": {
       "label": "日經225",
@@ -68,18 +67,18 @@
     },
     "US10Y": {
       "label": "美債10年殖利率",
-      "price": 5.181,
-      "change_pct": 2.4
+      "price": 5.2,
+      "change_pct": 2.8
     },
     "WTI_OIL": {
       "label": "WTI原油",
-      "price": 81.16,
-      "change_pct": 6.2
+      "price": 80.64,
+      "change_pct": 5.6
     },
     "BRENT_OIL": {
       "label": "布蘭特原油",
-      "price": 89.95,
-      "change_pct": 3.4
+      "price": 90.26,
+      "change_pct": 3.8
     }
   },
   "active_news": [
@@ -100,12 +99,36 @@
       "risk_score": 2
     },
     {
-      "title": "U.S. Market Close: Major Indices Fall for Third Consecutive Day; Cybersecurity Stocks Buck the Trend; Fed Minutes Signal Rate Hike - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaVA5RHRrd1FjcUxGZmpLQlU0ajhRbHhPUktKSHQ4MC0wQ1ZaT0MtQ1hMMmxJUzJiNmQ5ZTlkMXNtRTN1WDB1VWk1NFF3REtKLTR5aWdGbFVqcERyZjRIN3VaM19NRXNSS3lxcUxZUnJmM0x3MDdQd3lWN1Blb1hyT2diOVZ5MWJrOUkzd3U0bjIwMFJxQWh1RUF1LTRfLUhwNHBQUEtB?oc=5",
+      "title": "Copper stocks surge intraday as US imposes 15% tariff on refined copper - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWg1bFA0MHp6UjVRMFhmemdDcGI2blpwc1hINzNVRG9nQWlkZkhKcVRyellPckdsYjVhcDk3aFVFMGZJdUNhZUZBQ2NGV1MwdWZ5WHJjOG5YMGU1Q3FwZlg1VWxJRV9HYVlmQVdxbXI2cG9PanVGMERFS3pTb1VLSWU0clgwaEtrWEZ0UzE0dWQyOUJKdFNlZkJBLVVBdHBmcFE?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-31T05:57+08:00",
+      "published_at": "2026-12-31T11:03+08:00",
       "importance": 4,
       "risk_score": 2
+    },
+    {
+      "title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！ - StockFeel 股感",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
+      "source": "StockFeel 股感",
+      "published_at": "2027-01-01T02:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF - 口袋證券",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBRSzREUk1YbTgxRk81b205LXFDZC1HU2M1VkVNWl9PcnQ0b1BuemV6VEN3Vm55X3liVEhrTlF5czRVMlRhUUJKcWhtSmRZemFqaTZtRThtVHdWRUZKOEVaUA?oc=5",
+      "source": "口袋證券",
+      "published_at": "2027-01-01T01:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "Forget the 'Death Cross.' The Stock Market Just Flashed a Buy Signal. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNUmRxUHRQQV95TG02X0NsdTBWOXBVY2lzajZJdGlmX2VzemJMdkVmMGNTMDRSYlhMZlQwelZYMmhBWDdaTkhNWWNfc0M2M1BsRjBPVlJTdWJWVUh5ZDFkM0FxN1JjOHlUUVo4ZU81ZVNZVDBtSmdvWGRRN0pnZlN5WVMwMFFPendOQWhoZmMteFB1anVxdy1XUlpfOHZnQQ?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2027-01-01T00:56+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "Taiwan Targets 50% Global Silicon Photonics Market Share by 2031|English News - 僑新聞",
@@ -116,18 +139,26 @@
       "risk_score": 0
     },
     {
-      "title": "台股2026全年漲34.08％衝亞洲第一 大贏上海、香港股市 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5adUs4RUdQX3d0SmJ0NUZjWUgxaGprazRRVFN2Y2gyT0N6eElMREh5R3kwUWhwLThVSnNMSVZiUk8yc1l2eUp0Q1g3dEdGWXVCaU12QTl2NWo?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-31T21:36+08:00",
+      "title": "After a Brutal Year-end Selloff, Wall Street Sees Micron's Stock Regaining Its Mojo in 2027 - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOamt6aXRvTl82QmtPTTNqNzhxek5xUC1RbzZ0bG9SWEZ5M2VLWXpJd1ByY2VkLURwOFAtTm5hNVp1dWJUWDR3WGxQbkZSZVFKVU55QjdoSGxMMk9ZX2JVWjB4ZzZHV0R5b3BiUXZTcDM5bDNfYWh6ZUJTU2J5UUZoTEVXRnphYTVObkZzWlJwQ20wc2FoTFZZVE9HSm1xWkU?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2026-12-31T23:00+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "Oil prices surge on Iran worries, stocks struggle at year-end - Macau Business",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZ3Q3VkRNNjdFc2ttOHlkcnBzeHgzQjZxUmg0Uk1MNEFWOVlSX1ZwN2JRNXFrMXZCblZwSVNlSjE1anFTdlpLeVdTRVZZa1FtT2NBVXZ0dlFGRHlyUkd4ZnlwemVqWUVhRzJ6aEdQOHl1blBNQ2VEZVZlTUQ2U1NWS0tJTTJSeDFSbnd1UTBVRDc?oc=5",
-      "source": "Macau Business",
-      "published_at": "2026-12-31T21:12+08:00",
+      "title": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPYUxTdUE0Zm1BM0Z3UE9XcXBBN2FoMFJTOThHdkhxcnhVX1hQZ2pnT3NCc2VMUWlrTVJ1QVZZUWYtdHk4aXVsY2FUbnQydmxUTzRrMkFMTnNoRlFqVVNKTmU5QUt0dm5NTWZHUFJPOFNhdHh1WnY3dkNHMnV4RXhuVm80OVRwemRsSFRERlVqSDB0NFdpZHZMdmhIN1ZNUmdISFc4aGpFRERFQmN6Tk9TMG1ZTXZyNUtOZ0tKc2s3enRuUGZPM05nb29sRjJpNVZxcGIxdlpicURGMkdOMmtjM1ZKS0ZjWDZuMHNhSjQwTUFoZ1paYm83UlExMUQwd1hLVDdNZWYzX012ZXdObkRCOE5vY1BCSVhFeDZyaDFudVBwaEhFVFF6UUhGRnRwdUNEbjlRLTVaYmpNYlpVelB1MmhiTU92SlNZT3VxU3RYNi1vczh5N1ZyeTFFX1h0akdmZHVIblMyLWNoWDdNZVp6RWhZQTdZQlM2Z3pxZUlVbnRCUkFzcHI1djFZakFlUFpoUHVIZWd6bkx3bnM?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2026-12-31T22:22+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股2026全年漲34.08％衝亞洲第一 大贏上海、香港股市 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5adUs4RUdQX3d0SmJ0NUZjWUgxaGprazRRVFN2Y2gyT0N6eElMREh5R3kwUWhwLThVSnNMSVZiUk8yc1l2eUp0Q1g3dEdGWXVCaU12QTl2NWo?oc=5",
+      "source": "自由時報",
+      "published_at": "2026-12-31T21:36+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -146,57 +177,25 @@
       "published_at": "2026-12-31T20:37+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "中國金茂(00817.HK)與中化數智訂立三年期數字化服務框架協議 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtSkdvS2JzVjhZT3VRNUoxWXFEU1R3bnRscGZzaGtQZkhsZ2F1amF5c3RqaXp6anJIemZkVkNiUHBmYWxGVHZIMkVtLUNveGkwYWwzTGVHcWh0eFhvOVNveUtvWmJHd1FWQ2o0?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-31T20:08+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國稀土(00769.HK)：譚芷欣辭任公司祕書 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rcDVVanM2cTcxUXo5OGJfNWk4X3ZZUTYwb0VCUXZZZ3M0WUh5OUZzVDVjX0ZFR1J4bk9PUU42MldDdEk1ejYzOHg0R3c3dlhaYXBmblY4eTU3bG1sQmtORDFSWjhMWW9WcWdj?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-31T19:23+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "買0050、台積電太無聊！ 他想找「拚翻倍ETF」網推這檔：外資瘋狂來回掃 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxPejZjaU5QdkxmbVB3R0UtMjh5dmp0MDhjNHFWTHB5ZjluN3B5Mi1kOHpLdlFKa1ZiN2xEM1I2QWxHM2g2Q3Rta3ZlZEhVUmpfWXNnVHBMcHh1czZCRnhFLUZQdkJDaEU5TlpvWG5YZW4wX29PNDNtclNicERwRXZmYk1vMHdfOUpUSGVLd1B0TmtvOWVsVW1TLWtvclQxblkwUmVYVVVoelkzRG8yUmJFN1kzdUoyY1ZYMU1LdkhFU1FfOVIxVTlpZVlIaDZFRlR6M1pUQnl4YlRfcEZvUlQzUk1USHdseUhRTDZQLXZYY1lId21FdWFGbU9sRFdpZXFMNTlDTUhHOFpxWklNUGxVVi1wSlJ2RW1FUlRMX3J0Vzc5b2luRXlJQTJsOGZZWC1zUE9XMTBn?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-31T19:05+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "中國儒意(00136.HK)12月31日耗資686.67萬港元回購609.2萬股 - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE52bzFrUUttMTBxelQ5THZsWTlISzI0VXdMNHlmSDRnalNDSFloNXozc3NpMUN6UW85MFI2bDFSXy1OWmlvLTJFcldIc3JwX0dYeWFZSWFuYUNoM213aFdBWGNvMWc2YjBqS3M4?oc=5",
-      "source": "TradingView",
-      "published_at": "2026-12-31T19:02+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "美國安局再示警！AI威脅讓比特幣挨打 卻讓7檔資安股2026年翻倍",
-      "url": "https://news.cnyes.com/news/id/6710803",
+      "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
+      "url": "https://news.cnyes.com/news/id/6710487",
       "source": "鉅亨網",
-      "published_at": "2027-01-01T00:07+08:00"
+      "published_at": "2027-01-01T06:11+08:00"
     },
     {
-      "title": "盤中速報 - Mina大漲18.08%，報0.04美元",
-      "url": "https://news.cnyes.com/news/id/6710835",
+      "title": "資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫",
+      "url": "https://news.cnyes.com/news/id/6710925",
       "source": "鉅亨網",
-      "published_at": "2027-01-01T00:05+08:00"
+      "published_at": "2027-01-01T06:10+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2027-01-01T00:22:50+08:00",
-  "checked_at": "2027-01-01T00:22:50+08:00",
-  "news_updated_at": "2027-01-01T00:22:50+08:00"
+  "updated_at": "2027-01-01T06:39:20+08:00",
+  "checked_at": "2027-01-01T06:39:20+08:00",
+  "news_updated_at": "2027-01-01T06:39:20+08:00"
 }
