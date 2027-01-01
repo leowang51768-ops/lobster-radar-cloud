@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 6,
+  "risk_score": 7,
   "risk_reasons": [
     "費半明顯下跌",
     "美債10年殖利率快速上升",
-    "多則市場負面消息同時發酵"
+    "出現重大風險新聞"
   ],
   "ticker": [
     "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -1.8%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
     "⚠ 全球市場風險｜美債10Y 5.20%｜VIX 17.7｜WTI原油 80.64美元 +5.6%（高於常態，觀察）｜布蘭特原油 90.26美元 +3.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
     "⚠ 全球市場風險｜First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME c",
-    "⚠ 全球市場風險｜Hong Kong's IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder",
-    "⚠ 全球市場風險｜Copper stocks surge intraday as US imposes 15% tariff on refined copper",
-    "⚠ 全球市場風險｜2027 美股休市、台股休市一覽表 | 股市休市日總整理！",
-    "⚠ 全球市場風險｜國泰台灣科技龍頭(00881) 成分股、配息、折溢價｜台股 ETF",
-    "⚠ 全球市場風險｜Forget the 'Death Cross.' The Stock Market Just Flashed a Buy Signal.",
-    "鉅亨網｜〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
-    "鉅亨網｜資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫"
+    "⚠ 全球市場風險｜Capital Flows | Southbound capital buys HK$11.8 billion worth of Hong Kong stocks; ICBC and Agr",
+    "⚠ 全球市場風險｜回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資",
+    "⚠ 全球市場風險｜輝達再砸15億元擴建台灣辦公室 北士科海外總部預計2030年啟用",
+    "⚠ 全球市場風險｜個股概覽 | 個股 - 股市",
+    "鉅亨網｜萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程",
+    "鉅亨網｜專家預測比特幣2027上看8萬美元 另兩種加密幣漲幅更勝一籌"
   ],
   "markets": {
     "US_SOX": {
@@ -83,6 +83,14 @@
   },
   "active_news": [
     {
+      "title": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T08:30+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
+    {
       "title": "First came the AI infrastructure boom, then Trump's tariffs! A global copper rush is back—LME copper once surged 19%, and copper miner stocks soared. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSkt5MWp0VFF1MDNnVnRTdS1YSDg0ZU56aVh0cDJEOFZSSG5QY0o4cFJ4VTJPUTVaZWh0TGxJNHJkbnh0V2ZxY3ZTdVd6aFJzV2tHeDRCUWNmaGFJelBDMnVKSkltV0xKSGhiZEpfTGpjYWxXTUFpTTd6dzluaU5MSHNldWRySFl4UFNtQVlkWXh1M0RDS1pnZDVLNjZiQ2dDcEhJ?oc=5",
       "source": "富途牛牛",
@@ -91,20 +99,44 @@
       "risk_score": 2
     },
     {
-      "title": "Hong Kong's IPO Market Had Another Banner Year. A Repeat in 2027 Looks Harder - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQjZITE4zTHZqd19rdW9BYXdHdWtYcEVLdWRNWmhLVEx4U1d0RDdZNkdVbGdrZ1NydVpydEZHOWlwWno3dXRMUXhfc3VWRVhlWElGWnVYT2NhMVJZNEFlblhMSi15WVBDY2lEN0hQTTVtdWhsZC1lWm9IbDJoS2o3YlVwNVQ2YnNtalpQVElLOHBsLVI4UEE?oc=5",
+      "title": "Capital Flows | Southbound capital buys HK$11.8 billion worth of Hong Kong stocks; ICBC and Agricultural Bank of China see increased holdings - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEFWZ1NBVmg5bjExMm1Semo4UHQxdG1talJfV3pxOUJheTA3bEtlZ2toUmNwcWRlT1NBYV9jOG1DcDFidW45YWtWM3VDM1lzdjhwZ20zNGkySnFJM1d4ekVHTG9rWW13ZW9fRFBFZThIRmJIQVRLMFczZ3hWMVB3bGhnTFBCSDlPZ25JX3JIZFZ4ajVMZERJUmlxU0NfN05wX3RRcg?oc=5",
       "source": "富途牛牛",
-      "published_at": "2026-12-31T11:42+08:00",
+      "published_at": "2026-12-31T21:16+08:00",
       "importance": 4,
       "risk_score": 2
     },
     {
-      "title": "Copper stocks surge intraday as US imposes 15% tariff on refined copper - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVWg1bFA0MHp6UjVRMFhmemdDcGI2blpwc1hINzNVRG9nQWlkZkhKcVRyellPckdsYjVhcDk3aFVFMGZJdUNhZUZBQ2NGV1MwdWZ5WHJjOG5YMGU1Q3FwZlg1VWxJRV9HYVlmQVdxbXI2cG9PanVGMERFS3pTb1VLSWU0clgwaEtrWEZ0UzE0dWQyOUJKdFNlZkJBLVVBdHBmcFE?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-31T11:03+08:00",
-      "importance": 4,
-      "risk_score": 2
+      "title": "回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNUXR1LW11RFl2OHdRSVJtNTgwREpaQ29QU1JBM19mWTI2a2otcTVsaElfaGR2dXdsZkRxRXJJaG4tTC12UG93Y1lkaUxxb3ctQVBZblRxUEczcEdQRnFfUHdXa2IzbnBoRzBsRFNmaXY5VEk1Z2VmNWpSZ2JWNTJiTDk5eXBNSmFMU0QwaW9XNVpOb2cxTkZkRElTcHI1d3VWaVJ0WXo3TTRULW9sT0pKWThaOG9qeE9tdGNYcmdIYnA2UEI1R183dXNTLTJ5WVh6amEwZC02VXl0ZkcyeUVVRWJkcnMzMXhYbTY4NndkaExmV3JXc2E1RmY1MFVycXdCdENpN0NYblJmOFVPUU5vNFNQX0M4eXJCUU9TRjltVWVVa1l6YjAzMmUyZzI0amxYTzIwTlNRYzBGRHh2VE5UOUFqemxtY203ZEhQRHBkOUlrME43Qmt3dXNlNEJsMWF4ZDNPTnlobVhWRUxMd0x4TzY2S3gtUnV3LWNlX2hLb2tzdnJWaTJCdzM5TzVaMFV1QXlJR3RVMWtMX2x0RGpWR1M4aWlXVFVFTHpveVdJcDl3SlBOakFETENMZ3VwemJQbjNlQUVwVQ?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T10:38+08:00",
+      "importance": 3,
+      "risk_score": 0
+    },
+    {
+      "title": "輝達再砸15億元擴建台灣辦公室 北士科海外總部預計2030年啟用 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMikANBVV95cUxNUzJPNUhJZGdMMU5RQ250QzNPcHZqcXZncGk0S1VfbXBUazZSYVF3VW1LQXFwc3FOZVVIN3VsRUlfR2pyQUtCdHZxaE9hb01FMFdiajlLQjlCVFo0bmk4VVFTb0l0RWM3V0JlODBaZ2otNXhJa0poZTlKRmxwdm5PeTNpb1pjUTZzcGVnYWJkWFJqNS1yUlRYcHhsbUF2NjJSVmgtby1FMml2T3MzRUZDY1JvM1ExNERkcU1XV0sxUXJwYmw4cXZzYkIzSmNISlFRWVlpT0Iyd3lNVHFzcmRyZHdBeDRyX0haVWNVOWNSZERpak5PUm9KY3hJOFFaUnNZSndOWlJEc0VnU3BqR0RDcHgwOTF3NkNUcm16bzhXbC1BeVZGNFlGelEtTkFzSHhSRHlHUUVFdVY0cVJRTFo2X210UkM1WHAzd0pMTmozSzlYY0tvMmJmMkpGNWs0TEpaalB1am04dGdROTBxTXRVWV9JSDBvaXREQzVVNjNZRUJ5LWpjWTQxSS14UVQ5RjBP?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T09:53+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "個股概覽 | 個股 - 股市 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
+      "source": "CMoney",
+      "published_at": "2027-01-01T09:04+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股2026封關寫六大紀錄 量價齊締新猷、外資提款創高、市值衝127兆元 - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9WbDRMVHl4dDZDYk9ZeFVSN0FMVnp6cmpld3BqT3pXbm1GTVdrbVFHUXBDckk4T1g0eUdGcEIxSTV5TEU5aExvVVpISFZEVVFrRXVXYm1wRDRWOWdyQUE2R19wWFo?oc=5",
+      "source": "TradingView",
+      "published_at": "2027-01-01T09:04+08:00",
+      "importance": 2,
+      "risk_score": 0
     },
     {
       "title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！ - StockFeel 股感",
@@ -145,57 +177,25 @@
       "published_at": "2026-12-31T23:00+08:00",
       "importance": 2,
       "risk_score": 0
-    },
-    {
-      "title": "台積電海外擴廠掀「空洞化」爭議 年資本支出逾600億美元破除疑慮 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMimwNBVV95cUxPYUxTdUE0Zm1BM0Z3UE9XcXBBN2FoMFJTOThHdkhxcnhVX1hQZ2pnT3NCc2VMUWlrTVJ1QVZZUWYtdHk4aXVsY2FUbnQydmxUTzRrMkFMTnNoRlFqVVNKTmU5QUt0dm5NTWZHUFJPOFNhdHh1WnY3dkNHMnV4RXhuVm80OVRwemRsSFRERlVqSDB0NFdpZHZMdmhIN1ZNUmdISFc4aGpFRERFQmN6Tk9TMG1ZTXZyNUtOZ0tKc2s3enRuUGZPM05nb29sRjJpNVZxcGIxdlpicURGMkdOMmtjM1ZKS0ZjWDZuMHNhSjQwTUFoZ1paYm83UlExMUQwd1hLVDdNZWYzX012ZXdObkRCOE5vY1BCSVhFeDZyaDFudVBwaEhFVFF6UUhGRnRwdUNEbjlRLTVaYmpNYlpVelB1MmhiTU92SlNZT3VxU3RYNi1vczh5N1ZyeTFFX1h0akdmZHVIblMyLWNoWDdNZVp6RWhZQTdZQlM2Z3pxZUlVbnRCUkFzcHI1djFZakFlUFpoUHVIZWd6bkx3bnM?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2026-12-31T22:22+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股2026全年漲34.08％衝亞洲第一 大贏上海、香港股市 - 自由時報",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5adUs4RUdQX3d0SmJ0NUZjWUgxaGprazRRVFN2Y2gyT0N6eElMREh5R3kwUWhwLThVSnNMSVZiUk8yc1l2eUp0Q1g3dEdGWXVCaU12QTl2NWo?oc=5",
-      "source": "自由時報",
-      "published_at": "2026-12-31T21:36+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall ahead of final trading day of the year, oil jumps - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pdVQwdDF6cHJiVDgyWmhBOERSaVJCeTRPZVZsZVYwdU9Yd3VkY0s2RnpuR1o1XzZydFllY1FrN0pCNUM5UGRBdUV4OHBYMVRsOXo0cWhZRm0?oc=5",
-      "source": "CMoney",
-      "published_at": "2026-12-31T20:59+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Forget the 'Death Cross.' The Stock Market Just Flashed a Buy Signal. - Moomoo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTHNabG9wRFdUOXQ5ZHA4Nkp3V0JUaTRHNC1HRkpiY3U0SEItUW5yVkgtTWdCSmtNTTIyVG4yUlFmQ0ExaVhCeVB2aDE1Vmx5dEhmbUdSM3Bwdk5rUExhVWotYTh4QUcwSXpjNjgtNFNReHEtQmw1UTJ4bURBNlZFaGxiaEVaNmtiemppTEZhTFVtcnpVelB3TEdRY2V5VGtqZGZGMm9B?oc=5",
-      "source": "Moomoo",
-      "published_at": "2026-12-31T20:37+08:00",
-      "importance": 2,
-      "risk_score": 0
     }
   ],
   "oil_watch": [],
   "anue_headlines": [
     {
-      "title": "〈美股盤後〉三大指數連四黑封關！標普寫85年罕見紀錄 美光慘吞九連跌",
-      "url": "https://news.cnyes.com/news/id/6710487",
+      "title": "萬元紅包搶先領！第一批458萬人1/26先入帳 莊翠雲曝5大領取管道時程",
+      "url": "https://news.cnyes.com/news/id/6711080",
       "source": "鉅亨網",
-      "published_at": "2027-01-01T06:11+08:00"
+      "published_at": "2027-01-01T11:30+08:00"
     },
     {
-      "title": "資安業者也成駭客攻擊目標！Datadog傳遭入侵股價下挫",
-      "url": "https://news.cnyes.com/news/id/6710925",
+      "title": "專家預測比特幣2027上看8萬美元 另兩種加密幣漲幅更勝一籌",
+      "url": "https://news.cnyes.com/news/id/6710961",
       "source": "鉅亨網",
-      "published_at": "2027-01-01T06:10+08:00"
+      "published_at": "2027-01-01T11:30+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2027-01-01T06:39:20+08:00",
-  "checked_at": "2027-01-01T06:39:20+08:00",
-  "news_updated_at": "2027-01-01T06:39:20+08:00"
+  "updated_at": "2027-01-01T11:46:48+08:00",
+  "checked_at": "2027-01-01T11:46:48+08:00",
+  "news_updated_at": "2027-01-01T11:46:48+08:00"
 }
