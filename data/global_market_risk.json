@@ -10,14 +10,14 @@
   "ticker": [
     "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -1.8%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
     "⚠ 全球市場風險｜美債10Y 5.20%｜VIX 17.7｜WTI原油 80.64美元 +5.6%（高於常態，觀察）｜布蘭特原油 90.26美元 +3.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜Is Apple Heading Toward Its Biggest Product Year Ever in 2027? iPhone 20 Rumors, New HomeView H",
     "⚠ 全球市場風險｜台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
-    "⚠ 全球市場風險｜Wall Street Wary of Multiple Risks in 2027: AI Investment Bubble, Debt Crisis, and Oil Price Sh",
-    "⚠ 全球市場風險｜Capital Flows | Southbound capital buys HK$11.8 billion worth of Hong Kong stocks; ICBC and Agr",
+    "⚠ 全球市場風險｜Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes inten",
+    "⚠ 全球市場風險｜美股2026年回報勝全球 AI降溫與升息隱憂成後市變數",
+    "⚠ 全球市場風險｜Global Central Banks’ Collective Pivot: 2026, a Year of Rate Hikes Shattering Rate-Cut Dreams!",
     "⚠ 全球市場風險｜回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資",
-    "⚠ 全球市場風險｜外資當台股ATM提款513億！轉身敲進「3金控股」176萬張、再掃貨長榮航、南亞",
-    "⚠ 全球市場風險｜個股概覽 | 個股 - 股市",
-    "鉅亨網｜輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-    "鉅亨網｜中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」"
+    "⚠ 全球市場風險｜以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴",
+    "⚠ 全球市場風險｜外資當台股ATM提款513億！轉身敲進「3金控股」176萬張、再掃貨長榮航、南亞"
   ],
   "markets": {
     "US_SOX": {
@@ -83,6 +83,14 @@
   },
   "active_news": [
     {
+      "title": "Is Apple Heading Toward Its Biggest Product Year Ever in 2027? iPhone 20 Rumors, New HomeView Hardware, and the $6 Trillion Milestone - mashdigi.com",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAydFRVaGh0eGNWQkRuZlVVaFVDdGtjelZxRHdxWHBRb1B4bE5telYxU1FSMDRraldYd05qNUk0TER2d2ZYQUQzVVplMnRCZzM5YTdkQkMxLXZGa2ZzZW5ZRGlmX2Y1Z3RXREJyVFdQMDU2YWFxUnZYS0ZaZko?oc=5",
+      "source": "mashdigi.com",
+      "published_at": "2027-01-02T00:00+08:00",
+      "importance": 5,
+      "risk_score": 4
+    },
+    {
       "title": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
       "source": "Yahoo股市",
@@ -91,19 +99,27 @@
       "risk_score": 4
     },
     {
-      "title": "Wall Street Wary of Multiple Risks in 2027: AI Investment Bubble, Debt Crisis, and Oil Price Shock - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPMjBzdF8zSFROTDJtWFF4ZkVlM3hTRjdDQnE2U051T29PcTQzSWYwNGIxaXBOU2x1Y3RWcUE4clRyQ040b0FlVTQwVTJtc0FXZ2xFWHV1MkxEUlk5R0VBWEppSy0zWFp4MUVQZkg4bnFTSDA2VWlNUUhqMm16ZUU0SHd2Y21NQVVMYVlvV2k5cjg5WEh2QmV2S0IwSEloNl9jaVE?oc=5",
+      "title": "Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year. - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazJnRmxEdUx0STJXbVUzVmViMzY5Smx4QlNMb1VSbFVFWE5WV0VqZXQwc0FxVFVWX3dHTVk3dWhFUHA2ZUVGTkc2ZHN6NTFKLXpLWkNuUGJZaFZLM0pYYmJ1S2pLV3RRdFdjckVlUlZqVldEUUFtNnc1ODZrSUcyalJtMFlnTE5rU2F2WEtBcUctcDBvUDR3aTE0SjUzbzdrUUtfWA?oc=5",
       "source": "富途牛牛",
-      "published_at": "2027-01-01T15:30+08:00",
-      "importance": 3,
-      "risk_score": 4
+      "published_at": "2027-01-01T11:59+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
-      "title": "Capital Flows | Southbound capital buys HK$11.8 billion worth of Hong Kong stocks; ICBC and Agricultural Bank of China see increased holdings - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSEFWZ1NBVmg5bjExMm1Semo4UHQxdG1talJfV3pxOUJheTA3bEtlZ2toUmNwcWRlT1NBYV9jOG1DcDFidW45YWtWM3VDM1lzdjhwZ20zNGkySnFJM1d4ekVHTG9rWW13ZW9fRFBFZThIRmJIQVRLMFczZ3hWMVB3bGhnTFBCSDlPZ25JX3JIZFZ4ajVMZERJUmlxU0NfN05wX3RRcg?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2026-12-31T21:16+08:00",
+      "title": "美股2026年回報勝全球 AI降溫與升息隱憂成後市變數 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWndZV0ktVy1zd3MxSzI1VHRKZjRyc3p1YWdzMThyRHRZM1BiN0FJb25sZl9UanA3d1ZxWjU2elZyTXVNN1VJXzQzQ1kzYkFPeXpyVExiRnI1YnR6MWVnVTM0RVNWWGlBcU15ZWF4VVpRWEV5TmoxOVZlek1qcXNGeThRamJnRE15R21CTjdzbDYzaktoa1hJb1pSVzF4ME93U09OSF9fUHhHcVFCdzJpekl1cHE2T3JxWldBZEVWTkpXZjdWX0dqSmxQcmlkU2ZPZ3pXdHI0WTBYd3M4MWJvdGJFVi1uT0JXUXlSbG5Tby1WOE5qZUM2aU5tNTN2RE5CTWlMU2JLRTVnOTJjWE1yOWFDUlJnR05qM0VtYUhORzRxX0VVcFJ6bE0xQVdEQlgySFFzZEItX1J0aUlEcVVMSWhLRi12Ymx6cE9wM3gzMXBBc2k3?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T08:57+08:00",
       "importance": 4,
+      "risk_score": 2
+    },
+    {
+      "title": "Global Central Banks’ Collective Pivot: 2026, a Year of Rate Hikes Shattering Rate-Cut Dreams! - 富途牛牛",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQUsyalAxMHlkcVI3RXRlMGVvdU5IQnR2NDBPX3RUQ1Y2VHY2NmtkbExsbkFxa2dHUWtYNEhhWmZtVkZFS0NvRktwT0J4dmozQnV6OWtFcFNwZHdpLVIyc1FOSTk2d09pTThST2ttS21jdWp6dUNzTndkM2FaOWszY3hoSWtYSjljXzhXZW9hNTVBZ3Z4cTJzTEZOTFM2a2xzYnc?oc=5",
+      "source": "富途牛牛",
+      "published_at": "2027-01-01T10:31+08:00",
+      "importance": 2,
       "risk_score": 2
     },
     {
@@ -115,6 +131,14 @@
       "risk_score": 0
     },
     {
+      "title": "以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi_wJBVV95cUxONWIxbC1ROFVUcHdSVy1GbWszU0dHUkNDVDB2X2VqOGZpQ2V4TGZIeWpRNU84OE9kTXF3OWc1R3Y0VUFCWllIS3pjaWhSSzhkNHExekVLcmVMV2owN0ZWSU9xdXdibFF2aDJPRmx1aU9GZU9WUXpvVVNNQ1RLbVFDNHRUT1Y5WFNORFhlbEtDTG81bUpORW91dXRENjNXenlPWkFyWTBrWmY0Y2lueUdqYXZuc2dFVWRlMWZIenp1SGRNUGVUNExUUUtFazJleWgtTEZ5LXlfQWRZUkxLV3lqVWZHdXY0TFV6bmVHVWFWTWdNc3duMS0tcWRpN1hPU3VYMm9tcUZmTVZmX19VTnN3Q1FxV0hQNDYxcTBnMm0xOXhBUlBrbWFhaGc4dlhzRVU5Y3ZNbXh3TlJOck1reGloM1U0MzlJVzI3bWpnQTNFRWtja2RYdzBSaHl4LUEzWEVpUTRWd3Y3U3I4Y29HbXMzc1l4bTNaejkyVFdlcHRnbw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T23:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
       "title": "外資當台股ATM提款513億！轉身敲進「3金控股」176萬張、再掃貨長榮航、南亞 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPRFR2dWNvOGZKS2VyTkw3WndIYzFGMFFsaXFVMXBTSmVROVY5OWtGY1J2ckJ5azRWMDNOZDJYQmloSXVxM1hGVTVCVGdiTkNScEpXOHk3Z25sVkVPbkpHMWg3WlhBZTFOZ2FYdzA0VFZPdXVFeThIajdvOV9zcUZ3aG9CZlZCZ1NUYzJ6R29PZ0E4eHRSbTk5YWpmZE9KaFo0V09DcXE0ZWZtNkZEdjRnMFNpeXFCZkw3ejVyRnd4ZWFldUFSblZleVp4eVF6VS1ueEdvZEE4ZE9YN2Z2dTBVNXZhVnFiVEp3OVAzS2ZEWFIzSlhWN0d1WWRYWlFUYmxuSnFMdmp1ZUpITnVtenliMTBubFFqSjVPRjc0QkJWS2ExVHB0R0hYMl9yQjhuUkdrLWdWdHNfdVhkUjNfZ25yb0o0TlpQa21vMWt4VkQxTUdfTmJJWW55OTcyUzVGM2p0OEVGUTBWUjBZSXMyWkhYV095ODFyRFBuVnFadjZ4NXVGQQ?oc=5",
       "source": "Yahoo股市",
@@ -123,10 +147,18 @@
       "risk_score": 0
     },
     {
-      "title": "個股概覽 | 個股 - 股市 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
-      "source": "CMoney",
-      "published_at": "2027-01-01T18:59+08:00",
+      "title": "0056、00919剔除股全入榜！投信12月大砍3金控近240萬張 中信金淪最大苦主 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQaG9xcGJVTHAyRV9XMjU2MHZjVW9kOVdObW9VOVo2UlNHbHAzdzg5ZFdPTkdoTUNTSXF4aVUzdVduU09wNFRFTjdyN1RuV0FYZTUzVGZRcEpnLTlCcjY1cHdIdU9xS1RGYUQxZGVNTjNTUTV6RjRaSGRCSkFtRUsySVp3V0VaRjJTT2dycnlHU2Q4QXhoSVpWMG9RNXBiTHNVMkFqRTJzdTItYkZwTjR6MjhzeDhDazhQdGQ4VmRidUtYSE5UekRmM2p4WW1WTXVkY0dtNkRQMXBuc1JIM0lyczRtWEREQXlweTEzQnZWTXlRNTRrU1ZwaXpfQW1nZ3NicE04aHVXMGRaYUpvY1RudUFUanBHV0FvTUpnSlMxblFySlVPWnhObWhoSndTTnF3c0xlWlQwSklTcjg5Y0NlRVVRNGRpVzhoSkpHbGlhekdGUThYb3pMMXlpd25MVWZpVmFoUG1idVZRQmJ2aUdtazJ1WnlWUmJINVBGd0hZMllpT2hmRE5Iak85end6Q2hvbVc4?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-01T19:30+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股盤後 - 鉅亨網",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oU0RUOGcxc2xHUkRxYUtURWhHVE9UdUJpMy0zVkNDclpRdzVrNFF1dF84VmJiTVFDMXBubG1iOGZmSXhTWThiZWg0MWFGMEJjTVE?oc=5",
+      "source": "鉅亨網",
+      "published_at": "2027-01-01T17:59+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -139,63 +171,18 @@
       "risk_score": 0
     },
     {
-      "title": "0056抱7年股息領逾2.1萬「已超過本金」！網曝持有56張喊：0成本 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxPYUZRSlVmbERNNnFEck5QTHdoMWhzY0xwc256NGVMdWVFbFlCOFZIZW93MzlvaEo5RWdBTzE4d3BUd3lWNE5zUk1oZXNxTWhoQ2poNW8wVVI0WUhMUGwxQTNZczhFWVYzV3ozSVZGNEpYSGxDclRSOGV6TGF3UGlEdDNCenhJX2cxelpMNUhkdjZ2M1dxSlFKMXprb2E1a1RkRG5UdGVvX1ZqUXIxRGdpVVFua2JzMHpmV1FnUTlaQzlDdXd2SHVZMkFaTWN0akdEVUhaV2tpMG00NENjVWVPak5yTEVHVHZUclliekpXQTl4WEd3T05ZM1FnTlJyQ0xIa3c5cVk2RWNCSl9BcjZQSEt3XzlneEdvVnlWdWZzUEt3UlR6TmhlejF5Mjd1a19mSjNMMDJOS3JVUTdtcTNrbWdiZHUwMWpkNDJKMUZlY0Fzc3p3WUlLcElzQmd5dw?oc=5",
+      "title": "2026台股每戶帳面賺222萬？葉育碩從高點試算揭驚人數據：全民大賺變全民套牢 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNal91M0xvZGRueXVXd0pTaURWMzNMSmlRempZYjViVWk4OUdrdmpiWDN5VzVWQ1hfMFh0azZqT1VIQ1NhcU8zUWlMTGNyWHJCVGFKaUhqNGoxSGVsNlo5NTZVaUZ4QWNlbUd3cGc1UU5NaFlxRmhDZnJzMjJRd3pHNUNfVUJUcHpMTTJqNGpjTkg4a2dqQ01Ha0Jyd2FFUGgtcFJmMUo0akkwMVM3a2Z3RFhQNWJoNlhLb2M3SUp5Xy1ybUhQN2RQQ05KN0tXV2xGWjFGSnlkSHlVaVlTQmtEVnJWcFl1a0YtS0xsM3k0TTlibENJRDJJSFNUQWxsM2tpc3NLOVg0d3FHNlhSeTlQYmNtVXB2TWpKdWZNWXZYd09hVFBLeWJtUzl0eE1JY1JrUUs0Wmx5UlQzRHhnREJRXzRDX0hWLWR3T0c3N0lKU0ZhbGJLWExXT25kTVFOWHJrR2tFYy1IZG5BMG5faWdEZkN3X1VSeXdtNnBlU21FSjBvOS0zd2Y4d3FoRnR0cllKNWNIR1FfVmZzdHpYM0lfX3JMV095bmtKNVk2b05wLThBNFVrNlpSaXZSV0VSdjQ2WWI5YWg0c3hwVUNuNHVv?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-01T17:20+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "從歷史定義2027 賴清德以民主自信勾勒台灣走向世界的路 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxOemg5aDBxM3I4UHF5VkVIM2daVDViX0M0YUVTcHlhVGp1X1hiZ19jVU4tcFRLa283NXFfUFYwTS1Vb0swVnlDWklaMHkxYmYxYTVuR1Z6YUIzYzBoVFJXdVdnNGVlQXl1ejd0LVhJRTExVXp6UmFYeHJnMHlKN281NEZTRVd1ZWx0Ul9MNnhjWk9jMEw0VldrbU1EanlNeUp0UDUtNU9mQUV0OWd0UTl0QUhTVEItemsyRDJrczhhRnpYOTlYYTBLMG84UjFfcGxUcVJtajRxVWowODdBa2RHS0NESUFSRTNkSjRESVdxVEZyaDF0Q2tTb1ZWZnN4TGdfZW5YZ05mWmNLY3pIZlhRLWdwMnhuX3JVZHRVMzRtOG9kZ2dvVlFpNXhDbnE3eEM1REtfNm9hU1J6ekRMZVdTVzdjamlDVXR4dWdDbU9FLVMtamI3eHI0WTFjOEVxRnlBczRldFQ3RVhmLXBkQUZyWGUyR1ltdw?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-01T15:22+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "主動施羅德AI台股 - 基本 - ETF - MoneyDJ理財網",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBIMnRqQUtpS2RfVVVtQkJlalFzM2ZMRkNnNTltREd2cENTS0FpcGVqMVRKTjl0OVhoQmxCX0gzeUFZU3lsa3o0S2J1Y3pvQm51RktGUWRhVE1RVk5Fb3BldE80Vk40MG1uZ1NKNl96ZFhCZW9nS2dz?oc=5",
-      "source": "MoneyDJ理財網",
-      "published_at": "2027-01-01T14:28+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "2027 美股休市、台股休市一覽表 | 股市休市日總整理！ - StockFeel 股感",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTUNPTWtodk4wREpWb1pmWlIxcjl1YnhhTHhwYzhwMUNqVFJLRHVuQjV1MHZxU1pLM1MzRGY3UXdHZF93ZG1zUDNRUHExXzROOHliSTMzVTZCVFZfS3llMDJnN2w1MEs5S0VTUlJnRV9KMkNCU3Viaml4c3V5YzhnNnhBaUgwcHBPYkptTTZUMHFGMWFGb0FSRHc0SWxEaklZcERFdjZYTnBDQzlRTzFtNlAwRUNVZlI4eDdxQlE0eDN3NGxQdnAzRm5uRmdIcTZBdVZ0aEZHMA?oc=5",
-      "source": "StockFeel 股感",
-      "published_at": "2027-01-01T13:55+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "Has the global \"AI Top Four\" taken shape? 220,000 NVIDIA GPUs forged Grok 5 in just 11 days! SpaceX has joined the AI front ranks. - 富途牛牛",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdklDZjdBWFlXUE9rdFNCSm5nbjJuXzcxb2lOTzdUcnZCeHFZZXdYUUdnV1hGSkQ5UllIcHM2UndBVVIxWDNacXJUZHFlNXpCd19KeGN4Z3oxRDdROE9YZzE4ZkJKVzBqbm5iUnhkSzRRTkRSZktoM2lhRzJJYmR1Z3NlaVljOWlyUGtnUjZJemIwZDhHeVJSUkR4WQ?oc=5",
-      "source": "富途牛牛",
-      "published_at": "2027-01-01T13:53+08:00",
+      "published_at": "2027-01-01T17:05+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [],
-  "anue_headlines": [
-    {
-      "title": "輝達投資的Starcloud太空資料中心獲FCC批准！最多可部署8.8萬顆運算衛星",
-      "url": "https://news.cnyes.com/news/id/6711278",
-      "source": "鉅亨網",
-      "published_at": "2027-01-01T20:10+08:00"
-    },
-    {
-      "title": "中國MERS疫情3人確診1死！無症狀家屬驗出抗體 WHO追查是否「人傳人」",
-      "url": "https://news.cnyes.com/news/id/6710489",
-      "source": "鉅亨網",
-      "published_at": "2027-01-01T19:50+08:00"
-    }
-  ],
+  "anue_headlines": [],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2027-01-01T20:45:15+08:00",
-  "checked_at": "2027-01-01T20:45:15+08:00",
-  "news_updated_at": "2027-01-01T20:45:15+08:00"
+  "updated_at": "2027-01-02T04:51:21+08:00",
+  "checked_at": "2027-01-02T04:51:21+08:00",
+  "news_updated_at": "2027-01-02T04:51:21+08:00"
 }
