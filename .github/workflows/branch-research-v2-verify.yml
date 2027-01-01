@@ -1,0 +1,24 @@
+name: Ghost Branch Research V2 - Archive Verification
+on:
+  push:
+    branches: [branch-research-v2]
+    paths:
+      - 'branch_research_v2/**'
+      - '.github/workflows/branch-research-v2-verify.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s branch_research_v2 -p 'test_*.py' -v
+      - name: Read existing archive only, three pilot symbols
+        run: |
+          python branch_research_v2/research.py analyze --archive branch_tracker/data/branches.sqlite --as-of "$(TZ=Asia/Taipei date +%F)" --codes 2330,3014,2383 --output "${RUNNER_TEMP}/branch-research-v2.json"
+          rm "${RUNNER_TEMP}/branch-research-v2.json"
