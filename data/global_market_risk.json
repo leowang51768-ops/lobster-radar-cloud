@@ -1,23 +1,22 @@
 {
   "schema": 1,
   "risk_level": "red",
-  "risk_score": 7,
+  "risk_score": 4,
   "risk_reasons": [
     "費半明顯下跌",
-    "美債10年殖利率快速上升",
-    "出現重大風險新聞"
+    "美債10年殖利率快速上升"
   ],
   "ticker": [
     "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -1.8%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
     "⚠ 全球市場風險｜美債10Y 5.20%｜VIX 17.7｜WTI原油 80.64美元 +5.6%（高於常態，觀察）｜布蘭特原油 90.26美元 +3.7%（高於常態，觀察）",
+    "⚠ 全球市場風險｜油價觀察｜中東戰火點燃能源市場：伊朗高層遭鎖定、荷莫茲海峽受威脅 全球油價拉警報",
     "⚠ 全球市場風險｜油價觀察｜美國軍襲伊朗推升油價！紐約原油漲超 8% 報 87.3 美元，布蘭特站上 95 美元",
-    "⚠ 全球市場風險｜Is Apple Heading Toward Its Biggest Product Year Ever in 2027? iPhone 20 Rumors, New HomeView H",
-    "⚠ 全球市場風險｜台積電台股2026年大漲39% 美股ADR受溢價收斂拖累僅漲12%",
-    "⚠ 全球市場風險｜009816、0050漲近三成「天天買」竟倒賠！股海老牛實測破迷思 少抱台積電也沒更抗跌",
+    "⚠ 全球市場風險｜00428A千里馬預計1月21日掛牌2027首場重頭戲台積電法說AI需求、資本支出、毛利率3焦點美國12月CPI 1月13日出爐！市場押注升息機率85% 中油下周凍漲不調整｜投資早知道",
     "⚠ 全球市場風險｜個股概覽 | 個股 - 股市",
-    "⚠ 全球市場風險｜台股交易人數剩69萬人，1個月少163萬！股民嘆：「散戶沒消失，是錢消失」",
-    "鉅亨網｜川普跨年夜就決定打伊朗！盤點3次動武前的煙霧彈",
-    "鉅亨網｜盤中速報 - Ethena大跌8.73%，報0.11美元"
+    "⚠ 全球市場風險｜攜手鴻準打造台灣服務型機器人！外資連4週掃貨「這模組廠」 本週大舉進補1.7萬張",
+    "⚠ 全球市場風險｜0056、00919狠下重手！「8檔金融股」慘遭投信提款225億 土洋對作長榮航也砍2.3萬張",
+    "鉅亨網｜盧比歐批民主黨議員對伊朗威脅說謊：將政治利益置於美國國安之上",
+    "鉅亨網｜美國發動打擊卻私下叫伊朗不要報復！川普公佈159個打擊地點示意圖、伊朗傷亡情況曝"
   ],
   "markets": {
     "US_SOX": {
@@ -83,74 +82,34 @@
   },
   "active_news": [
     {
-      "title": "Is Apple Heading Toward Its Biggest Product Year Ever in 2027? iPhone 20 Rumors, New HomeView Hardware, and the $6 Trillion Milestone - mashdigi.com",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAydFRVaGh0eGNWQkRuZlVVaFVDdGtjelZxRHdxWHBRb1B4bE5telYxU1FSMDRraldYd05qNUk0TER2d2ZYQUQzVVplMnRCZzM5YTdkQkMxLXZGa2ZzZW5ZRGlmX2Y1Z3RXREJyVFdQMDU2YWFxUnZYS0ZaZko?oc=5",
-      "source": "mashdigi.com",
-      "published_at": "2027-01-02T00:00+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
-      "title": "台積電台股2026年大漲39% 美股ADR受溢價收斂拖累僅漲12% - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxQUUxyRk83RUNQTFZmTklTaFJlNUxONnBiR0FmY0hOdGRKQmZHSzVYcXpMV1BRV2RON3loY1RqLTQwdjFrR2dsWUVDOHhkTmZGdzFzNF9vb3NfNlBocHdvblJTVnZZV0tWVzNhV3RUMzZReFo4T28zaERmSG9ncm55Y25Yd0J2TjJnbG1SMlFqZjBoaFZERWdLSFB6V0NWbktOLWY0V3JsajlWVlNlT1JVczcwbVl1a29BNG5oUXhwbk9HRWRQcjlES3lOMC1pU0hNVnhGLXRMYUlQeFJsdG1BNzlBWktSZjdCSlJTWEU1cHJUaXhFZFFDelFReG9HbVJkaDJ1dFMwNkVYaTZQWUZCMkFfc29LakI1VDdDNGdITEVGbVd2N0pjNXJpMGZDbktzT2pBYS14RUNnSktnSjdOSDdjOFUtNnA2Y2R0dVZraw?oc=5",
+      "title": "00428A千里馬預計1月21日掛牌2027首場重頭戲台積電法說AI需求、資本支出、毛利率3焦點美國12月CPI 1月13日出爐！市場押注升息機率85% 中油下周凍漲不調整｜投資早知道 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi-AZBVV95cUxNaUp5cVZRUFVwUzhReDY4ZlAyU1pmVzYwUTlhOVZ4bENqb09oemR6SDlVX0RJWHcwU0dMTmhPTHlPendLeHhOVkNyU0ZUN0s3OW5zOFZJYTE4RjVlUlNwdVJKTGhNWm1ZakZGaUdoblZUTXMyMUZtNUNnaXNZbVd5NEFhS0JhRHc0YmRza2Q3NEVaOEFVNnZ2YVVlcDNZY3FWRmNweUhHck4zRXliSm42X21FUEZQOXJXYTJSLVZia1dSRG9Fd0ZxNk4xM1pLanVSMUxPZzVoWmtWdm9FNjBEaHlWRUFlYXluMVIxcUtNN0dpWUl0TWpva0Y1a3lkaFo2SzNWVXBQQ3ZadjY5QlFHRW5PLTh3Y2Vuend3bUFXb1dWWnE3WU5qTGJuTG45MVFMZlFQb2JsSFpPWG9mX3hUeHFSdFVEOUw0OFBUb2Nwa04xRHBSZ2JkcFplVVBFUXFKc2oydDhBcVNxTm1SbHltcHAzdXM4M1ZmSEJDZWRKT0ZnSzRvVkRzWTNaUmlYNkpUQ29uNklKbkEwbVpUbXFSMmhMRVFnMnNOY0tyamdwdFBsc2JDUWdja3dwZ3NmWE5HOG9Vc3FwelhmLTd2eVNGVGllQ1R0bGZnT0dwc2xuRXdlLTZkS1FteU5nR2owTE0yWTctU1JZdEU3X2R5ODNtb0E2Q3EtRGFFMFNIRmJNZVFycE5lcEU3RHpSN1FmS1ZIV3ZzNHNCMEUxZ1ItX2E3elZGcExub3FfeDhwaHVuR2FKbFVGM1lhcmxMYWpWc0ZXbkNWY2pxOFF2MlY0RlJtSVFPM2ZnbnVkZmY5N1NLS3NOTVVRMVBmLUNWVXozSzJUUTFzR1Y3RFQxTWFVdWNaSXlLQ09qaUlUWHRWUFdzajZXZ1d3REVSTUhFT0tpTVc3X0NqdVdaRGFKbF8ycUhMMXlhN1NGZVdETTlQRU92TmExQ1l1VGVpeWsycDZWcDdISUk0aFJCamVlUnhybDJXbWlRY0VNUXVhOTU1Ymk1aXV5QWpOSzZlSXVVTmdmbWFQenp2M1luc3VFZ1RnLUVoWm5tdVdyZGFTZ0RkQnRfOE5ZdmVqeEZqb0w3Z1hWdVIxMWNKM1o5UHdPamdmYkJWSTJseTgzd2tzN0phRjUtbEJaWlJ5V2JmOXdSSzgtWXZtSG1PS0tmb2g?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-02T16:21+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "009816、0050漲近三成「天天買」竟倒賠！股海老牛實測破迷思 少抱台積電也沒更抗跌 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxONk1qRHFkQjQyam43V09tVl9FRmtUM21ZZU1HWjd5Ykt3WHV1dGZnRFNCWXR4VUVoOGRpbW1admJ6ZkR2VnIyTFRLUVZPcmlWM2YyQmpValpSeW1EQWp5TWJDNm5MRHNVS3ZGUmgwTzZPZHM3dW8wUVlaRndoZ3FnZEs2NG9WOUdZQkMweVdJTHFsUk1VY3NjSzRMaTF0UkZ6YVE2VWxxaUctWFY0UzZySC1xQ21MMXJlVlowU0VMUEg5eUE2TndSTWFBT1F0YnAwbThNa0N5d3FBdm9iN05jVU1sWC1IbkVLaWFmZjNjV0d2ZkhaNko1bzNjTnFxcWVjUklKVWdyQWY0THRsN2NNVnpqWkl6Y0VVTGxLQTFvUlNWdGFsMnA1bTZpNnNlVGhyNmdMS2V5Wm1XVkFCcnVoM0cxUDZrMUYyWlRGR0dTdlotUQ?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-02T15:38+08:00",
-      "importance": 2,
-      "risk_score": 0
+      "published_at": "2027-01-02T21:53+08:00",
+      "importance": 4,
+      "risk_score": 2
     },
     {
       "title": "個股概覽 | 個股 - 股市 - CMoney",
       "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFBfVGtPUmhQeF9nalNLNm9zTGJWQlREWTlFa2dVeEhkNElpN1d0OXlyaFF3U3NaYnBodklvejVEU1YtdkNl?oc=5",
       "source": "CMoney",
-      "published_at": "2027-01-02T14:03+08:00",
+      "published_at": "2027-01-02T22:35+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "台股交易人數剩69萬人，1個月少163萬！股民嘆：「散戶沒消失，是錢消失」 - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9WN1pHS2RVZzQ3WDFsTThvNnhaZG9CNmttQXpTTjRpanFLQ1NsSWdwV3RWc0pPWk8yM2lKUkp0NTZSdndXa0hPY1Jsa20?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2027-01-02T12:36+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "TWA00 加權指數- 2026年台股最大主力-凱基台北留倉那些股票? - 股市爆料同學會 - CMoney",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1VMG9CZjVTc1h3TGlQdjJONXVueGIzM2xXMzFXN0VKbmZ4VXFaSWhDYWYxc2l2cXNKd0otWEVFSmxRU09iUnBzQ01idU1OMVRoRkF0LXZOVE4?oc=5",
-      "source": "CMoney",
-      "published_at": "2027-01-02T12:18+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "投資ETF成熱潮！全球股民持有率增至31% 台灣破6成居26國之冠 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxPWjBnSjczVXRoclZEQnlSbDdPUm9CQ0FueGloT2RpVUVrX3ZjdWMxNThKMTZfNnVRTWNSY3ROTjBiN0Fkclhxby1kanNpQTZDek5IaFJsZGNjY09CUGtWSkhvRTM0dnMzUzJOY0V6a1UyYTRRdEdGX0xwN2ZQV1V3ZG5rQnlpREdVLS1mLWJVQnNXUXluLVBEVFBJMHZST25tMnVJeEcxTjB5YkVOV2ZLbkY4OTFpTXByd2RsajNtSEVKdWF6ZFM4RkdZT0Y1SkoyMDBpTHJvT2NqVm9jY0xHMlFub2RMdU5zLTI2OG9ibUc2cUxxWTlhVnVvSG5BV0tqR1BrN2ZFNHpiX19CQVVkY3dUdUxMMDJoUUZJVENKcXNWdHJ4Zl9mNjEtNDEyVmRzODVGNUVlbVRrbjktdVNyZktEb0stMzBIYWdSYnBoWjZQc05nRndRY0IwVVVnN2kyelh5d2FBWEx0b1dDaUpwMA?oc=5",
+      "title": "攜手鴻準打造台灣服務型機器人！外資連4週掃貨「這模組廠」 本週大舉進補1.7萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5ANBVV95cUxNY2ZaNEhNcXF2TUZvS0pYQmVVNmJNQWduVnRwUU9qeDFnX2F6TjVBelJWSXhaekliaW91WTY5MG5pWldoS2lGSjdoWDZrWk5vUzRnQ3Y2N1dJdUVlVTRZdTliNnpWbVVJRVpvNFJYaWNPSTRtSE1NVWY3ZER0c0YybC1JbXNwSEFDTGVXUGxTb0VnQlRjYzVtUDVDWmI4YUhmS3VIdDN4bXhsOUdkZ0FnWGtFX3FRNUJJTFNja2pURERJbEoxYURzM0pQWmZGWlJTVndJQmJ2Vmh4WklkV3NjSUNYcnd4V19QMUgwVDJ6bVFZLXhJSnE0U19mNW00LVBPUUFtZksxNGQ4M3lCUXRMM2h1bm9hczJKdzFuN2FIVnp6YzBJNXN6SEpDeF9TbUVEdHYwbm1xQ1NWOE94VjF5TnFSVExhYkpnN256NHloQjZxYVlJRlFROUhmN3N5ZGxBbVVxdGhGZXB0bWdsbGRNMHdxdnFBczFmQUNDelE0MmUySlRXOGt1bXZzQTZfSlpQM1JZYTMydEl0Y3BZdW1nNy1Pc3V1Ul9aRGNxaDlPckZlSjNLWGRJNExxN1lIMWltMjRiTmNOb05PdDhEbUQ1enFNVmtzX1BHMzFNcEZtSW1haU9Z?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-02T11:32+08:00",
+      "published_at": "2027-01-02T21:40+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "都是台積電卻不一樣！2330、台積電ADR一年漲幅差距曝光 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kSXR5Qmhfanh3ZVB3dlFUZXBxVkN6UEtLYTdPZFNWVF9lRnpMREtpVVNQVjBhSDdfZ1pEMG45NVBKeHdzLVh1MHhMVkFVNjd3VXpud3lJZ3Z5RUVRSDFB0gFkQVVfeXFMTWwxMV9FV2luWE5GaTJwOVNJUTNJeGNFUTFkSHBZajBLSjh3WmptbUthUHZpVE5CQ2dTN2kwNURyR1pkM3dhRS1IVGljeUxmY0ZSc3NSZ1VJTjVoNk8yR0Nmb1FlZw?oc=5",
-      "source": "自由財經",
-      "published_at": "2027-01-02T11:29+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股市值變大、匯市沒變寬經濟學家揭台灣穩匯與順差課題| 金融要聞| 產經 - UDN",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5pS1pHbXkwdEhIN2NsZV9kRVdsZVlTaUVneF9DZlJ1WGVMc3JSY3N5em5KeHBtQ1pSNlp0SncwTnV3ai1Za2ZubDNxWTczQ2xz?oc=5",
-      "source": "UDN",
-      "published_at": "2027-01-02T10:07+08:00",
+      "title": "0056、00919狠下重手！「8檔金融股」慘遭投信提款225億 土洋對作長榮航也砍2.3萬張 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQVGJMTXNicVRKazRzTjZQYTJneWhORVFRSG0wQmlBRmF6Y185dEtwUXl0OVdTaXh1T21SaGF0a2NrcEZwd1ExcERZa3JWRmVFUGpkcnh0TnJ6VU5kbzBwcE5uX2txQ2lCMVJlMG0wOU8xbm1VdDJ1Uk1ZMzNqaVoydW9MQ2lnVEUzR0JRRTY3eW1OUWlCS1U1RU1WYncyei1sLXY4TzNjRDdvTDFiT2I1ZUpvMzlyc2o0SHN3Y0V5NmRDX3E1UDFLYkdoR2kySTE5Wl9fWkdPcTYwMXg5Wnh0eFV2ZGx3NUhnbXBJbHl4NUV0QkRlM2lKX3V1UF9EUzJlV3N3amRxQjZtZ1BoSl9SclU1cEZQLVVZNGg3WFl1LTlFWFdIdTJqTUdZUnNnYkRQZHFnWjNKY05VbDVVcTYxeXVtRjZXTlZIYVJhcVJ0bDBpaVRid09TSVBNamI5T0xXdjB4b2cyVWdtQ3plbngtTGg4QUlONmlhRHhQT0tSa1hMOEZILXhhaTg5SXZzLUgxMXNv?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T21:00+08:00",
       "importance": 2,
       "risk_score": 0
     },
@@ -158,28 +117,74 @@
       "title": "台灣人好愛ETF！調查61%持有率奪冠 Z世代逾6成抱現金擬進場 - Yahoo股市",
       "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQUWx5RElEa0o3X3JkX2VNVTZibFJvVkNyRTlQR21ab1ljTlpTdWZjYkhiQWNuc3VWV2J1Nmd3Z1A2RkhIdWQzVHhtaDFHWTczZDJMUEdvTkFwenFLdkpBZDNvblNraXBtMzZLTFpNcDRyZVlldzdpWmdydkVOaXNqX2lSSFZIR3RVeDI1MFVWUXZzMGdlUFJWTlgyMTA3WFFnUmxuQ3RmZTdESlQ4WHVOeVBFaGZuN2JMN21vb0JBSExfS0piQTJxSW5JNkVjcC1kaE5EOGRIR003QlZwdWlpUEVOWmxYNlMxWU1mcExVUW5RMWFjT3VDS21XWnFPUHhUUU1NelhuQWNiZ2hjYjVsb1dJelkxbGdMUFZPZ2lXWFgzSjBoOTlPWkx0azV1aUNxZlNROGNmb184NDM0cUpldVNZdWJwMnZXSFRWTmtDOVc2cml0SkxpQV9sUU4zTnhrNV9neUVOTE5WSGg0NVh4UQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-02T08:35+08:00",
+      "published_at": "2027-01-02T19:32+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "替自己加碼年終！7-11、全家4大通路2027羊年福袋、刮刮卡，台積電股票、百萬現金大獎抱回家 - WalkerLand 窩客島",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE80eGtmc0psZ0FJSE5lT3RXbkUxaGEyTkxZOURtMU9KQzNkeXdvTlJtdmZOT0NQaVJQY295TVd3TmU4Y1FXSTd2Nnl4aFFzN0Z6TzJSWWphMTBnRGtrZVE?oc=5",
-      "source": "WalkerLand 窩客島",
-      "published_at": "2027-01-02T07:20+08:00",
+      "title": "台股2026年漲34.08%，散戶怎麼還賠錢？試算0050每月底投1萬元，全年含息虧2628元 - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5BMGt2UlFOWEFwQkd2QWN5enZxTGRCNHd2SVhLaEh4OS12b3gwYVFFb2hkWnZxT29HOWd5VWU5S2xaWTA1UnhWQUFPQXhCR1NWLS1mRWwxSzhERG5fZGQ4Rlpvb3I5NU9NamhVaHlOQUxuYnJqUDFn?oc=5",
+      "source": "maygoddejia.com.tw",
+      "published_at": "2027-01-02T19:03+08:00",
       "importance": 2,
       "risk_score": 0
     },
     {
-      "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPR2VweTNpMUpRVkpvWDNld29IMFdOeDBYelhkcHN3S1RqY1I4czJ6UFAxYkF4blU2Z253cUZKX2plNTV4ZXhHb2laWWJDc0pSRm1mSDBpcnJJZVV6QTcwX1pMLTM0a3Q4NkhFMkFpVUI1a3NDOWNUb0YzbVVhLVZTOGJUUURtd0s3VDdycU0zTUxzVTVNVmRkZFdNVHJlRWFSUjRZOUJURmdqWU40T3E2SEtQYUpGOE9ESjZiNVo0NUZqUjFaMGh4RHgyYXN1Nmh0OVdHd1Nra3hHYUdqNzVhUEZhSXptMnJTZVkwTEY3ZzRSS1JDRk13c1lCWkV1TEtzV1A1QkU5RWpBalNHUnVZSGpwMjBkcDF5WjZLcEFJbGxJeEVJSy0tVml0U0xBeEtvWC1oZVdzaDE1V25hSmZsMWpzTXZ6aXBsSm9qNXFBbw?oc=5",
+      "title": "台積電難以取代的原因！外媒曝答案「魏哲家早說過」對手只能苦追 經典名言道出關鍵 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMihARBVV95cUxPTGpPRl9MblZmS0k5SVpyU0RlM0p0SGNqS055OVBETTl3dUFRdTlmZVFYTDFPNjJVaXgyTXM0dW55UzQ2UmFKZjczU3ItMmp2Y29VdDc0VE9GSTdzLWNsV1RmZ0E3dEFtTzdKeTQ4ZTRWNXF4a3VuVnNBeGIybFdYblA0a2NuWmhPNlc4MU5sX183ZXVTTDhWUDNsWUpaSnRCR2NSSmEtdC0yMFA4MWhOV2NMMVNHaVBManUtQ3ZMa3dDaEM1N0hodkM4Y1Y1Umt5R2ZZTVY0Q24zdVVGY0J5bHVZeXhQSXk2QXVPU3JqbTR4dmZYT2ZkbllnTHBzSzltUV8yY2pLWnRlZDZzVTJpeldRVEFRcmE3UXhsVTIzd3NWWFdBckdqTExfV0lGbklYUk5PMFlVLXVMUGdma1hWNEwteWhtZktncFVNcWFIaGRxclFNdkFsMWpiNXJ3SzhnVzV5WXpfbzdLVW1MRGJ3d2llSmstVUhUVjNmX25fRkpBaGtXOXJMclVGX3BTSWpESzlSbDh6ZEZvYVp5OEdBellkVHE5UWNSRVM1MlFJSWp5QjVBTG9XNl9fWjhFaVdFc0dlak4yQ0lVR0FLNWY1eXhDUEc3OExNQ3Fnbzc5alJiY3RzekpFZ0pQQlF6T1h6Nm5McTZLbjF6SGNMMWh5SUVDUmQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-02T07:00+08:00",
+      "published_at": "2027-01-02T18:10+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股主動式ETF跌落神壇 8檔全年績效全輸0050 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9PNFBMQ0FUdWxMXzM4MFEwMDZ0UUduSC1CNGpwZFpFN2pTZGNKR2dxTThhTE5ta05HTUd5V1ZETTJHX2tIR3AyaVVEMFdmU1ZkRkdXNDJsSzY?oc=5",
+      "source": "自由時報",
+      "published_at": "2027-01-02T17:49+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台股2026年太爭氣！外資狂倒3.5兆賣到手軟 謝金河揭全球最強成績單 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMinwNBVV95cUxQTUVUVUNBbFkwa2N2Vjdsckw5R25iZnFwRE5KMHlia0ZMNk9GY2k4ZVBXZHhHT25RQnBrQ1RRNFh1X0k0eUxNVElLVEtTc1RXS3lUcTBfMllHcnI4ZUFLVDVNSm1UZVJ2dVAtampMUU5PbUtvdVg5V1dsYmoyZHcyUnV0M3F3b0lPVW9GbnVtUmI2S3h5R3BMWU5BRU5wX21LZlZlV1BNWFBZQnByQXFNX2hFWVJKWWtKdTlGcm1YVHZCU3p3OGhDVndMZHg3Uld5MUlCdFNlSXVFMC1GZ1l1ZWNwT3NWZnVhdjJnVFVDNDlLMzBQM2RCbmZQTFJQYnFJcjdVZ1ZJVDQ4SGUxSU1Xdi1TQVRrcHVLQ3AxOXhRVG9Ma2xfNUFZd21zbEZPUEZiRENkQjBOMFRoSmdKbTFuLXREbllrUDlpV0Y0Y0tuOXVMRVlobmRrRGREa19hYU52d0hHWEJYVFNDZzVIenc2UlpJaUhqMDdTaDl3YWxpdktONmZ0dG0wVDJSenZMRGFIY3lTelcwTTlfSTBpQmNR?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T17:20+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "蕭美琴：台灣充滿活力熱愛自由、溫暖有文化 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNdjdvU25lQzNRbDh0ZHNmN1VXa1MyQTJySFBTOG5zN1ROVVkxWExXdWFfS2JvTWlOU2ZocGlRN3h6Nm0wS3Atb1E5VkZuZTNBUE1SdklpNDhGOGVUUHkzYzAzd09XMDh2a2NRRzZMdi1rUlJnRVhBZkhkcEg2SUxZUGg2SDVfRVF1VmJzcFhlcmUwZHhKS3BiVGpXRWxMUkdfN2J2X1g5NXlBU0U0ZHdyY0xUd0RtTXdtUW9RLUQxTmZFeTZEZFlqdWF6NFhqQzBrTC1uVW1VdFNfTlpnX3FxejVrNEZlRm9zblZPYllaQlFhZndhSEU5SjdfVHJuSU4ybU1TNjd0MnJxWHo0YkxnUkdPNVgzTkNLb1ZCNUlPM0xsZXptVXFRQ1hrdmh6Ym02bDNwaGhB?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T17:04+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "外交突破！蕭美琴訪維也納 外交官員：展現台灣文化外交與總合外交成果 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNc3lUOVlTTzZ0UmZTNE1jdVBzSU4zakpaQ05TRDJyV2ZnSmtDNEtuakFLQlFBMlo5dENxaFl4ajBrQjFONGtkdFdYQ2ZTTWdzSUxhZFVydGZjRXFwSWFFQmtINmVFYjJ4bi1DbTRRaFh1aWJXNkV0MF9MRWJHTVU2bjA0aVVoaDV2Qkd5aFc1d050RXJCQzBEWmJpX1NBdHFTWXJNUmZSMkZFZVlYRnk5T2JoV2E4ZXpKcEhfNWZYdTNod2VGU21pX0hRLS1IVXBUYldHX0VlODB3Q2FzRHMtUTZKUWlkSnctdlUxOTV6VFM1VkhyWTZPRWg4M2t1MmZLOHhZNS1FMXpLMVNGVVFZaFBvdXh0S2xXLXM1dzg5RUo0ZDJ6T1JzN1BQcTYwUHBJYzlIUzByRGZBNGtXY3pkOTE4WjlhN0JDbE9kV1laRE9QM3Qxb1Z6djRseURISWJLZzNKbm8zSER2Ul9JMS05d3E1WENuWXd4UE9JYkF5YTF3T21qS25tOWNBN1FWM0t6SFk0dzdSUFRZUUdqTEIwbURzcWZ2LW9zbGQ2RldXNjVqWjNyVUpoVkJ2RDFvYmM5d2xselExMA?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T16:54+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "密訪奧地利返台 蕭美琴：台灣以多元面貌被世界看見 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5gJBVV95cUxQcE9Vb1Zkd1g3dGdiSGRrNjJ4SkJpYk5GQmliLXNLQUwxYnlnYjlYV2xpelRndUVIOW9lSjRkX1phN29DNDJXU093RVJHWnplTWQ2OUlrNkxJLU80eU9wc3dSTWVSTkMyRm5mX3ZZWko4QlZ0UU95bXlaaGlNUTVIczdHbFBkdWwtMjdGck00MThJbkpQYXE3RHJieWZtM1FFM1VGX2tkUFRNb1lVYnYwa3dKWUFWS2hvdUs1UVAxOGtqU1F6VVdhLVZuYVdmTXlYaVJOZmFXZ2ZCN3MzNENmSWYtRHR5NldhdklJc2ZjMklvaVRZc25kbkVJMmVUMlpOUFI2MzFvdUhfNFNfdlM5THZLakVvel9NdkRTQWQ2a3hlUkhFLWRIT2hBQzVDVi00SmZfa0ZyUHJRbnlJU3ZyYlJmamtEZFF4SGtUSzVtRy1UU0l3VllKb0Uxb3A2aU9OSzJBTkdB?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T16:47+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [
+    {
+      "title": "中東戰火點燃能源市場：伊朗高層遭鎖定、荷莫茲海峽受威脅 全球油價拉警報 - CMoney投資網誌",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxONW1NWkF3WnVMMnVaVC11aXhydGdZLWtQMEFjQjNiM3JFbGNuUW5MTjhHMnVjamRrXzNBeUp4ZF9PeTdRanE0UHhNdGRHNE90cW5QYUJ2QUV4bDY0dHhyLTlncm9RLUdTbDNENjNaRWlYU09KN1pVVkhHX1g0MGhkZVZab0VSeGVDQ1dwcWh3?oc=5",
+      "source": "CMoney投資網誌",
+      "published_at": "2027-01-02T19:00+08:00"
+    },
     {
       "title": "美國軍襲伊朗推升油價！紐約原油漲超 8% 報 87.3 美元，布蘭特站上 95 美元 - 動區動趨",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNY3BLQmlTU25KckwzbC1Fd1FDNXZBcVlTWmVqTkxtaDk4VzIwOElFWFQ2YU9NOVdyejF6ejJHdm1LTXlYRWVrSjZSOGxvQktSNDR0ZlJiUHBQcm00MWNPaFgyenlmSHc2dFBhYklzNlpfZmduQ2JyZlRRNGJXVXFSTElQSGhWME45T20zdHFB?oc=5",
@@ -189,20 +194,20 @@
   ],
   "anue_headlines": [
     {
-      "title": "川普跨年夜就決定打伊朗！盤點3次動武前的煙霧彈",
-      "url": "https://news.cnyes.com/news/id/6710921",
+      "title": "盧比歐批民主黨議員對伊朗威脅說謊：將政治利益置於美國國安之上",
+      "url": "https://news.cnyes.com/news/id/6711975",
       "source": "鉅亨網",
-      "published_at": "2027-01-02T16:33+08:00"
+      "published_at": "2027-01-02T23:41+08:00"
     },
     {
-      "title": "盤中速報 - Ethena大跌8.73%，報0.11美元",
-      "url": "https://news.cnyes.com/news/id/6711804",
+      "title": "美國發動打擊卻私下叫伊朗不要報復！川普公佈159個打擊地點示意圖、伊朗傷亡情況曝",
+      "url": "https://news.cnyes.com/news/id/6711881",
       "source": "鉅亨網",
-      "published_at": "2027-01-02T16:20+08:00"
+      "published_at": "2027-01-02T21:10+08:00"
     }
   ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2027-01-02T17:04:47+08:00",
-  "checked_at": "2027-01-02T17:04:47+08:00",
-  "news_updated_at": "2027-01-02T17:04:47+08:00"
+  "updated_at": "2027-01-03T00:14:49+08:00",
+  "checked_at": "2027-01-03T00:14:49+08:00",
+  "news_updated_at": "2027-01-03T00:14:49+08:00"
 }
