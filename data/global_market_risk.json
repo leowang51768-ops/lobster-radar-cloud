@@ -11,13 +11,13 @@
     "⚠ 全球市場風險｜費半 -3.1%｜NASDAQ -1.8%｜日經225 +0.5%｜KOSPI +0.8%｜台股加權 -0.6%｜恆生 +1.2%",
     "⚠ 全球市場風險｜美債10Y 5.20%｜VIX 17.7｜WTI原油 80.64美元 +5.6%（高於常態，觀察）｜布蘭特原油 90.26美元 +3.7%（高於常態，觀察）",
     "⚠ 全球市場風險｜Is Apple Heading Toward Its Biggest Product Year Ever in 2027? iPhone 20 Rumors, New HomeView H",
-    "⚠ 全球市場風險｜台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光",
     "⚠ 全球市場風險｜Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes inten",
-    "⚠ 全球市場風險｜美股2026年回報勝全球 AI降溫與升息隱憂成後市變數",
     "⚠ 全球市場風險｜Global Central Banks’ Collective Pivot: 2026, a Year of Rate Hikes Shattering Rate-Cut Dreams!",
-    "⚠ 全球市場風險｜回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資",
-    "⚠ 全球市場風險｜以色列砸逾億設光子晶片中心 仍難解AI產業對台積電依賴",
-    "⚠ 全球市場風險｜外資當台股ATM提款513億！轉身敲進「3金控股」176萬張、再掃貨長榮航、南亞"
+    "⚠ 全球市場風險｜台股市值變大、匯市沒變寬　經濟學家揭台灣穩匯與順差課題",
+    "⚠ 全球市場風險｜台灣人好愛ETF！調查61%持有率奪冠 Z世代逾6成抱現金擬進場",
+    "⚠ 全球市場風險｜外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券",
+    "鉅亨網｜台網通廠資安升級不只PQC 歐盟CRA上路催生新一波驗證商機",
+    "鉅亨網｜〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%"
   ],
   "markets": {
     "US_SOX": {
@@ -91,26 +91,10 @@
       "risk_score": 4
     },
     {
-      "title": "台積電39元就賣了！她金融海嘯出清10張 悟出「芭樂葡萄」配置法：完整名單曝光 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMihgNBVV95cUxPSi00dTQ3ZnRTT0JMbW1NYTlQSGdScEtNbzRudW9TbmlrNmRKQWRUWmNQOENPQTU2bjRpcHdwRGhwQk9nd015eTZYTDV5Smo0RHlZX0x0N0t3MWZXcUt0WTRDb2pwYVZkSXNhWDlhY0RkUEdLSjlUcm5sbk55SHR2ZU1NbTc3Zko0cjR4Ym5xR0R0NFVkdDhNVFN1NzFPTUlvZ05xdlRZRmtzLVVKS0hfODJhazl1bkpIWmdLelpxNXUxU1dCUUtDejhDWmU2Q2tUVEJ1Z2tOdW4tTkFsdmlBZXl3QTIwSHUtdUlzd1F2WERhWGhHNVpLU3hCR2lWUWhyT3lDZUVlenh5U3AyRkVpNjRVMXVJQnhFVXpJU3l5OXk5ejlGSVBkRVYxWHJySDNaV3ZPSU9OLWdaWE9iMUY3SG5hVm4zNnpxcHRnYXNwQlBZX0MyVEQ0ZDE2cTVmU3lZTUVWNjNOOWVYeWJueEhIWGJRYTB5SXd2dUdyb3NIWk5obXVVVmc?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-01T08:30+08:00",
-      "importance": 5,
-      "risk_score": 4
-    },
-    {
       "title": "Crude oil and copper prices surge in tandem as expectations of Federal Reserve rate hikes intensify rapidly! The market is now pricing in three rate hikes in the first half of the year. - 富途牛牛",
       "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQazJnRmxEdUx0STJXbVUzVmViMzY5Smx4QlNMb1VSbFVFWE5WV0VqZXQwc0FxVFVWX3dHTVk3dWhFUHA2ZUVGTkc2ZHN6NTFKLXpLWkNuUGJZaFZLM0pYYmJ1S2pLV3RRdFdjckVlUlZqVldEUUFtNnc1ODZrSUcyalJtMFlnTE5rU2F2WEtBcUctcDBvUDR3aTE0SjUzbzdrUUtfWA?oc=5",
       "source": "富途牛牛",
       "published_at": "2027-01-01T11:59+08:00",
-      "importance": 4,
-      "risk_score": 2
-    },
-    {
-      "title": "美股2026年回報勝全球 AI降溫與升息隱憂成後市變數 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQWndZV0ktVy1zd3MxSzI1VHRKZjRyc3p1YWdzMThyRHRZM1BiN0FJb25sZl9UanA3d1ZxWjU2elZyTXVNN1VJXzQzQ1kzYkFPeXpyVExiRnI1YnR6MWVnVTM0RVNWWGlBcU15ZWF4VVpRWEV5TmoxOVZlek1qcXNGeThRamJnRE15R21CTjdzbDYzaktoa1hJb1pSVzF4ME93U09OSF9fUHhHcVFCdzJpekl1cHE2T3JxWldBZEVWTkpXZjdWX0dqSmxQcmlkU2ZPZ3pXdHI0WTBYd3M4MWJvdGJFVi1uT0JXUXlSbG5Tby1WOE5qZUM2aU5tNTN2RE5CTWlMU2JLRTVnOTJjWE1yOWFDUlJnR05qM0VtYUhORzRxX0VVcFJ6bE0xQVdEQlgySFFzZEItX1J0aUlEcVVMSWhLRi12Ymx6cE9wM3gzMXBBc2k3?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-01T08:57+08:00",
       "importance": 4,
       "risk_score": 2
     },
@@ -123,11 +107,59 @@
       "risk_score": 2
     },
     {
-      "title": "回應川普言論 賴清德：台灣就是台灣、因為中國不可能讓台積電赴美投資 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMixwNBVV95cUxNUXR1LW11RFl2OHdRSVJtNTgwREpaQ29QU1JBM19mWTI2a2otcTVsaElfaGR2dXdsZkRxRXJJaG4tTC12UG93Y1lkaUxxb3ctQVBZblRxUEczcEdQRnFfUHdXa2IzbnBoRzBsRFNmaXY5VEk1Z2VmNWpSZ2JWNTJiTDk5eXBNSmFMU0QwaW9XNVpOb2cxTkZkRElTcHI1d3VWaVJ0WXo3TTRULW9sT0pKWThaOG9qeE9tdGNYcmdIYnA2UEI1R183dXNTLTJ5WVh6amEwZC02VXl0ZkcyeUVVRWJkcnMzMXhYbTY4NndkaExmV3JXc2E1RmY1MFVycXdCdENpN0NYblJmOFVPUU5vNFNQX0M4eXJCUU9TRjltVWVVa1l6YjAzMmUyZzI0amxYTzIwTlNRYzBGRHh2VE5UOUFqemxtY203ZEhQRHBkOUlrME43Qmt3dXNlNEJsMWF4ZDNPTnlobVhWRUxMd0x4TzY2S3gtUnV3LWNlX2hLb2tzdnJWaTJCdzM5TzVaMFV1QXlJR3RVMWtMX2x0RGpWR1M4aWlXVFVFTHpveVdJcDl3SlBOakFETENMZ3VwemJQbjNlQUVwVQ?oc=5",
+      "title": "台股市值變大、匯市沒變寬　經濟學家揭台灣穩匯與順差課題 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPaUhoelVKcTUxNmY4ZmVzMllXRVFIejFXYnhLMmswbDdELWItakJVR1pHbVNuRUhMeEpFMGJsTm9tZElVT3J1QVMwdWJfMHUwTWt1Ym9KcVFnY0VtbWhz0gFfQVVfeXFMUE9pSGh6VUpxNTE2ZjhmZXMyWVdFUUh6MVdieEsyazBsN0QtYi1qQlVHWkdtU25FSEx4SkUwYmxOb21kSVVPcnVBUzB1Yl8wdTBNa3Vib0pxUWdjRW1taHM?oc=5",
+      "source": "經濟日報",
+      "published_at": "2027-01-02T09:12+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台灣人好愛ETF！調查61%持有率奪冠 Z世代逾6成抱現金擬進場 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi8AJBVV95cUxQUWx5RElEa0o3X3JkX2VNVTZibFJvVkNyRTlQR21ab1ljTlpTdWZjYkhiQWNuc3VWV2J1Nmd3Z1A2RkhIdWQzVHhtaDFHWTczZDJMUEdvTkFwenFLdkpBZDNvblNraXBtMzZLTFpNcDRyZVlldzdpWmdydkVOaXNqX2lSSFZIR3RVeDI1MFVWUXZzMGdlUFJWTlgyMTA3WFFnUmxuQ3RmZTdESlQ4WHVOeVBFaGZuN2JMN21vb0JBSExfS0piQTJxSW5JNkVjcC1kaE5EOGRIR003QlZwdWlpUEVOWmxYNlMxWU1mcExVUW5RMWFjT3VDS21XWnFPUHhUUU1NelhuQWNiZ2hjYjVsb1dJelkxbGdMUFZPZ2lXWFgzSjBoOTlPWkx0azV1aUNxZlNROGNmb184NDM0cUpldVNZdWJwMnZXSFRWTmtDOVc2cml0SkxpQV9sUU4zTnhrNV9neUVOTE5WSGg0NVh4UQ?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-01T10:38+08:00",
-      "importance": 3,
+      "published_at": "2027-01-02T08:35+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "外資淨空單增加就是看空台股？期交所董座破除迷思還得看這2大關鍵- 證券 - 工商時報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5GN1lJcXFVVWZHYzhPakFxMWEzQ2xnZTJJanY5Slp1UFJRWnVHeXV2T01TRU5HVWtOMm9aaWtpVE5lV2VscGlBVmhOOEdlWk0tUkFXVUozSkpzZDFHSV9v?oc=5",
+      "source": "工商時報",
+      "published_at": "2027-01-02T07:17+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "高盛喊台積電5000元！科技股估值殺至近10年低點 4大外資揭2027年AI布局、3大商機浮現 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi2gNBVV95cUxNWjhlVU5iRWFlZTFrREc0VnFiaWM0N3A2RmpDMkJFM1k1MkFGdXZrR2t2UkkxUFJRZ3BkbzIxSWxhdThDWmlNWHh4YWpUeEJoaVBHZ2Z6blA4WDM5cmNGYXFWdzdlNEtMQmtyWG1VMmc2WWt5Tjk3N0FRTXo2bWRoTkY0VlB5dkZNOFlJcGIySnliVVZ0OE5sNE9LeV9ycjlyM2p1T1BDeVptWlpaWnYtS3lrNFFubFdDM1pxUjVfQm5uQkZYckhlN1QtRkRIZWwxWV9sMndCdHFoT2hpV0hOX1pvVjA0Wms5U1pmeWZQQmZJSl85ZEcxOFVRTWhQQUJiU0hZN1RBYlBzcDMyek9Vcy1kanVQdEFaMzNmUm12TFpvVmVfc2VuTlVWdlV2UFYwYkwzMjJCM19SUzQzSDJ5OFdXZGNZU1hDTDIyemFMRngzTGcxSkRKS2hLXzdkUUxTclhQTFFGUGdpN0pZRVpJN2VEMHF4Ym5Lb2MxU3ZQMTVma0dtRHk3b0o2Zm5zRmt5aFJteF9kQnl5bTRrTGxSUnF0V2JHdW03OGZNRDdVSl9hZHpld2hhZTcwekFwN080WHhreHliYUl6SDUwRFB5UmhfeFZOUFpLMXc?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T07:15+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "2027年AI股怎麼選？晨星欽點12檔「估值偏低」名單 台積電、輝達全上榜 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxPR2VweTNpMUpRVkpvWDNld29IMFdOeDBYelhkcHN3S1RqY1I4czJ6UFAxYkF4blU2Z253cUZKX2plNTV4ZXhHb2laWWJDc0pSRm1mSDBpcnJJZVV6QTcwX1pMLTM0a3Q4NkhFMkFpVUI1a3NDOWNUb0YzbVVhLVZTOGJUUURtd0s3VDdycU0zTUxzVTVNVmRkZFdNVHJlRWFSUjRZOUJURmdqWU40T3E2SEtQYUpGOE9ESjZiNVo0NUZqUjFaMGh4RHgyYXN1Nmh0OVdHd1Nra3hHYUdqNzVhUEZhSXptMnJTZVkwTEY3ZzRSS1JDRk13c1lCWkV1TEtzV1A1QkU5RWpBalNHUnVZSGpwMjBkcDF5WjZLcEFJbGxJeEVJSy0tVml0U0xBeEtvWC1oZVdzaDE1V25hSmZsMWpzTXZ6aXBsSm9qNXFBbw?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T07:00+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "傳美國研議再襲擊伊朗 國際油價週四大漲逾5% - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOcnp2QnY3cTdFNm5yTm4zYzM5Ukl3QXYxN0xYWTc3TjlLOTlEUm5Td3Rrd3piTXhzQktpaVlnOS1MTkd5UVR3TDZ3akdLbkpZdlpfQnd6SE8wVkdmMTdOYjZFaG1wR3dMdWtNQ2pwbk5yVHhTWWhvM1A5Mkg5T0tqMWxDUnpqd0ozZlN5LTFTZmI0NU9LYjhZYXFudG95cEFmVkhZLU1BZXlRY0pMZzZaYktfRkVZdnZNYjR1SG03dWdjWEV5OVhTNkRpZFNDeEdld3VWdjE0YTVEU1JIUEFPMTJBRnJ3ZW0ta0dLT2tPNmdfcW91WjdDZFNEX1ZkNTEtM1MwMmVKQjEyeUstNTFoVUIxdHkzc0FsS0o1WklHQnI4dGQxdWFiWGZmeVlGVkFIUUQzYzVxN0JtOUJZaDB2YXhn?oc=5",
+      "source": "Yahoo股市",
+      "published_at": "2027-01-02T06:31+08:00",
+      "importance": 2,
+      "risk_score": 0
+    },
+    {
+      "title": "台積電用305種製程技術滿足客戶 美媒：股價跌3成後更具吸引力 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5qU21jbHlCbmR5UU5PR3JqUDN3bUgyb2ttRmZfMk9VckQxbm55V1YzYmRiWTVNUko4NDNkS1k1MThQMVc0ZGkyWmlYT3Z4SVBKN2V6XzVfcl8?oc=5",
+      "source": "自由時報",
+      "published_at": "2027-01-02T06:12+08:00",
+      "importance": 2,
       "risk_score": 0
     },
     {
@@ -139,50 +171,31 @@
       "risk_score": 0
     },
     {
-      "title": "外資當台股ATM提款513億！轉身敲進「3金控股」176萬張、再掃貨長榮航、南亞 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMiggNBVV95cUxPRFR2dWNvOGZKS2VyTkw3WndIYzFGMFFsaXFVMXBTSmVROVY5OWtGY1J2ckJ5azRWMDNOZDJYQmloSXVxM1hGVTVCVGdiTkNScEpXOHk3Z25sVkVPbkpHMWg3WlhBZTFOZ2FYdzA0VFZPdXVFeThIajdvOV9zcUZ3aG9CZlZCZ1NUYzJ6R29PZ0E4eHRSbTk5YWpmZE9KaFo0V09DcXE0ZWZtNkZEdjRnMFNpeXFCZkw3ejVyRnd4ZWFldUFSblZleVp4eVF6VS1ueEdvZEE4ZE9YN2Z2dTBVNXZhVnFiVEp3OVAzS2ZEWFIzSlhWN0d1WWRYWlFUYmxuSnFMdmp1ZUpITnVtenliMTBubFFqSjVPRjc0QkJWS2ExVHB0R0hYMl9yQjhuUkdrLWdWdHNfdVhkUjNfZ25yb0o0TlpQa21vMWt4VkQxTUdfTmJJWW55OTcyUzVGM2p0OEVGUTBWUjBZSXMyWkhYV095ODFyRFBuVnFadjZ4NXVGQQ?oc=5",
+      "title": "自營商12月獨愛「這3檔電子股」、買超全破千張！持續敲入台積電3569張、撒76.8億元 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMipANBVV95cUxQMkdTYmk1bWxvNGloUFdFc2lIaDRRV2VyOHNZdVpUZTNFSkVXUVJuOEVEUGxMRWRRYkpwU0ZOV0d0bFplMU5YNkwxWUtJTk45V0xGQ0tSTGlTQmZWMV8yWlo2MGRxZUVJLVc4U1lPakd4QjJ5WWstUGpiZENlVVdwNk1MUVVQaHlQbEJ0dnljbjFoWmg3b3FwTWh6NmZnMmtOVWlScS1yNDMzSWN0c0NONnBUeVA5MlNQM1d6Q3lQbVNldXRCdWxZQ0F5QlFNMUtxT2hLc1RJbmpXRHVGYWNnRU1mQ0otUWlBa0llOTd1eEo0VEcySS1tb05XVVFwR1FRb3FyT01heVEwajNWUF9LdFMzT185TTVsTjdQcXl1THRtbG83X1dKTmdNRFJyRi1KaG5oRW9VQkpjWHlUTlE0RUE5dHlPc3hXa0JaQnIxTzY5UlVlVHdfVE1fb21xQUpkVWtTdEhQejRFeld3X2FHOUV2dktCbEV0RXFkcEs3ejBaM3VZLW9aYVJXQ3Z3bHl1UFVuUUg2T0FISmdtRG42UzhxQTM?oc=5",
       "source": "Yahoo股市",
-      "published_at": "2027-01-01T19:50+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "0056、00919剔除股全入榜！投信12月大砍3金控近240萬張 中信金淪最大苦主 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMikwNBVV95cUxQaG9xcGJVTHAyRV9XMjU2MHZjVW9kOVdObW9VOVo2UlNHbHAzdzg5ZFdPTkdoTUNTSXF4aVUzdVduU09wNFRFTjdyN1RuV0FYZTUzVGZRcEpnLTlCcjY1cHdIdU9xS1RGYUQxZGVNTjNTUTV6RjRaSGRCSkFtRUsySVp3V0VaRjJTT2dycnlHU2Q4QXhoSVpWMG9RNXBiTHNVMkFqRTJzdTItYkZwTjR6MjhzeDhDazhQdGQ4VmRidUtYSE5UekRmM2p4WW1WTXVkY0dtNkRQMXBuc1JIM0lyczRtWEREQXlweTEzQnZWTXlRNTRrU1ZwaXpfQW1nZ3NicE04aHVXMGRaYUpvY1RudUFUanBHV0FvTUpnSlMxblFySlVPWnhObWhoSndTTnF3c0xlWlQwSklTcjg5Y0NlRVVRNGRpVzhoSkpHbGlhekdGUThYb3pMMXlpd25MVWZpVmFoUG1idVZRQmJ2aUdtazJ1WnlWUmJINVBGd0hZMllpT2hmRE5Iak85end6Q2hvbVc4?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-01T19:30+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股盤後 - 鉅亨網",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oU0RUOGcxc2xHUkRxYUtURWhHVE9UdUJpMy0zVkNDclpRdzVrNFF1dF84VmJiTVFDMXBubG1iOGZmSXhTWThiZWg0MWFGMEJjTVE?oc=5",
-      "source": "鉅亨網",
-      "published_at": "2027-01-01T17:59+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "台股2027開盤前就受驚！台指期夜盤一度重挫810點，網友喊：「天崩開局！」 - JUKSY 街星",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NZ3ZBLXRBLUZHS0dfSGFVRUhJUE1pRXZ1YWtPdkl3am1MVHBPZGFpTFd0eWlaWW9td3N1TnJCVVpuUEtlRmJMcmNjaWc?oc=5",
-      "source": "JUKSY 街星",
-      "published_at": "2027-01-01T17:46+08:00",
-      "importance": 2,
-      "risk_score": 0
-    },
-    {
-      "title": "2026台股每戶帳面賺222萬？葉育碩從高點試算揭驚人數據：全民大賺變全民套牢 - Yahoo股市",
-      "url": "https://news.google.com/rss/articles/CBMizwNBVV95cUxNal91M0xvZGRueXVXd0pTaURWMzNMSmlRempZYjViVWk4OUdrdmpiWDN5VzVWQ1hfMFh0azZqT1VIQ1NhcU8zUWlMTGNyWHJCVGFKaUhqNGoxSGVsNlo5NTZVaUZ4QWNlbUd3cGc1UU5NaFlxRmhDZnJzMjJRd3pHNUNfVUJUcHpMTTJqNGpjTkg4a2dqQ01Ha0Jyd2FFUGgtcFJmMUo0akkwMVM3a2Z3RFhQNWJoNlhLb2M3SUp5Xy1ybUhQN2RQQ05KN0tXV2xGWjFGSnlkSHlVaVlTQmtEVnJWcFl1a0YtS0xsM3k0TTlibENJRDJJSFNUQWxsM2tpc3NLOVg0d3FHNlhSeTlQYmNtVXB2TWpKdWZNWXZYd09hVFBLeWJtUzl0eE1JY1JrUUs0Wmx5UlQzRHhnREJRXzRDX0hWLWR3T0c3N0lKU0ZhbGJLWExXT25kTVFOWHJrR2tFYy1IZG5BMG5faWdEZkN3X1VSeXdtNnBlU21FSjBvOS0zd2Y4d3FoRnR0cllKNWNIR1FfVmZzdHpYM0lfX3JMV095bmtKNVk2b05wLThBNFVrNlpSaXZSV0VSdjQ2WWI5YWg0c3hwVUNuNHVv?oc=5",
-      "source": "Yahoo股市",
-      "published_at": "2027-01-01T17:05+08:00",
+      "published_at": "2027-01-01T21:50+08:00",
       "importance": 2,
       "risk_score": 0
     }
   ],
   "oil_watch": [],
-  "anue_headlines": [],
+  "anue_headlines": [
+    {
+      "title": "台網通廠資安升級不只PQC 歐盟CRA上路催生新一波驗證商機",
+      "url": "https://news.cnyes.com/news/id/6711465",
+      "source": "鉅亨網",
+      "published_at": "2027-01-02T09:50+08:00"
+    },
+    {
+      "title": "〈熱門股〉人形機器人夯！全球傳動12月大漲68% 外資持股比飆上19%",
+      "url": "https://news.cnyes.com/news/id/6711283",
+      "source": "鉅亨網",
+      "published_at": "2027-01-02T09:40+08:00"
+    }
+  ],
   "source_note": "全球市場風險新聞台：僅保留目前仍具市場影響力的消息；舊聞/低影響消息不保留。",
-  "updated_at": "2027-01-02T04:51:21+08:00",
-  "checked_at": "2027-01-02T04:51:21+08:00",
-  "news_updated_at": "2027-01-02T04:51:21+08:00"
+  "updated_at": "2027-01-02T09:58:10+08:00",
+  "checked_at": "2027-01-02T09:58:10+08:00",
+  "news_updated_at": "2027-01-02T09:58:10+08:00"
 }
